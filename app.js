@@ -8,19 +8,27 @@ const access={full_text:'Full text inspected',excerpt:'Excerpt inspected',metada
 const nodeLabels={'Eric and Wendy Schmidt Fund for Strategic Innovation':'Schmidt strategic fund'};
 function showSource(id){const s=sources.get(id);if(!s)return;$('#dialog-content').innerHTML=`<h2>${esc(s.title)}</h2><p>${esc(s.publisher)} · ${esc(s.published_date||'Date not established')} · ${esc(s.type)}</p><p>${esc(s.summary)}</p><dl><dt>Supports</dt><dd>${esc(s.supports)}</dd><dt>Limits</dt><dd>${esc(s.limits)}</dd><dt>Access / locator</dt><dd>${esc(access[s.verification]||s.verification)} · ${esc(s.locator||'See source and research notes')}</dd><dt>Event date / inspected</dt><dd>${esc(s.event_date||'Not specified')} / ${esc(s.accessed_date)}</dd>${s.quote?`<dt>Short excerpt</dt><dd>“${esc(s.quote)}”</dd>`:''}<dt>Source ID</dt><dd>${esc(s.id)}</dd></dl><p><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Open original source</a></p>`;$('#source-dialog').showModal()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-source]');if(b)showSource(b.dataset.source)});$('#close-dialog').onclick=()=>$('#source-dialog').close();$('#source-dialog').addEventListener('click',e=>{if(e.target===$('#source-dialog'))$('#source-dialog').close()});
+const pivotDate = '2017-11-01';
+const pivotAnchor = 'timeline-' + pivotDate;
 function route() {
  const anchor = location.hash.slice(1) || 'overview';
  const views = ['overview', 'timeline', 'network', 'money', 'sources', 'method'];
- const view = views.includes(anchor) ? anchor : 'overview';
+ const view = anchor === pivotAnchor ? 'timeline' : views.includes(anchor) ? anchor : 'overview';
  document.querySelectorAll('.view').forEach(section => { section.hidden = section.id !== view; });
  document.querySelectorAll('[data-view]').forEach(link => {
   if (link.dataset.view === view) link.setAttribute('aria-current', 'page');
   else link.removeAttribute('aria-current');
  });
- if (anchor === 'company-interests') document.getElementById(anchor).scrollIntoView();
+ if (anchor === pivotAnchor && !document.getElementById(anchor)) {
+  $('#timeline-search').value = '';
+  $('#track-filter').value = 'all';
+  timeline();
+ }
+ if (anchor === 'company-interests' || anchor === pivotAnchor) {
+  document.getElementById(anchor)?.scrollIntoView();
+ }
 }
 window.addEventListener('hashchange', route);
-route();
 $('#nav-count').textContent=D.sources.length;
 $('#stats').innerHTML=[['2001–2026','Core period · historical context before 2001'],[D.sources.length,'Source records'],[D.claims.length,'Claims with evidence status'],[D.edges.length,'Sourced relationships']].map(x=>`<div class="stat"><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div>`).join('');
 $('#claims').innerHTML=D.claims.map((c,i)=>`<details class="claim"><summary><span class="claim-num">${String(i+1).padStart(2,'0')}</span><span class="claim-title">${esc(c.title)}</span><span class="badge ${esc(c.status.toLowerCase().replaceAll(' ','-'))}">${esc(c.status)}</span></summary><div class="claim-body"><p>${esc(c.finding)}</p><p class="source-limit"><b>Limit:</b> ${esc(c.limit)}</p>${citations(c.sources)}</div></details>`).join('');
@@ -35,7 +43,25 @@ document.querySelectorAll('[data-mechanism]').forEach(b=>b.onclick=()=>showMecha
 showMechanism(0);
 $('#policy-program').innerHTML=D.policy_program.map(p=>`<article><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${citations(p.sources)}</article>`).join('');
 const tracks={technology:'Technology & China',policy:'Policy & advocacy',capital:'Capital & ventures',context:'Historical context'};
-function timeline(){const q=$('#timeline-search').value.toLowerCase();const track=$('#track-filter').value;const rows=D.events.filter(e=>(track==='all'||e.track===track)&&JSON.stringify(e).toLowerCase().includes(q));$('#event-count').textContent=`${rows.length} events shown`;$('#events').innerHTML=rows.map(e=>`<article class="event"><div class="event-date">${esc(e.date)}</div><div class="track">${esc(tracks[e.track]||e.track)}</div><div><h3>${esc(e.title)}</h3><p>${esc(e.description)}</p>${e.caveat?`<p class="small"><b>Reading note:</b> ${esc(e.caveat)}</p>`:''}${citations(e.sources)}</div></article>`).join('')||'<p class="empty">No matching events. Try another term or track.</p>'}$('#timeline-search').oninput=timeline;$('#track-filter').onchange=timeline;timeline();
+function timeline() {
+ const query = $('#timeline-search').value.toLowerCase();
+ const track = $('#track-filter').value;
+ const rows = D.events.filter(event =>
+  (track === 'all' || event.track === track) && JSON.stringify(event).toLowerCase().includes(query));
+ $('#event-count').textContent = `${rows.length} events shown`;
+ $('#events').innerHTML = rows.map(event => {
+  const isPivot = event.date === pivotDate;
+  const attributes = isPivot ? `class="event pivot-event" id="${pivotAnchor}"` : 'class="event"';
+  const further = isPivot ? '<p class="event-reading"><a href="alphago-decisions.html#washington">Compare Schmidt’s two speeches</a> · <a href="alphago-decisions.html#work-carter">Follow Work and Carter</a> · <a href="alphago-decisions.html#kissinger">Read the Kissinger connection</a></p>' : '';
+  return `<article ${attributes}><div class="event-date">${esc(event.date)}</div><div class="track">${esc(tracks[event.track] || event.track)}</div><div><h3>${esc(event.title)}</h3><p>${esc(event.description)}</p>${event.caveat ? `<p class="small"><b>Reading note:</b> ${esc(event.caveat)}</p>` : ''}${citations(event.sources)}${further}</div></article>`;
+ }).join('') || '<p class="empty">No matching events. Try another term or track.</p>';
+}
+$('#timeline-search').oninput = timeline;
+$('#track-filter').onchange = timeline;
+timeline();
+route();
+document.querySelectorAll(`a[href="#${pivotAnchor}"]`).forEach(link =>
+ link.addEventListener('click', () => { if (location.hash === link.hash) route(); }));
 function relation(e){return `<div class="relation"><b>${esc(e.from)} · ${esc(e.relation)} · ${esc(e.to)}</b><p>${esc(e.date)} · ${esc(e.type)}</p><p>${esc(e.note)}</p>${citations(e.sources)}</div>`}
 let selected='Eric Schmidt';
 const allNames=[...new Set(D.edges.flatMap(e=>[e.from,e.to]))].sort();

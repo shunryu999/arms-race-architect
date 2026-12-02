@@ -2779,6 +2779,272 @@ window.ARCHIVE = {
         "AlphaGo decisions"
       ],
       "evidence_group": "D24"
+    },
+    {
+      "id": "K01",
+      "title": "20YY: Preparing for War in the Robotic Age",
+      "publisher": "CNAS · Robert O. Work and Shawn Brimley",
+      "published_date": "2014-01-22",
+      "url": "https://www.cnas.org/publications/reports/20yy-preparing-for-war-in-the-robotic-age",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Work and Brimley argued that military planners should prepare for the growing role of autonomous systems.",
+      "supports": "Work had published a strategic argument while leading CNAS, before he became deputy secretary.",
+      "limits": "The paper predates the formal Third Offset initiative. It shows shared intellectual authorship with Brimley.",
+      "locator": "Byline, date and report synopsis",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K01"
+    },
+    {
+      "id": "K02",
+      "title": "A History of the Third Offset, 2014–2018",
+      "publisher": "RAND · Gian Gentile and colleagues",
+      "published_date": "2021-03-31",
+      "url": "https://www.rand.org/pubs/research_reports/RRA454-1.html",
+      "type": "analysis",
+      "verification": "excerpt",
+      "summary": "Interviews and documents reconstruct how Work and colleagues organized the initiative under Hagel and Carter.",
+      "supports": "The senior panel and staff group that vetted proposals and congressional briefings identify concrete channels for Work’s advocacy.",
+      "limits": "Participants recalled the process years later. Their accounts explain how staff worked without identifying the source of every idea.",
+      "locator": "The Advanced Capabilities and Deterrence Panel and The Breakfast Club, printed pp. 45–52",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K02"
+    },
+    {
+      "id": "K03",
+      "title": "Remarks on the budget at the Economic Club of Washington",
+      "publisher": "Economic Club of Washington, D.C. · Ash Carter",
+      "published_date": "2016-02-02",
+      "url": "https://www.economicclub.org/sites/default/files/CarterExcerpts.pdf",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Carter described the return of great-power competition and placed Russia and China alongside North Korea, Iran and terrorism in his account of the budget.",
+      "supports": "Carter publicly set out a geopolitical rationale before Seoul.",
+      "limits": "The speech explains Carter’s budget choices at the department level. It leaves individual authorship of AI proposals open.",
+      "locator": "Host’s excerpts from Carter’s February 2 address, pp. 2–3",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K03"
+    },
+    {
+      "id": "K04",
+      "title": "Establishment of an Algorithmic Warfare Cross-Functional Team (Project Maven)",
+      "publisher": "US Department of Defense · Office of the Deputy Secretary",
+      "published_date": "2017-04-26",
+      "url": "https://dodcio.defense.gov/Portals/0/Documents/Project%20Maven%20DSD%20Memo%2020170425.pdf",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Work established the team to accelerate military adoption of machine learning. Its first task supported the campaign against ISIS.",
+      "supports": "A formal decision with a date, an official and an initial mission, preceding the Wuzhen matches.",
+      "limits": "The memorandum names neither Schmidt nor AlphaGo as the reason for the decision.",
+      "locator": "Signed one-page memorandum, date stamp and opening paragraphs",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K04"
+    },
+    {
+      "id": "K05",
+      "title": "Google Is Already Late to China’s AI Revolution",
+      "publisher": "WIRED · Cade Metz",
+      "published_date": "2017-06-02",
+      "url": "https://www.wired.com/2017/06/ai-revolution-bigger-google-facebook-microsoft/",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Reporting from Wuzhen records Schmidt naming Baidu, Tencent and Alibaba as companies that would benefit from Google’s open-source TensorFlow software.",
+      "supports": "Schmidt encouraged commercial AI adoption in China at the same summit whose audience he later described at CNAS.",
+      "limits": "The reporter documents the pitch. The article does not establish that a company adopted TensorFlow as a result.",
+      "locator": "Opening account of Schmidt onstage in Wuzhen",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K05"
+    },
+    {
+      "id": "K06",
+      "title": "Google and DeepMind join Chinese scholars and entrepreneurs at the Wuzhen AI forum",
+      "publisher": "Google China · 谷歌黑板报",
+      "published_date": "2017-05-24",
+      "url": "https://china.googleblog.com/2017/05/google-deepmind.html",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Google’s Chinese-language report describes a research and industry forum held alongside the Ke Jie matches.",
+      "supports": "Chinese researchers and business leaders were an intended audience. Their participation served a stated purpose of the event.",
+      "limits": "This is an organizer’s account of its program and participants.",
+      "locator": "May 24 event report and speaker descriptions",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K06"
+    },
+    {
+      "id": "K07",
+      "title": "AlphaGo Zero: Starting from scratch",
+      "publisher": "Google DeepMind",
+      "published_date": "2017-10-18",
+      "url": "https://deepmind.google/blog/alphago-zero-starting-from-scratch/",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "DeepMind distinguishes AlphaGo Master, which defeated Ke Jie, from the later AlphaGo Zero trained from self-play.",
+      "supports": "The technical account corrects Schmidt’s conflation of versions in the CNAS transcript.",
+      "limits": "DeepMind describes the systems and results. The article does not address Schmidt’s policy aims.",
+      "locator": "Comparison of Zero, the Lee Sedol version and Master",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K07"
+    },
+    {
+      "id": "K08",
+      "title": "How the Enlightenment Ends",
+      "publisher": "The Atlantic · Henry A. Kissinger",
+      "published_date": "2018-06",
+      "url": "https://www.theatlantic.com/magazine/archive/2018/06/henry-kissinger-ai-could-mean-the-end-of-human-history/559124/",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Kissinger recalled hearing, roughly three years earlier, about a program that would challenge international Go champions. He worried about what happens when machines reach conclusions humans cannot explain.",
+      "supports": "Kissinger’s own approximate dating points toward 2015 and the episode that prompted his interest.",
+      "limits": "The opening paragraph gives no meeting date, names no speaker and describes a memory. TIME later placed the encounter in 2016.",
+      "locator": "June 2018 issue, opening paragraphs",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K08"
+    },
+    {
+      "id": "K09",
+      "title": "Henry Kissinger’s Last Crusade: Stopping Dangerous AI",
+      "publisher": "TIME · Belinda Luscombe interviews Kissinger and Schmidt",
+      "published_date": "2021-11-05",
+      "url": "https://time.com/6113393/eric-schmidt-henry-kissinger-ai-book/",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "The authors describe their seminars, their collaboration with Daniel Huttenlocher and the risk that machine-speed decisions could defeat human judgment.",
+      "supports": "Kissinger described a year of Sunday writing meetings. Schmidt proposed negotiated limits on how fast systems operate.",
+      "limits": "The introduction assigns the initial Bilderberg encounter to 2016. That dating is the reporter’s and differs from the approximate date implied by Kissinger’s 2018 essay.",
+      "locator": "Introduction, questions on arms control, and closing account of the writing group",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K09"
+    },
+    {
+      "id": "K10",
+      "title": "Schmidt recalls bringing Kissinger to a Demis Hassabis talk",
+      "publisher": "Fast Company · Mark Sullivan interviews Eric Schmidt",
+      "published_date": "2024-11-21",
+      "url": "https://www.fastcompany.com/91232708/eric-schmidt-youre-not-going-to-succeed-unless-ai-is-checking-ai",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Schmidt says he persuaded Kissinger to hear Hassabis at Bilderberg and recalls Kissinger questioning whether technologists should decide society’s future.",
+      "supports": "Direct retrospective attribution of the invitation to Schmidt and identification of the speaker.",
+      "limits": "Schmidt gives no year in this account. His recollection cannot date the invitation relative to Seoul.",
+      "locator": "Question on Kissinger’s early interest in the technology",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K10"
+    },
+    {
+      "id": "K11",
+      "title": "The Metamorphosis",
+      "publisher": "The Atlantic · Henry Kissinger, Eric Schmidt and Daniel Huttenlocher",
+      "published_date": "2019-08",
+      "url": "https://www.theatlantic.com/magazine/archive/2019/08/henry-kissinger-the-metamorphosis-ai/592771/",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "The three authors asked how decision-makers could understand or control AI and examined the consequences for deterrence and arms control.",
+      "supports": "The essay treats secrecy and opacity as obstacles to negotiating limits between rivals.",
+      "limits": "The publication records the authors’ joint position in the August 2019 issue. It does not identify which author wrote an individual passage.",
+      "locator": "August 2019 issue, discussion of disclosure and arms control",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K11"
+    },
+    {
+      "id": "K12",
+      "title": "War and Peace in the Age of Artificial Intelligence",
+      "publisher": "Foreign Affairs · Henry Kissinger, Eric Schmidt and Craig Mundie",
+      "published_date": "2024-11-18",
+      "url": "https://www.igmc.marines.mil/Portals/146/Docs/Winter%202024%20Overwatch.pdf#page=4",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "In an adaptation of Genesis, the authors describe states fearing that an advantage for a rival might prove decisive and acting on their expectations of each other.",
+      "supports": "A later joint account of an AI security dilemma and the pressures that can drive reciprocal escalation.",
+      "limits": "Published after Kissinger’s death. The essay presents a hypothetical dynamic, without tracing the effects of the 2017 CNAS speech.",
+      "locator": "Foreign Affairs, November 18, reprinted in USMC Overwatch, pp. 4–8, especially “The AI Security Dilemma”",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K12"
+    },
+    {
+      "id": "K13",
+      "title": "The Age of AI and Our Human Future",
+      "publisher": "Little, Brown and Company · Henry Kissinger, Eric Schmidt and Daniel Huttenlocher",
+      "published_date": "2021-11-02",
+      "url": "https://www.hachettebookgroup.com/titles/henry-a-kissinger-2/the-age-of-ai/9780316274104/",
+      "type": "primary",
+      "verification": "metadata",
+      "summary": "Publisher record for the three authors’ book about machine judgment, human knowledge and political power.",
+      "supports": "The title, edition and identities of the three authors.",
+      "limits": "The authors’ interview in K09 supplies the specific statements about arms control.",
+      "locator": "Publication information and book description",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K13"
+    },
+    {
+      "id": "K14",
+      "title": "Genesis: Artificial Intelligence, Hope, and the Human Spirit",
+      "publisher": "Little, Brown and Company · Henry Kissinger, Eric Schmidt and Craig Mundie",
+      "published_date": "2024-11-19",
+      "url": "https://www.hachettebookgroup.com/titles/henry-a-kissinger/genesis/9781668645093/",
+      "type": "primary",
+      "verification": "metadata",
+      "summary": "Publication record for the second Schmidt–Kissinger book, with Craig Mundie.",
+      "supports": "The byline and posthumous publication, paired with the authors’ policy essay.",
+      "limits": "The publisher’s record establishes scope and authorship. K12 supplies the argument about competition.",
+      "locator": "Publication information, author biographies and book description",
+      "accessed_date": "2026-12-03",
+      "tags": [
+        "US policy",
+        "AlphaGo and escalation"
+      ],
+      "evidence_group": "K14"
     }
   ],
   "claims": [
@@ -2797,15 +3063,16 @@ window.ARCHIVE = {
       ]
     },
     {
-      "title": "Schmidt made political use of AlphaGo’s success",
+      "title": "Schmidt used the audience his company convened to press for US mobilization",
       "status": "Documented",
-      "finding": "After participating in the AlphaGo events, Schmidt used his China experience in his November 2017 CNAS address to argue for a national AI strategy, government–industry action and a faster Pentagon response. A technical achievement became evidence in a political argument about American power.",
-      "limit": "This directly establishes his subsequent use of AlphaGo. The extent of his strategic direction of the original events and his intended effect on Chinese policy require further records.",
+      "finding": "DeepMind advertised a Wuzhen forum with Chinese experts. At the summit Schmidt encouraged three Chinese firms to use TensorFlow. At CNAS he cited Chinese scientists’ attendance and Beijing’s published strategy to infer military and commercial use and to press for a larger US effort.",
+      "limit": "This sequence documents an escalation in advocacy. An intended military response before Wuzhen and a US appropriation caused by the November speech each require further evidence.",
       "sources": [
-        "O13",
         "O15",
-        "O18",
-        "P02"
+        "K05",
+        "K06",
+        "O17",
+        "O18"
       ]
     },
     {
@@ -2837,7 +3104,7 @@ window.ARCHIVE = {
     {
       "title": "Schmidt’s geopolitical planning before AlphaGo remains unresolved",
       "status": "Not established",
-      "finding": "Chinese military commentary interpreted AlphaGo’s significance, and China’s 2017 AI plan followed the matches. Schmidt later folded both into his case for US mobilization. The missing link is contemporaneous evidence showing how far he intended, planned or directed that initial international reaction.",
+      "finding": "DeepMind anticipated Chinese scientific participation and Schmidt publicly encouraged Chinese firms to adopt AI. At CNAS he subsequently inferred military use from that audience and China’s published plan. The records reviewed leave open whether he intended to influence Chinese military policy when the matches were being planned.",
       "limit": "China already had AI initiatives. Wuzhen’s scientific collaboration and Google’s market-entry aims can coexist with political competition; they do not by themselves settle the provocation hypothesis.",
       "sources": [
         "O10",
@@ -2848,7 +3115,10 @@ window.ARCHIVE = {
         "O20",
         "D02",
         "D03",
-        "D05"
+        "K05",
+        "K08",
+        "K09",
+        "K10"
       ]
     },
     {
@@ -3028,6 +3298,16 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2014-01-22",
+      "track": "policy",
+      "title": "Work and Brimley make a case for military autonomy at CNAS",
+      "description": "Before becoming deputy secretary, Robert Work co-authored 20YY with Shawn Brimley. They urged US planners to prepare for autonomous systems.",
+      "caveat": "The byline records Work’s intellectual contribution before Carter became secretary and before the AlphaGo demonstrations.",
+      "sources": [
+        "K01"
+      ]
+    },
+    {
       "date": "2014-01-26",
       "track": "capital",
       "title": "Google acquires DeepMind",
@@ -3077,6 +3357,16 @@ window.ARCHIVE = {
       "caveat": "DeepMind’s technical achievement supplies the object of later political interpretation.",
       "sources": [
         "O11"
+      ]
+    },
+    {
+      "date": "2016-02-02",
+      "track": "policy",
+      "title": "Carter sets out the geopolitical case for the defense budget",
+      "description": "Carter placed Russia and China among five challenges shaping Pentagon investment, alongside North Korea, Iran and terrorism.",
+      "caveat": "The budget preview preceded the Seoul matches.",
+      "sources": [
+        "K03"
       ]
     },
     {
@@ -3187,15 +3477,26 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2017-04-26",
+      "track": "policy",
+      "title": "Work establishes Project Maven",
+      "description": "Work ordered a Pentagon team to accelerate adoption of machine learning. Its first assignment supported the campaign against ISIS.",
+      "caveat": "The signed decision predates the Wuzhen matches.",
+      "sources": [
+        "K04"
+      ]
+    },
+    {
       "date": "2017-05-23/27",
       "track": "technology",
       "title": "AlphaGo appears at the Wuzhen summit",
-      "description": "Google and Chinese partners stage a summit involving Ke Jie and other players.",
+      "description": "Google and its Chinese partners staged the Ke Jie matches alongside an AI forum. Schmidt argued that Baidu, Tencent and Alibaba would benefit from using TensorFlow.",
       "caveat": "Scientific collaboration, market access and political competition can coexist. Event planning is central to the provocation question.",
       "sources": [
         "O15",
         "O16",
-        "O20"
+        "K05",
+        "K06"
       ]
     },
     {
@@ -3211,12 +3512,15 @@ window.ARCHIVE = {
     {
       "date": "2017-11-01",
       "track": "policy",
-      "title": "Schmidt uses China’s progress to press for US mobilization",
-      "description": "At CNAS, he invokes Sputnik, recounts AlphaGo and argues for a national AI effort with industry.",
-      "caveat": "The speech treats fear and leadership as routes to mobilization while rejecting an inevitable arms race. Use event records to correct its AlphaGo date/version errors.",
+      "title": "Schmidt turns the response to Google’s demonstration into a case for US escalation",
+      "description": "At Wuzhen, Schmidt urged Chinese firms to use Google’s AI software. At CNAS, he cited the Chinese scientists who came to that summit, alongside Beijing’s published AI plan, to argue that China would use AI commercially and militarily. With Robert Work in the room, he invoked Sputnik and called for a US national strategy and research investment.",
+      "caveat": "DeepMind had advertised a forum with Chinese experts. Schmidt used the turnout his company helped bring about to argue for a larger US commitment. He voiced hope of avoiding an arms race. A pre-match plan to elicit a Chinese military response and a US funding decision caused by this speech both remain unverified. The Ke Jie matches took place in May 2017 and used AlphaGo Master. Zero came later.",
       "sources": [
-        "P02",
-        "O18"
+        "O15",
+        "K05",
+        "O17",
+        "O18",
+        "K07"
       ]
     },
     {
@@ -3248,6 +3552,16 @@ window.ARCHIVE = {
       "caveat": "This creates an advisory body, not a fund under Schmidt’s control.",
       "sources": [
         "P04"
+      ]
+    },
+    {
+      "date": "2019-08",
+      "track": "policy",
+      "title": "Schmidt, Kissinger and Huttenlocher examine the limits of AI arms control",
+      "description": "In The Metamorphosis, they argued that opacity could give states a strategic advantage and make it harder to agree on military limits.",
+      "caveat": "Date of The Atlantic’s print issue.",
+      "sources": [
+        "K11"
       ]
     },
     {
@@ -3338,10 +3652,21 @@ window.ARCHIVE = {
       "date": "2021-10-05",
       "track": "policy",
       "title": "SCSP carries the policy project forward",
-      "description": "Schmidt announces a private organization with former defense officials and NSCAI personnel.",
+      "description": "Schmidt named Work to the founding board of SCSP and credited Carter with bringing him into Pentagon advisory work. Kissinger endorsed the new project, modeled on the 1956 Rockefeller study he had directed.",
       "caveat": "The organization explicitly cites the Rockefeller–Kissinger Special Studies Project as inspiration.",
       "sources": [
         "P14"
+      ]
+    },
+    {
+      "date": "2021-11-02",
+      "track": "policy",
+      "title": "Schmidt, Kissinger and Huttenlocher publish The Age of AI",
+      "description": "The three asked how leaders could retain responsibility for judgments made at machine speed. In a November 5 interview, Schmidt proposed mutual speed limits.",
+      "caveat": "Kissinger described a year of weekly writing meetings with his co-authors.",
+      "sources": [
+        "K13",
+        "K09"
       ]
     },
     {
@@ -3464,6 +3789,18 @@ window.ARCHIVE = {
       "caveat": "Publication date shown; private talks are his account, not independently obtained diplomatic records.",
       "sources": [
         "R23"
+      ]
+    },
+    {
+      "date": "2024-11-18",
+      "track": "policy",
+      "title": "Kissinger, Schmidt and Mundie describe an AI security dilemma",
+      "description": "In a posthumous essay drawn from Genesis, the authors described how fear of a rival obtaining a decisive advantage can give each side an incentive to escalate.",
+      "caveat": "This later analysis supplies a comparison with Schmidt’s CNAS appeal. It cannot establish his intentions before Wuzhen.",
+      "sources": [
+        "K12",
+        "K14",
+        "O18"
       ]
     },
     {
@@ -3899,6 +4236,64 @@ window.ARCHIVE = {
         "C04"
       ],
       "from": "SCSP"
+    },
+    {
+      "from": "Ash Carter",
+      "to": "Eric Schmidt",
+      "relation": "appointed",
+      "type": "policy",
+      "date": "March 2016",
+      "note": "Carter chose Schmidt to chair the new Pentagon advisory board. Schmidt publicly credited that invitation when he founded SCSP.",
+      "sources": [
+        "P01",
+        "P14"
+      ]
+    },
+    {
+      "from": "Ash Carter",
+      "to": "Robert Work",
+      "relation": "credited Third Offset leadership to",
+      "type": "policy",
+      "date": "October 2016",
+      "note": "Carter named his deputy and General Paul Selva as leaders of the strategy’s technology investments.",
+      "sources": [
+        "D16"
+      ]
+    },
+    {
+      "from": "Eric Schmidt",
+      "to": "Henry Kissinger",
+      "relation": "co-authored AI books with",
+      "type": "policy",
+      "date": "2021 and 2024",
+      "note": "Daniel Huttenlocher joined them on The Age of AI. Craig Mundie joined them on Genesis.",
+      "sources": [
+        "K09",
+        "K13",
+        "K14"
+      ]
+    },
+    {
+      "from": "Henry Kissinger",
+      "to": "SCSP",
+      "relation": "endorsed launch of",
+      "type": "policy",
+      "date": "October 2021",
+      "note": "SCSP explicitly adopted the precedent of the 1956 Rockefeller project Kissinger had directed.",
+      "sources": [
+        "P14"
+      ]
+    },
+    {
+      "from": "Eric Schmidt",
+      "to": "Robert Work",
+      "relation": "submitted joint House testimony with",
+      "type": "policy",
+      "date": "September 2020",
+      "note": "Mignon Clyburn and José-Marie Griffiths joined Schmidt and Work in presenting NSCAI’s recommendations to a House Armed Services subcommittee.",
+      "sources": [
+        "P08"
+      ]
     }
   ],
   "money": [
@@ -4145,7 +4540,7 @@ window.ARCHIVE = {
     "O03",
     "O22"
   ],
-  "coverage": "Core chronology: 2001–6 October 2026; historical context from the 1980s. Searches cover the cutoff date; the latest fully inspected dated source is 29 September 2026. An October 2 interview remains a secondary-transcript lead, not a verified original. Public records cannot reveal every private holding or conversation. Excerpt-only and metadata-only records remain labeled. Repeated coverage of a document is not independent corroboration. The December 2 update adds decision histories for Japan, South Korea, China and the United States, alongside specific company roles and contracts. The broader chronology retains its October 6 cutoff.",
+  "coverage": "Core chronology: 2001–6 October 2026; historical context from the 1980s. Searches cover the cutoff date; the latest fully inspected dated source is 29 September 2026. An October 2 interview remains a secondary-transcript lead, not a verified original. Public records cannot reveal every private holding or conversation. Excerpt-only and metadata-only records remain labeled. Repeated coverage of a document is not independent corroboration. The December 2 update adds decision histories for Japan, South Korea, China and the United States, alongside specific company roles and contracts. The broader chronology retains its October 6 cutoff. The December 3 update traces the Wuzhen and CNAS speeches, the Pentagon decisions of Work and Carter, and Schmidt’s publications with Kissinger.",
   "questions": [
     {
       "title": "Identify which decisions changed after AlphaGo",
@@ -4206,16 +4601,23 @@ window.ARCHIVE = {
       ]
     },
     {
-      "text": "In the United States, Deputy Defense Secretary Robert Work used the Seoul result to explain a military modernization agenda dating to 2014. Defense Secretary Ash Carter adopted a version of the Schmidt-chaired board’s machine-learning recommendation in October 2016. In November 2017 Schmidt invoked Wuzhen and China’s plan to call for a US national strategy. Carter’s decision preceded that appeal by a year. The available records leave open whether the matches changed a US appropriation or legislative vote.",
+      "text": "The November 1, 2017 pivot can be seen by comparing Schmidt’s words before two audiences. In Wuzhen he encouraged Baidu, Tencent and Alibaba to use TensorFlow. At CNAS he cited the Chinese researchers who attended a summit explicitly designed to attract them, inferred military as well as commercial use, and asked Washington for a national AI strategy. Beijing’s published plan gave him a separate source for its ambitions. The speech shows Schmidt escalating his appeal for US investment. Whether he anticipated a military response before the matches, or persuaded a legislator to change a funding decision, remains open.",
       "sources": [
-        "D14",
-        "D15",
-        "P01",
-        "C01",
+        "O15",
+        "K05",
+        "O17",
+        "O18"
+      ]
+    },
+    {
+      "text": "Work and Brimley had put military autonomy on the agenda in 2014. Carter brought Schmidt onto a Pentagon board in 2016 and approved a modified version of its proposal for machine-learning research. Work later joined Schmidt in leading the federal AI commission and in founding a private successor project. That project cited Kissinger’s Cold War policy study as its model. Kissinger and Schmidt’s books also explored a danger implicit in this history. When each power treats a possible lead by its rival as a reason to move faster, both can lose time for human judgment.",
+      "sources": [
+        "K01",
         "D16",
-        "O18",
-        "P04",
-        "D23"
+        "P08",
+        "P14",
+        "K09",
+        "K12"
       ]
     },
     {
@@ -4242,7 +4644,7 @@ window.ARCHIVE = {
       ]
     }
   ],
-  "editorial_revision": "2026-12-02-alphago-decisions-and-company-interests",
+  "editorial_revision": "2026-12-03-wuzhen-cnas-work-carter-kissinger",
   "framing": {
     "thesis": "Schmidt helped organize AI into a contest for national power through public demonstrations, political persuasion, advisory institutions, funding agendas and enduring coalitions.",
     "primary_question": "How was this particular competition made, funded and sustained, and what did Schmidt contribute at each step?",
@@ -4255,10 +4657,12 @@ window.ARCHIVE = {
       "stage": "01 / Define what the technology means",
       "japan": "FGCS’s open research, social goals and international invitations were reinterpreted as a bid for global economic supremacy.",
       "japan_pages": "pp. 638–647",
-      "modern": "Schmidt’s CNAS speech made AlphaGo and China’s AI plan evidence for an urgent US national effort.",
+      "modern": "In Wuzhen, Schmidt encouraged Chinese firms to use Google’s AI software. At CNAS, he treated the turnout at the summit his company helped convene as evidence of future Chinese commercial and military use.",
       "modern_sources": [
-        "O18",
-        "P02"
+        "K05",
+        "O15",
+        "O17",
+        "O18"
       ],
       "status": "Documented political framing",
       "question": "What political purposes shaped the original AlphaGo events, before their effects were known?"
@@ -4366,7 +4770,96 @@ window.ARCHIVE = {
       ]
     }
   ],
-  "focused_update": "2026-12-02",
+  "related_readings": [
+    {
+      "id": "work-carter",
+      "place": "Work and Carter",
+      "title": "Who wrote the strategy, who organized support and who could say yes?",
+      "paragraphs": [
+        {
+          "text": "Robert Work was already making a strategic argument as head of CNAS. In January 2014 he and Shawn Brimley published 20YY, urging the Pentagon to prepare for autonomous systems. That November, Defense Secretary Chuck Hagel launched the modernization effort known as the Third Offset, intended to preserve US military advantage. As deputy secretary, Work helped organize both a senior review panel and a staff group known as the Breakfast Club. Interviews collected by RAND describe staff vetting his speeches and congressional briefings. In Brussels on April 28, 2016, he used AlphaGo’s win over Lee Sedol to make an existing case for military investment in machine learning.",
+          "sources": [
+            "K01",
+            "D14",
+            "K02",
+            "D15"
+          ]
+        },
+        {
+          "text": "Ash Carter supplied a geopolitical rationale and exercised the secretary’s authority. In his February 2, 2016 budget preview, Russia and China figured alongside North Korea, Iran and terrorism. On March 2, a week before the first Seoul game, he appointed Schmidt to chair the Pentagon’s new innovation advisory board. On October 28, Carter publicly credited Work and General Paul Selva with leading the Third Offset. In the same speech he took up the board’s recommendation for an AI research institute, selected a virtual center model and directed the Defense Innovation Unit Experimental to pilot a machine-learning prize. The order identifies a proposal, its sponsor and the official who changed its form and approved the pilot.",
+          "sources": [
+            "K03",
+            "P01",
+            "C01",
+            "D16"
+          ]
+        },
+        {
+          "text": "Work also made decisions himself. On April 26, 2017, he signed the memorandum establishing Project Maven. It called for faster adoption of machine learning and gave the team an initial task supporting the campaign against ISIS. The date rules out the Wuzhen match as the trigger. The mission also shows what a China-centered account would miss. Counterterrorism and long-term competition both figured in the Pentagon’s case for AI.",
+          "sources": [
+            "K04",
+            "K03",
+            "D14"
+          ]
+        },
+        {
+          "text": "The three men’s collaborations can be traced without assigning them fixed parts. Carter recruited Schmidt and responded to his board. Work had helped write the strategy and built support inside the department. Schmidt and Work then chaired and vice-chaired the congressionally created National Security Commission on Artificial Intelligence (NSCAI). With two other commissioners they submitted joint House testimony in 2020. In 2021 Schmidt put Work on the founding board of his private Special Competitive Studies Project (SCSP). The launch statement explicitly credited Carter’s invitation and Schmidt’s experience at NSCAI. This sequence establishes several decisions by different people. The claim that Carter privately devised a common strategy for all three remains open.",
+          "sources": [
+            "P01",
+            "D16",
+            "P04",
+            "D23",
+            "P08",
+            "P14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kissinger",
+      "place": "Schmidt and Kissinger",
+      "title": "Kissinger helped shape the argument and supplied a model for the institution",
+      "paragraphs": [
+        {
+          "text": "Schmidt later recalled persuading Henry Kissinger to hear DeepMind cofounder Demis Hassabis speak at Bilderberg. The timing matters to the question of pre-match intent. Writing in 2018, Kissinger placed a talk about a forthcoming Go challenge roughly three years earlier, pointing to 2015. The introduction to TIME’s 2021 interview dates the Bilderberg encounter to 2016. Schmidt confirmed who invited whom in a 2024 interview, without supplying the year. Both accounts put the encounter before Wuzhen. Whether it also preceded Seoul remains unresolved. Neither describes a plan to provoke Beijing.",
+          "sources": [
+            "K08",
+            "K09",
+            "K10"
+          ]
+        },
+        {
+          "text": "Kissinger described a series of seminars organized by Schmidt, followed by a year of Sunday meetings with computer scientist Daniel Huttenlocher. In their 2019 essay The Metamorphosis, the three asked what becomes of human judgment when people can use a machine’s conclusions without understanding how it reached them. Arms control made the problem concrete. A government that gains an advantage by keeping a system opaque has a reason to resist the disclosure its rival would need to verify an agreement.",
+          "sources": [
+            "K09",
+            "K11"
+          ]
+        },
+        {
+          "text": "The three developed the argument in The Age of AI and Our Human Future (2021). Discussing the book, Kissinger explained how fear of a faster adversary could lead each side to automate decisions its leaders would otherwise want to review. Schmidt proposed that governments agree to mutual limits on the speed of such systems. That proposal for reciprocal restraint belongs in the record alongside his calls for US leadership.",
+          "sources": [
+            "K09",
+            "K13"
+          ]
+        },
+        {
+          "text": "Kissinger also supplied a precedent for organizing policy advice. When Schmidt launched SCSP on October 5, 2021, he identified Nelson Rockefeller’s 1956 Special Studies Project, directed by Kissinger, as its model. Kissinger endorsed the new project in the launch announcement that named Work to its board. A single document connects the writers, the former deputy secretary and the institution that carried their competitiveness agenda forward.",
+          "sources": [
+            "P14"
+          ]
+        },
+        {
+          "text": "In Genesis (2024), published after Kissinger’s death, the third author was former Microsoft executive Craig Mundie. In a Foreign Affairs essay drawn from the book, the three described an AI security dilemma. A state fears that its competitor might gain a decisive lead and moves to protect its own position. Its competitor has the same reason to act. Read beside Schmidt’s 2017 speech, the later essay gives a name to the kind of feedback he had helped produce in public debate. It is evidence of what the authors understood by 2024.",
+          "sources": [
+            "K12",
+            "K14",
+            "O18"
+          ]
+        }
+      ]
+    }
+  ],
+  "focused_update": "2026-12-03",
   "decision_cases": [
     {
       "id": "japan",
@@ -4488,30 +4981,47 @@ window.ARCHIVE = {
     {
       "id": "washington",
       "place": "United States",
-      "title": "Work sells a strategy, Carter acts on advice, Schmidt makes a national appeal",
+      "title": "Schmidt makes the audience in Wuzhen part of his case in Washington",
       "paragraphs": [
         {
-          "text": "Defense Secretary Chuck Hagel announced the Third Offset, a strategy for sustaining US military advantage, in November 2014. On April 28, 2016, his deputy Robert Work cited AlphaGo’s 4–1 win in Brussels to explain why the Pentagon wanted to invest in machine learning. The record identifies the official, the audience and the argument. It supplies no changed vote or budget line attributable to his use of the game.",
+          "text": "In April 2017, DeepMind announced that the Go matches at Wuzhen would include a forum with leading Chinese AI experts. Google and DeepMind held it on May 24. Schmidt spoke there as Alphabet’s executive chairman. He singled out Baidu, Tencent and Alibaba as companies that could put Google’s open-source software, TensorFlow, to commercial use. Chinese participation was one of the organizers’ stated aims.",
           "sources": [
-            "D14",
-            "D15"
+            "O15",
+            "K06",
+            "K05"
           ]
         },
         {
-          "text": "Ash Carter had named Schmidt to lead the Pentagon’s innovation advisory board on March 2, a week before the Seoul series. In October the board recommended a defense AI research institute. On October 28 Carter credited the board, chose a virtual center model and directed the Defense Innovation Unit Experimental to pilot a prize challenge. Here a decision-maker explicitly accepted and modified a proposal. Carter’s explanation does not credit AlphaGo for that choice.",
+          "text": "On November 1 at the Center for a New American Security (CNAS), Paul Scharre asked where the US stood relative to China. Schmidt cited two things he had seen himself. One was Beijing’s published AI plan. The other was the turnout of Chinese computer scientists at Wuzhen, from which he inferred that China would put the technology to military as well as commercial use. Scharre then asked what Washington should do. Schmidt called for a national strategy, research funding and the recruitment of talent. Earlier that day he had pressed for faster Pentagon adoption and revived his advisory board’s proposal for an AI institute. Robert Work was in the room.",
           "sources": [
-            "P01",
-            "C01",
-            "D16"
-          ]
-        },
-        {
-          "text": "At the November 1, 2017 CNAS summit, Schmidt recalled the Chinese computer scientists he had seen at Wuzhen. He used their attendance and Beijing’s published strategy to argue that the US needed a national strategy and faster Pentagon adoption. He also promoted his board’s institute proposal. The dated record puts Carter’s action a year before this speech. Congress created the National Security Commission on Artificial Intelligence in 2018. By July 2019, Schmidt was its chairman and Work its vice chairman. That is a documented link between the men who used Seoul and Wuzhen to argue for US action. The speech and the statute establish advocacy and enactment separately. Connecting the two would require evidence from the legislators or staff who made the decision.",
-          "sources": [
+            "O17",
             "O18",
-            "D16",
-            "P04",
-            "D23"
+            "C01"
+          ]
+        },
+        {
+          "text": "The escalation here was in the policy Schmidt urged. In China he had encouraged firms to adopt AI. In Washington he portrayed Chinese interest at an event his company helped convene as grounds for a larger American commitment. Beijing had published its own ambitions, and its policy work predated the matches. The audience itself could tell Schmidt who was interested. His claim about how the Chinese military would act was an inference.",
+          "sources": [
+            "K05",
+            "O15",
+            "O18",
+            "D03",
+            "O17"
+          ]
+        },
+        {
+          "text": "The distinction matters for what Schmidt could have expected. Before Wuzhen the organizers explicitly anticipated Chinese scientific participation. A pre-match instruction, memo or exchange showing that Schmidt sought a Chinese military response, or planned to use that response in Washington, has yet to surface in the records reviewed. At CNAS he accepted fear or leadership as routes to mobilization, while expressing hope an arms race could be avoided. The transcript records that appeal. A dated account from a legislator or budget official would be needed to credit it with a specific appropriation.",
+          "sources": [
+            "O15",
+            "O18"
+          ]
+        },
+        {
+          "text": "Two corrections to the speech matter. The Ke Jie matches took place in Wuzhen on May 23–27, 2017. The system that won was AlphaGo Master. DeepMind described the separately trained AlphaGo Zero in October.",
+          "sources": [
+            "O15",
+            "O16",
+            "K07"
           ]
         }
       ]

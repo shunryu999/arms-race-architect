@@ -23,3 +23,7 @@
 .reading-case .reading-sources { margin: -3px 0 18px; }
 .reading-return { margin: 32px 0 0; }
 @media(max-width: 720px) { .company-grid { grid-template-columns: 1fr; gap: 16px; } }
+
+.pivot-event { scroll-margin-top: 75px; border-top: 3px solid var(--accent); }
+.pivot-event .event-date { color: var(--accent); }
+.event-reading { font-size: 14px; }

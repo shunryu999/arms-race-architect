@@ -8,7 +8,19 @@ const access={full_text:'Full text inspected',excerpt:'Excerpt inspected',metada
 const nodeLabels={'Eric and Wendy Schmidt Fund for Strategic Innovation':'Schmidt strategic fund'};
 function showSource(id){const s=sources.get(id);if(!s)return;$('#dialog-content').innerHTML=`<h2>${esc(s.title)}</h2><p>${esc(s.publisher)} · ${esc(s.published_date||'Date not established')} · ${esc(s.type)}</p><p>${esc(s.summary)}</p><dl><dt>Supports</dt><dd>${esc(s.supports)}</dd><dt>Limits</dt><dd>${esc(s.limits)}</dd><dt>Access / locator</dt><dd>${esc(access[s.verification]||s.verification)} · ${esc(s.locator||'See source and research notes')}</dd><dt>Event date / inspected</dt><dd>${esc(s.event_date||'Not specified')} / ${esc(s.accessed_date)}</dd>${s.quote?`<dt>Short excerpt</dt><dd>“${esc(s.quote)}”</dd>`:''}<dt>Source ID</dt><dd>${esc(s.id)}</dd></dl><p><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Open original source</a></p>`;$('#source-dialog').showModal()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-source]');if(b)showSource(b.dataset.source)});$('#close-dialog').onclick=()=>$('#source-dialog').close();$('#source-dialog').addEventListener('click',e=>{if(e.target===$('#source-dialog'))$('#source-dialog').close()});
-function route(){const id=location.hash.slice(1)||'overview';const valid=['overview','timeline','network','money','sources','method'];const v=valid.includes(id)?id:'overview';document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!==v);document.querySelectorAll('[data-view]').forEach(x=>{if(x.dataset.view===v)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')})}window.addEventListener('hashchange',route);route();
+function route() {
+ const anchor = location.hash.slice(1) || 'overview';
+ const views = ['overview', 'timeline', 'network', 'money', 'sources', 'method'];
+ const view = views.includes(anchor) ? anchor : 'overview';
+ document.querySelectorAll('.view').forEach(section => { section.hidden = section.id !== view; });
+ document.querySelectorAll('[data-view]').forEach(link => {
+  if (link.dataset.view === view) link.setAttribute('aria-current', 'page');
+  else link.removeAttribute('aria-current');
+ });
+ if (anchor === 'company-interests') document.getElementById(anchor).scrollIntoView();
+}
+window.addEventListener('hashchange', route);
+route();
 $('#nav-count').textContent=D.sources.length;
 $('#stats').innerHTML=[['2001–2026','Core period · historical context before 2001'],[D.sources.length,'Source records'],[D.claims.length,'Claims with evidence status'],[D.edges.length,'Sourced relationships']].map(x=>`<div class="stat"><strong>${esc(x[0])}</strong><span>${esc(x[1])}</span></div>`).join('');
 $('#claims').innerHTML=D.claims.map((c,i)=>`<details class="claim"><summary><span class="claim-num">${String(i+1).padStart(2,'0')}</span><span class="claim-title">${esc(c.title)}</span><span class="badge ${esc(c.status.toLowerCase().replaceAll(' ','-'))}">${esc(c.status)}</span></summary><div class="claim-body"><p>${esc(c.finding)}</p><p class="source-limit"><b>Limit:</b> ${esc(c.limit)}</p>${citations(c.sources)}</div></details>`).join('');

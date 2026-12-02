@@ -1668,7 +1668,7 @@ window.ARCHIVE = {
         "counterevidence"
       ],
       "accessed_date": "2026-10-06",
-      "evidence_group": "R13",
+      "evidence_group": "SWIFT-MEMO-2025",
       "locator": "See source and branch research notes"
     },
     {
@@ -1776,7 +1776,7 @@ window.ARCHIVE = {
         "2026"
       ],
       "accessed_date": "2026-10-06",
-      "evidence_group": "R17",
+      "evidence_group": "PERENNIAL-IDIQ-2026",
       "locator": "See source and branch research notes"
     },
     {
@@ -2323,6 +2323,462 @@ window.ARCHIVE = {
         "AI-action-plan"
       ],
       "evidence_group": "C04"
+    },
+    {
+      "id": "D01",
+      "title": "Robin Li proposes a national China Brain program",
+      "publisher": "Xinhua · CPPCC speech",
+      "published_date": "2015-03-09",
+      "event_date": "2015-03-09",
+      "url": "https://www.xinhuanet.com/politics/2015lh/2015-03/09/c_134051823.htm",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Robin Li asked for national backing for an AI platform in his March CPPCC address.",
+      "supports": "A named advocate and a dated proposal before the Fan Hui games.",
+      "limits": "The speech records a proposal. The ministry’s response identifies which ideas government took up.",
+      "locator": "Li’s March 9 address",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D01"
+    },
+    {
+      "id": "D02",
+      "title": "Reply to CPPCC proposal 1974 on China Brain",
+      "publisher": "China Ministry of Science and Technology",
+      "published_date": "2016-03-04",
+      "event_date": "2015-09-02",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/jyta/201603/t20160304_124458.html",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The ministry described interagency consultation and incorporating the proposal’s ideas into Internet Plus.",
+      "supports": "Government uptake and an invitation to corporate experts before the first AlphaGo match.",
+      "limits": "The letter concerns Internet Plus and related research. It does not approve the later national AI plan.",
+      "locator": "Document date, opening and sections I–II",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D02"
+    },
+    {
+      "id": "D03",
+      "title": "Wu Fei on the origins of China’s AI 2.0 program",
+      "publisher": "Zhejiang University · Beijing Normal University host",
+      "published_date": "2019-01-22",
+      "event_date": "2016-05-17",
+      "url": "https://cit.bnu.edu.cn/docs/2019-01/20190122181942362560.pdf",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Wu’s retrospective presentation reproduces the project proposal and dated March and May 2016 meeting materials.",
+      "supports": "A July 2015 discussion, December study approval, a March launch, a May submission and September planning work.",
+      "limits": "The displayed project minutes and the presenter’s later timeline have different evidentiary weight. They supply no prior deadline for a State Council decision.",
+      "locator": "Search the slides for 2016年5月17日 and 2015年12月",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D03"
+    },
+    {
+      "id": "D04",
+      "title": "Heading toward Artificial Intelligence 2.0",
+      "publisher": "Pan Yunhe · Engineering",
+      "published_date": "2016-12",
+      "event_date": "2016",
+      "url": "https://www.engineering.org.cn/engi/EN/1159830677623464248",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The project leader used the Lee Sedol result to explain rising expectations and his broader AI 2.0 research agenda.",
+      "supports": "A named Chinese planner publicly invoked AlphaGo in the year of the Seoul games.",
+      "limits": "His argument in print does not identify what persuaded a particular official.",
+      "locator": "Introduction and Big-data-based AI",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D04"
+    },
+    {
+      "id": "D05",
+      "title": "Beijing Plans for AI to Be Made in China by 2030",
+      "publisher": "AI Business · contemporaneous account",
+      "published_date": "2017-07-20",
+      "event_date": "2017-07-20",
+      "url": "https://aibusiness.com/verticals/beijing-plans-for-ai-to-be-made-in-china-by-2030",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "A publication-day account relays two government consultants’ recollections of the Seoul result’s impact on politicians.",
+      "supports": "Participants reported greater political receptivity to funding as the national plan was released.",
+      "limits": "The advisers are unnamed. Later citations of the same interviews are not further witnesses. No appropriation or change in deadline is identified.",
+      "locator": "AlphaGO section, paragraphs on the two professors",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D05"
+    },
+    {
+      "id": "D06",
+      "title": "China expects greater AI support",
+      "publisher": "Xinhua via China News Service",
+      "published_date": "2016-03-10",
+      "event_date": "2016-03",
+      "url": "https://www.ecns.cn/2016/03-10/202230.shtml",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Xinhua interviewed industry advocates during the Two Sessions and described iFLYTEK chairman Liu Qingfeng’s proposal.",
+      "supports": "During the Seoul series Liu pressed for national labs and pilot zones. Baidu’s Robin Li was pressing for autonomous-driving policy.",
+      "limits": "The report places the game and lobbying in the same political meeting. It does not establish that either company won a designation because of the game.",
+      "locator": "Opening through the discussion of the draft five-year plan",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D06"
+    },
+    {
+      "id": "D07",
+      "title": "Launch meeting for the national AI plan and major technology project",
+      "publisher": "China Ministry of Science and Technology",
+      "published_date": "2017-11-20",
+      "event_date": "2017-11-15",
+      "url": "https://most.gov.cn/kjbgz/201711/t20171120_136303.html",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Qin Yong announced Baidu, Alibaba Cloud, Tencent and iFLYTEK as the initial national open innovation platform hosts.",
+      "supports": "Baidu and iFLYTEK secured named institutional roles in fields of commercial interest to them.",
+      "limits": "A designation supplies no award value or reason for selecting one firm over another. Open platforms differ from Liu’s proposed national labs.",
+      "locator": "Paragraph listing 首批国家新一代人工智能开放创新平台",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D07"
+    },
+    {
+      "id": "D08",
+      "title": "Ministry’s chronology of South Korea’s intelligent-information strategy",
+      "publisher": "Korean Ministry of Science, ICT and Future Planning · GIST copy",
+      "published_date": "2016-04-28",
+      "event_date": "2016-01-18",
+      "url": "https://www.gist.ac.kr/kr/html/sub04/040303.html?file_id=27108&mode=D&no=135130",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The ministry traced consultations to 2015 and its plan to prepare a national strategy to a January 18 briefing.",
+      "supports": "The government had an agenda before DeepMind publicly disclosed the Fan Hui result.",
+      "limits": "The ministry’s April account does not show that January planning fixed the later funding total or institute opening date.",
+      "locator": "Page 1, ministry work report and March 17 meeting",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D08"
+    },
+    {
+      "id": "D09",
+      "title": "Government announces five-year investment in intelligent information industries",
+      "publisher": "Republic of Korea Policy Briefing",
+      "published_date": "2016-03-17",
+      "event_date": "2016-03-17",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148811005",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "President Park convened industry and researchers. Minister Choi announced planned public investment of ₩1 trillion over 2016–20 and an institute initially backed by six companies.",
+      "supports": "Names the decision-makers, the planned commitment and the match as the occasion for heightened public interest.",
+      "limits": "The strategy covers a broader industry than AI alone. The five-year figure is planned public investment, not the institute’s budget or verified expenditure.",
+      "locator": "Paragraphs on Park, Choi, the five-year strategy and the six firms",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D09"
+    },
+    {
+      "id": "D10",
+      "title": "Park to set up science and technology council to overhaul R&D",
+      "publisher": "Yonhap News Agency",
+      "published_date": "2016-03-17",
+      "event_date": "2016-03-17",
+      "url": "https://en.yna.co.kr/view/AEN20160317009452315",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Yonhap described the presidential meeting as hastily arranged and reported Park’s assessment of AlphaGo.",
+      "supports": "Contemporaneous evidence of urgency in convening presidential and industry support.",
+      "limits": "No earlier cabinet or institute opening date is specified.",
+      "locator": "Paragraphs on the timing of the meeting and Park’s remarks",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D10"
+    },
+    {
+      "id": "D11",
+      "title": "Private intelligence technology research institute opens in Pangyo",
+      "publisher": "ETNews",
+      "published_date": "2016-10-11",
+      "event_date": "2016-10-11",
+      "url": "https://www.etnews.com/20161011000306",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "AIRI opened in Pangyo. Seven corporate founders contributed ₩3 billion each and the organization had registered in August.",
+      "supports": "A realized institution and ₩21 billion of company capital, distinct from the March government plan.",
+      "limits": "The opening does not verify the government’s whole five-year investment.",
+      "locator": "Opening and founding-company list",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D11"
+    },
+    {
+      "id": "D12",
+      "title": "Dwango announces the DeepZenGo project",
+      "publisher": "Dwango",
+      "published_date": "2016-03-01",
+      "event_date": "2016-03-01",
+      "url": "https://dwango.co.jp/news/6490565804551904255/",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Dwango announced resources for the existing Zen developers, collaborators and access to hardware and workspace.",
+      "supports": "A named sponsor committed concrete resources before play in Seoul.",
+      "limits": "The company did not price its in-kind support or identify an earlier launch schedule.",
+      "locator": "Launch announcement and member roles",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D12"
+    },
+    {
+      "id": "D13",
+      "title": "Japan’s Zen team requests computing support to challenge AlphaGo",
+      "publisher": "INTERNET Watch · Shigeru Nagasawa",
+      "published_date": "2016-03-01",
+      "event_date": "2016-03-01",
+      "url": "https://internet.watch.impress.co.jp/docs/news/746184.html",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Launch-day reporting describes Yoji Ojima and colleagues asking Dwango for GPU access after publication of the AlphaGo paper. Dwango agreed.",
+      "supports": "The demonstration can be linked to a specific request and to the sponsor’s acceptance.",
+      "limits": "The Zen software already existed. The report documents the request after publication, not a pre-existing written request to this sponsor.",
+      "locator": "Opening three paragraphs of the launch report",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D13"
+    },
+    {
+      "id": "D14",
+      "title": "Fiscal 2017 authorization hearing on the Third Offset Strategy",
+      "publisher": "US Senate Armed Services Committee",
+      "published_date": "2016-04-12",
+      "event_date": "2016-04-12",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-114shrg25921/html/CHRG-114shrg25921.htm",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The hearing recalled Secretary Chuck Hagel announcing the Third Offset Strategy in November 2014.",
+      "supports": "Establishes an existing modernization agenda before AlphaGo.",
+      "limits": "The hearing and Robert Work’s later Brussels speech are separate occasions.",
+      "locator": "April 12 hearing, opening statement",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D14"
+    },
+    {
+      "id": "D15",
+      "title": "Remarks by Deputy Secretary Work on Third Offset Strategy",
+      "publisher": "US Defense Department",
+      "published_date": "2016-04-28",
+      "event_date": "2016-04-28",
+      "url": "https://www.war.gov/News/Speeches/Speech/Article/753482/remarks-by-deputy-secretary-work-on-third-offset-strategy/",
+      "type": "primary",
+      "verification": "excerpt",
+      "accessed_date": "2026-12-02",
+      "summary": "In Brussels, Work invoked the 4–1 Go result to explain the Pentagon’s interest in machine learning.",
+      "supports": "An identified official used the match while advocating an existing defense strategy.",
+      "limits": "The speech excerpt documents public persuasion. It does not record a changed appropriation, contract or deadline.",
+      "locator": "Brussels remarks, passage beginning with Google’s AlphaGo program",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D15"
+    },
+    {
+      "id": "D16",
+      "title": "The Path to an Innovative Future for Defense",
+      "publisher": "Ash Carter · Harvard Belfer Center reprint",
+      "published_date": "2016-10-28",
+      "event_date": "2016-10-28",
+      "url": "https://www.belfercenter.org/publication/remarks-path-innovative-future-defense-csis-third-offset-strategy-conference",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Carter accepted parts of the Defense Innovation Board’s advice and directed DIUx to pilot a machine-learning prize challenge.",
+      "supports": "A decision-maker explicitly credited the board and specified an implementation step.",
+      "limits": "Carter chose a virtual center model. His explanation supplies no direct link between the Go result and the decision.",
+      "locator": "Remarks on the board’s first recommendations, especially the second action",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D16"
+    },
+    {
+      "id": "D17",
+      "title": "Yang Jun’an describes negotiations over a Ke Jie match",
+      "publisher": "Sina Sports",
+      "published_date": "2016-06-04",
+      "event_date": "2016-06-04",
+      "url": "https://sports.sina.com.cn/go/2016-06-04/doc-ifxsvenx3277036.shtml?from=wap",
+      "type": "reporting",
+      "verification": "excerpt",
+      "accessed_date": "2026-12-02",
+      "summary": "Yang described several contacts between Google and the Chinese Weiqi Association and the parties’ interest in a match in 2016.",
+      "supports": "Named contemporaneous confirmation that negotiations had advanced after Seoul.",
+      "limits": "The eventual Wuzhen event took place in 2017, beyond the expressed target.",
+      "locator": "Wuxi news conference, account of Yang’s response",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D17"
+    },
+    {
+      "id": "D18",
+      "title": "SandboxAQ launch announcement and board appointment",
+      "publisher": "SandboxAQ",
+      "published_date": "2022-03-22",
+      "event_date": "2022-03-22",
+      "url": "https://www.sandboxaq.com/press/sandbox-aq-launches-with-customers-vodafone-softbank-mobile-mt-sinai-health-system-and-prominent-investors-including-t-rowe-price-eric-schmidt-breyer-capital-guggenheim-partners-and-thomas-tull",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The Alphabet spinout named Eric Schmidt as an investor and chairman at launch.",
+      "supports": "Precisely identifies his financing and governance roles when the company became independent.",
+      "limits": "The release gives no personal investment amount, stake at the later award date or return.",
+      "locator": "Title and board announcement",
+      "tags": [
+        "Company interests"
+      ],
+      "evidence_group": "D18"
+    },
+    {
+      "id": "D19",
+      "title": "Contract FA701421C0027 to Rebellion Defense",
+      "publisher": "USAspending · US Treasury",
+      "published_date": null,
+      "event_date": "2021-07-28",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA701421C0027_9700_-NONE-_-NONE-",
+      "type": "primary",
+      "verification": "metadata",
+      "accessed_date": "2026-12-02",
+      "summary": "Federal award record for a Space Force operational reporting contract to Rebellion.",
+      "supports": "An actual 2021 contract distinct from the 2020 multiple-award vehicle.",
+      "limits": "Use transaction records for dollars obligated. The searchable federal summary identifies recipient, date and award number.",
+      "locator": "Award summary and period of performance",
+      "tags": [
+        "Company interests"
+      ],
+      "evidence_group": "FA701421C0027"
+    },
+    {
+      "id": "D20",
+      "title": "Transaction history for Rebellion contract FA701421C0027",
+      "publisher": "GovTribe · federal award data",
+      "published_date": null,
+      "event_date": "2021-07-28",
+      "url": "https://govtribe.com/award/federal-contract-award/definitive-contract-fa701421c0027",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The transaction table shows a $1.5 million initial obligation on July 28, 2021.",
+      "supports": "A funded action identifiable by date and award ID, independent of the 2020 program ceiling.",
+      "limits": "The initial obligation is neither lifetime receipts nor profit. The federal record and this transcription reflect the same transaction.",
+      "locator": "Federal Obligation table, original award row",
+      "tags": [
+        "Company interests"
+      ],
+      "evidence_group": "FA701421C0027"
+    },
+    {
+      "id": "D21",
+      "title": "Ukraine and Swift Beat sign memorandum on scaling up production",
+      "publisher": "Ukraine Ministry of Defence",
+      "published_date": "2025-07-03",
+      "event_date": "2025-07-03",
+      "url": "https://mod.gov.ua/en/news/ukraine-and-swift-beat-have-signed-a-memorandum-on-scaling-up-the-production-of-unmanned-systems",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Minister Rustem Umerov and Swift Beat CEO Eric Schmidt signed a memorandum covering interceptor and strike systems, with deliveries at production cost.",
+      "supports": "Schmidt personally represented a weapons manufacturer in a state production agreement.",
+      "limits": "The ministry announced terms and intended output. The text does not itemize deliveries, realized earnings or an individual payout.",
+      "locator": "Signatories, production categories and pricing terms",
+      "tags": [
+        "Company interests"
+      ],
+      "evidence_group": "SWIFT-MEMO-2025"
+    },
+    {
+      "id": "D22",
+      "title": "Senate Armed Services chair describes Perennial contract ceiling",
+      "publisher": "Office of Senator Roger Wicker",
+      "published_date": "2026-05-20",
+      "event_date": "2026-05",
+      "url": "https://www.wicker.senate.gov/2026/05/20/chairman-wicker-commends-pentagon-for-accelerating-counter-drone-production-with-new-contract/",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The committee chairman identified Perennial and a three-year ordering agreement with a $500 million ceiling.",
+      "supports": "The upper bound on potential orders is explicit.",
+      "limits": "Individual orders and obligated amounts require their own records.",
+      "locator": "Background paragraph on the contract terms",
+      "tags": [
+        "Company interests"
+      ],
+      "evidence_group": "PERENNIAL-IDIQ-2026"
+    },
+    {
+      "id": "D23",
+      "title": "Initial report to Congress, July 2019",
+      "publisher": "National Security Commission on Artificial Intelligence",
+      "published_date": "2019-07-31",
+      "event_date": "2019-07-31",
+      "url": "https://epic.org/wp-content/uploads/privacy/NSCAI-initial-report-073119.pdf",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "The commission’s initial report names Eric Schmidt chairman and Robert Work vice chairman.",
+      "supports": "Two advocates who had publicly invoked AlphaGo came to lead the same federal commission.",
+      "limits": "Shared leadership establishes institutional continuity. The initial report does not establish why Congress created the body.",
+      "locator": "Letter to congressional leadership and membership summary",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D23"
+    },
+    {
+      "id": "D24",
+      "title": "Chinese Academy of Engineering launches its AI 2.0 strategy study",
+      "publisher": "Chinese Academy of Engineering",
+      "published_date": "2016-04-21",
+      "event_date": "2016-03-22",
+      "url": "https://en.cae.cn/cae/html/main/col84/2016-04/21/20160421165634586837405_1.html",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-02",
+      "summary": "Pan Yunhe chaired the March 22 project launch. Academy president Zhou Ji asked the team to develop actionable proposals for a national program.",
+      "supports": "The Academy’s own contemporary account identifies the request for policy advice and the person who made it.",
+      "limits": "The meeting followed Seoul. The official report does not credit the game for Zhou’s instruction or assign a revised deadline.",
+      "locator": "Closing intervention by Zhou Ji",
+      "tags": [
+        "AlphaGo decisions"
+      ],
+      "evidence_group": "D24"
     }
   ],
   "claims": [
@@ -2353,6 +2809,22 @@ window.ARCHIVE = {
       ]
     },
     {
+      "title": "Existing projects gained resources and political attention after AlphaGo",
+      "status": "Documented",
+      "finding": "The Zen developers won computing support from Dwango after the Fan Hui publication. South Korea convened a presidential meeting following Seoul and seven firms ultimately financed a research institute. Chinese planning minutes show that Pan Yunhe’s group already had an approved study before Seoul.",
+      "limit": "A change in political attention, a resource commitment and an earlier approval date are different outcomes. The records do not measure months gained for a national plan.",
+      "sources": [
+        "D12",
+        "D13",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D03",
+        "D05"
+      ]
+    },
+    {
       "title": "He openly treated fear as a means of mobilization",
       "status": "Documented",
       "finding": "The CNAS transcript presents fear of China and a desire for leadership as acceptable routes to the national investment effort Schmidt sought. This is direct evidence that he was trying to produce a political response, not merely describing a competition already under way.",
@@ -2373,7 +2845,10 @@ window.ARCHIVE = {
         "O15",
         "O17",
         "O18",
-        "O20"
+        "O20",
+        "D02",
+        "D03",
+        "D05"
       ]
     },
     {
@@ -2412,19 +2887,22 @@ window.ARCHIVE = {
       ]
     },
     {
-      "title": "Capital matters because it builds capacity and constituencies",
-      "status": "Inference",
-      "finding": "Investment in defense and AI companies, policy advocacy and public procurement together help form an industrial base with a stake in continued mobilization. Rebellion, Perennial and SandboxAQ provide distinct records of how private organization and public demand intersect.",
-      "limit": "Each relationship and funding category must be traced. A linked company’s award alone cannot establish who influenced selection or which policy caused it.",
+      "title": "Schmidt backed government contractors and led a weapons manufacturer",
+      "status": "Documented",
+      "finding": "As federal AI commission chair, Schmidt also served on the board of Rebellion Defense, which received US military business. SandboxAQ named him an investor and chairman at launch. Perennial Autonomy received US counter-drone agreements and is reported to have his financial backing. As Swift Beat CEO he signed a weapons-production memorandum with Ukraine.",
+      "limit": "The records establish business roles and company-level awards. A claim that Schmidt steered a selection or personally collected a particular sum would require additional evidence. Ukraine specified delivery at cost under the Swift Beat memorandum.",
       "sources": [
-        "P03",
         "P05",
-        "P09",
-        "R16",
-        "R17",
-        "R18",
+        "D23",
+        "P08",
+        "D19",
+        "D20",
+        "D18",
         "R19",
-        "R20"
+        "R16",
+        "D22",
+        "R18",
+        "D21"
       ]
     },
     {
@@ -2452,7 +2930,7 @@ window.ARCHIVE = {
     {
       "title": "The strongest case is cumulative construction",
       "status": "Inference",
-      "finding": "The critical sequence is AlphaGo’s political interpretation, the call for national mobilization, commission work, proposed resources, institutional continuation and industrial capacity. Schmidt’s importance lies in repeatedly connecting these stages over years. This can be argued without making an individual investment return the purpose of the story.",
+      "finding": "The critical sequence is AlphaGo’s political interpretation, the call for national mobilization, commission work, proposed resources, institutional continuation and industrial capacity. Schmidt’s importance lies in repeatedly connecting these stages over years.",
       "limit": "Evidence is strongest for agenda-setting and institutional continuity. The contribution of each intervention to rival behavior and subsequent US decisions needs process tracing, with alternative explanations retained.",
       "sources": [
         "G01",
@@ -2560,6 +3038,17 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2015-03-09",
+      "track": "policy",
+      "title": "Robin Li proposes China Brain",
+      "description": "At the CPPCC, Baidu’s CEO asks for state support for an AI platform. The ministry later credits the proposal in drafting Internet Plus.",
+      "caveat": "The ministry response is dated September 2, 2015 and was posted on March 4, 2016.",
+      "sources": [
+        "D01",
+        "D02"
+      ]
+    },
+    {
       "date": "2015-07-01",
       "track": "technology",
       "title": "China already prioritizes AI",
@@ -2570,6 +3059,17 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2015-12",
+      "track": "policy",
+      "title": "Chinese Academy of Engineering approves Pan Yunhe’s AI strategy study",
+      "description": "Pan and colleagues had discussed AI 2.0 in July. The formal study preceded publication of AlphaGo’s Fan Hui result.",
+      "caveat": "A strategy study preceded approval of a national plan.",
+      "sources": [
+        "D03",
+        "O11"
+      ]
+    },
+    {
       "date": "2016-01-27",
       "track": "technology",
       "title": "The AlphaGo research paper is published",
@@ -2577,6 +3077,17 @@ window.ARCHIVE = {
       "caveat": "DeepMind’s technical achievement supplies the object of later political interpretation.",
       "sources": [
         "O11"
+      ]
+    },
+    {
+      "date": "2016-03-01",
+      "track": "technology",
+      "title": "Dwango backs Japan’s DeepZenGo project",
+      "description": "Ojima and colleagues secure computing support after the Fan Hui paper and before the Seoul series.",
+      "caveat": "Dwango supplied hardware and workspace. The program Zen already existed.",
+      "sources": [
+        "D12",
+        "D13"
       ]
     },
     {
@@ -2601,6 +3112,39 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2016-03-17",
+      "track": "policy",
+      "title": "Park and Choi announce South Korea’s investment strategy",
+      "description": "After Seoul, a presidential meeting brings together ministers, researchers and corporate partners. Choi presents a five-year ₩1 trillion public investment plan.",
+      "caveat": "The ministry had already reported its intention to develop a strategy on January 18.",
+      "sources": [
+        "D08",
+        "D09",
+        "D10"
+      ]
+    },
+    {
+      "date": "2016-04-28",
+      "track": "policy",
+      "title": "Robert Work uses AlphaGo to explain the Third Offset",
+      "description": "The deputy defense secretary invokes the 4–1 result in Brussels while advocating military investment in machine learning.",
+      "caveat": "The strategy was announced in November 2014.",
+      "sources": [
+        "D14",
+        "D15"
+      ]
+    },
+    {
+      "date": "2016-05-17",
+      "track": "policy",
+      "title": "Pan’s team reviews its proposal for a national AI program",
+      "description": "Minutes record Pan asking colleagues to revise and submit the AI 2.0 proposal.",
+      "caveat": "The meeting minutes are reproduced in a 2019 presentation.",
+      "sources": [
+        "D03"
+      ]
+    },
+    {
       "date": "2016-08-15",
       "track": "policy",
       "title": "A Chinese military article draws lessons from AlphaGo",
@@ -2608,6 +3152,28 @@ window.ARCHIVE = {
       "caveat": "Interpretation is documented; budgetary or strategic causation is not isolated. Republication dated August 16.",
       "sources": [
         "O14"
+      ]
+    },
+    {
+      "date": "2016-10-11",
+      "track": "technology",
+      "title": "South Korea’s AI research institute opens in Pangyo",
+      "description": "Seven companies contribute a combined ₩21 billion in private capital.",
+      "caveat": "The founding capital is distinct from the five-year public investment plan.",
+      "sources": [
+        "D09",
+        "D11"
+      ]
+    },
+    {
+      "date": "2016-10-28",
+      "track": "policy",
+      "title": "Ash Carter accepts a version of the board’s machine-learning proposal",
+      "description": "Carter directs DIUx to pilot a prize challenge under a virtual center model.",
+      "caveat": "His account credits the board. The match’s influence on his decision remains unknown.",
+      "sources": [
+        "C01",
+        "D16"
       ]
     },
     {
@@ -2651,6 +3217,17 @@ window.ARCHIVE = {
       "sources": [
         "P02",
         "O18"
+      ]
+    },
+    {
+      "date": "2017-11-15",
+      "track": "policy",
+      "title": "China names its first four national AI platform hosts",
+      "description": "Baidu is named for autonomous driving and iFLYTEK for speech. Alibaba Cloud and Tencent also receive roles.",
+      "caveat": "The platform assignments carry no award amount in the announcement.",
+      "sources": [
+        "D06",
+        "D07"
       ]
     },
     {
@@ -2733,6 +3310,18 @@ window.ARCHIVE = {
       "sources": [
         "P11",
         "P12"
+      ]
+    },
+    {
+      "date": "2021-07-28",
+      "track": "capital",
+      "title": "Rebellion receives a Space Force reporting contract",
+      "description": "Federal contract FA701421C0027 records the award. Transaction data show an initial obligation of $1.5 million.",
+      "caveat": "This award is distinct from the 2020 Air Force contracting vehicle.",
+      "sources": [
+        "D19",
+        "D20",
+        "P09"
       ]
     },
     {
@@ -3143,11 +3732,12 @@ window.ARCHIVE = {
     },
     {
       "to": "Rebellion Defense",
-      "relation": "reported board member",
+      "relation": "board member",
       "type": "corporate",
-      "date": "2021",
-      "note": "Board role reported in round coverage; current role not assumed.",
+      "date": "2019 / 2021",
+      "note": "The CEO named Schmidt as a director in 2019. Financing coverage identified him on the board in 2021.",
       "sources": [
+        "P05",
         "P13"
       ],
       "from": "Eric Schmidt"
@@ -3156,9 +3746,10 @@ window.ARCHIVE = {
       "to": "SandboxAQ",
       "relation": "listed investor",
       "type": "financial",
-      "date": "2026",
-      "note": "Investor status is public; equity fraction is not supplied by the announcement.",
+      "date": "2022 / 2026",
+      "note": "The launch named him an investor and chairman. Later company materials also list him as an investor.",
       "sources": [
+        "D18",
         "R20"
       ],
       "from": "Eric Schmidt"
@@ -3355,20 +3946,6 @@ window.ARCHIVE = {
       ]
     },
     {
-      "date": "2021-09",
-      "entity": "Rebellion Defense",
-      "amount": 150000000,
-      "currency": "USD",
-      "display_amount": "$150M",
-      "category": "Collective financing round",
-      "description": "Innovation Endeavors participated alongside other investors.",
-      "relationship": "Schmidt was reported as an existing board member.",
-      "limit": "No disclosed personal check or realized return.",
-      "sources": [
-        "P13"
-      ]
-    },
-    {
       "date": "2021 recommendation",
       "entity": "DoD AI research",
       "amount": 8000000000,
@@ -3383,6 +3960,36 @@ window.ARCHIVE = {
       ]
     },
     {
+      "date": "2021-07-28",
+      "entity": "Rebellion Defense",
+      "amount": 1500000,
+      "currency": "USD",
+      "display_amount": "$1.5M",
+      "category": "Initial contract obligation",
+      "description": "Initial funded action under FA701421C0027 for Space Force operational reporting.",
+      "relationship": "Rebellion’s CEO identified Schmidt as a director in 2019.",
+      "limit": "An obligation to the company. Individual proceeds and lifetime payments are unknown.",
+      "sources": [
+        "D19",
+        "D20",
+        "P05"
+      ]
+    },
+    {
+      "date": "2021-09",
+      "entity": "Rebellion Defense",
+      "amount": 150000000,
+      "currency": "USD",
+      "display_amount": "$150M",
+      "category": "Collective financing round",
+      "description": "Innovation Endeavors participated alongside other investors.",
+      "relationship": "Schmidt was reported as an existing board member.",
+      "limit": "No disclosed personal check or realized return.",
+      "sources": [
+        "P13"
+      ]
+    },
+    {
       "date": "2022-06 committee bill",
       "entity": "DARPA",
       "amount": 75000000,
@@ -3394,20 +4001,6 @@ window.ARCHIVE = {
       "limit": "Final enactment, appropriation and obligation not traced in this edition.",
       "sources": [
         "P16"
-      ]
-    },
-    {
-      "date": "2023-05 reporting",
-      "entity": "D3",
-      "amount": null,
-      "currency": "USD",
-      "display_amount": "> $30M",
-      "category": "Reported fund size",
-      "description": "Reporting describes fundraising beyond a $10m starting fund.",
-      "relationship": "Schmidt is reported as a limited partner.",
-      "limit": "Not his commitment; fundraising and invested capital must be separated.",
-      "sources": [
-        "R06"
       ]
     },
     {
@@ -3426,18 +4019,17 @@ window.ARCHIVE = {
       ]
     },
     {
-      "date": "2025-04 close",
-      "entity": "SandboxAQ",
+      "date": "2023-05 reporting",
+      "entity": "D3",
       "amount": null,
       "currency": "USD",
-      "display_amount": "> $450M",
-      "category": "Collective Series E total",
-      "description": "Company retrospective reports the completed round.",
-      "relationship": "Investor relationship separately established.",
-      "limit": "Includes earlier announced financing; do not add a prior $300m announcement again.",
+      "display_amount": "> $30M",
+      "category": "Reported fund size",
+      "description": "Reporting describes fundraising beyond a $10m starting fund.",
+      "relationship": "Schmidt is reported as a limited partner.",
+      "limit": "Not his commitment; fundraising and invested capital must be separated.",
       "sources": [
-        "R04",
-        "R20"
+        "R06"
       ]
     },
     {
@@ -3453,6 +4045,21 @@ window.ARCHIVE = {
       "sources": [
         "R11",
         "R12"
+      ]
+    },
+    {
+      "date": "2025-04 close",
+      "entity": "SandboxAQ",
+      "amount": null,
+      "currency": "USD",
+      "display_amount": "> $450M",
+      "category": "Collective Series E total",
+      "description": "Company retrospective reports the completed round.",
+      "relationship": "Investor relationship separately established.",
+      "limit": "Includes earlier announced financing; do not add a prior $300m announcement again.",
+      "sources": [
+        "R04",
+        "R20"
       ]
     },
     {
@@ -3493,11 +4100,12 @@ window.ARCHIVE = {
       "display_amount": "$500M",
       "category": "Definitive CHIPS R&D award",
       "description": "Commerce award for AI-assisted semiconductor-materials discovery, with minority government equity.",
-      "relationship": "Company lists Schmidt as an investor.",
+      "relationship": "SandboxAQ named Schmidt as an investor and board chairman at its 2022 launch.",
       "limit": "Not personal receipts. No disbursement schedule or causal NSCAI linkage verified.",
       "sources": [
         "R19",
-        "R20"
+        "R20",
+        "D18"
       ]
     }
   ],
@@ -3537,11 +4145,11 @@ window.ARCHIVE = {
     "O03",
     "O22"
   ],
-  "coverage": "Core chronology: 2001–6 October 2026; historical context from the 1980s. Searches cover the cutoff date; the latest fully inspected dated source is 29 September 2026. An October 2 interview remains a secondary-transcript lead, not a verified original. Public records cannot reveal every private holding or conversation. Excerpt-only and metadata-only records remain labeled. Repeated coverage of a document is not independent corroboration.",
+  "coverage": "Core chronology: 2001–6 October 2026; historical context from the 1980s. Searches cover the cutoff date; the latest fully inspected dated source is 29 September 2026. An October 2 interview remains a secondary-transcript lead, not a verified original. Public records cannot reveal every private holding or conversation. Excerpt-only and metadata-only records remain labeled. Repeated coverage of a document is not independent corroboration. The December 2 update adds decision histories for Japan, South Korea, China and the United States, alongside specific company roles and contracts. The broader chronology retains its October 6 cutoff.",
   "questions": [
     {
-      "title": "Recover the political planning of AlphaGo",
-      "detail": "Seek event planning, corporate approvals, correspondence and contemporary participant accounts. Separate the choice to stage the events, Chinese interpretations, and Schmidt’s later US mobilization. The issue is political deployment, not technical authorship."
+      "title": "Identify which decisions changed after AlphaGo",
+      "detail": "Compare the original Korean cabinet timetable and Chinese planning drafts with the decisions taken after Seoul. Seek an instruction, a budget revision or a participant account that identifies who changed course, when and why."
     },
     {
       "title": "Trace one policy from proposal to implementation",
@@ -3568,8 +4176,8 @@ window.ARCHIVE = {
       "detail": "Preserve forecasts and measure what followed: scientific outputs, public benefit, military capacity and international security. Keep the initial definition of success visible when later rhetoric changes."
     },
     {
-      "title": "Close the remaining source-access gaps",
-      "detail": "Obtain legitimate originals of excerpt-only investigations and missing records. Ownership, disclosures and ethics responses remain relevant supporting research, but individual wealth is not the organizing question."
+      "title": "Trace the public decisions behind company awards",
+      "detail": "Match award and order IDs to evaluation and recusal records. Use contemporaneous ownership disclosures to establish what stake a policy advocate held at the time of each decision."
     }
   ],
   "executive_summary": [
@@ -3585,13 +4193,29 @@ window.ARCHIVE = {
       ]
     },
     {
-      "text": "AlphaGo is an early, revealing episode. DeepMind built the system; Schmidt’s significance lies in its political use. At CNAS in November 2017, he invoked the China visit and Chinese AI ambitions to press for US mobilization, treating fear and leadership as acceptable motivations. NSCAI subsequently translated the competitive agenda into recommendations for research spending and military adoption. SCSP gave it an enduring organization after the commission ended. This is evidence of purposeful political and institutional construction.",
+      "text": "DeepMind’s demonstrations had different consequences for different audiences. Japan’s Zen team used the published Fan Hui result to secure computing facilities. After Seoul, South Korea’s science minister presented an existing strategy at a hastily convened presidential meeting. In China, Pan Yunhe’s strategy study already had approval when the Seoul games began. Pan later cited the result in print. Advisers interviewed when the national plan appeared described greater receptivity to funding.",
       "sources": [
-        "O11",
+        "D12",
+        "D13",
+        "D08",
+        "D09",
+        "D10",
+        "D03",
+        "D04",
+        "D05"
+      ]
+    },
+    {
+      "text": "In the United States, Deputy Defense Secretary Robert Work used the Seoul result to explain a military modernization agenda dating to 2014. Defense Secretary Ash Carter adopted a version of the Schmidt-chaired board’s machine-learning recommendation in October 2016. In November 2017 Schmidt invoked Wuzhen and China’s plan to call for a US national strategy. Carter’s decision preceded that appeal by a year. The available records leave open whether the matches changed a US appropriation or legislative vote.",
+      "sources": [
+        "D14",
+        "D15",
+        "P01",
+        "C01",
+        "D16",
         "O18",
-        "P02",
-        "P11",
-        "P14"
+        "P04",
+        "D23"
       ]
     },
     {
@@ -3604,23 +4228,26 @@ window.ARCHIVE = {
       ]
     },
     {
-      "text": "The evidence is strongest for Schmidt’s role in mobilizing and institutionalizing competition. The next causal tasks are to trace interventions into government decisions, resources and reciprocal responses. His intended effect on China before the AlphaGo events is a further question within that larger investigation. Cooperation and pre-existing security disputes belong in that investigation. Investment matters because it helps build capability and constituencies; proving a personal payout is unnecessary to this argument. Responsibility turns on the competitive order he helped build, its available alternatives, and the dangers he acknowledged while advancing it.",
+      "text": "Schmidt also had direct commercial interests in industries he urged government to develop. While chairing the federal AI commission he backed Rebellion Defense and sat on its board. An Air Force contract for Space Force reporting carried a $1.5 million initial obligation to Rebellion. As Swift Beat CEO, Schmidt signed a memorandum with Ukraine to expand production of interceptor and strike drones at cost. The US military awarded a $5.2 million agreement to Perennial Autonomy, a firm he reportedly backed. Commerce announced a $500 million semiconductor research award to SandboxAQ, which had named him an investor and board chairman. These roles identify companies that gained public business and a policymaker who shared their business interests. The cited records leave his personal returns and his influence on individual selections unresolved.",
       "sources": [
-        "O10",
-        "O15",
-        "O20",
-        "P11",
-        "R10",
-        "R21"
+        "P05",
+        "P08",
+        "D19",
+        "D20",
+        "D21",
+        "R16",
+        "R18",
+        "D18",
+        "R19"
       ]
     }
   ],
-  "editorial_revision": "2026-10-06-construction-of-competition",
+  "editorial_revision": "2026-12-02-alphago-decisions-and-company-interests",
   "framing": {
     "thesis": "Schmidt helped organize AI into a contest for national power through public demonstrations, political persuasion, advisory institutions, funding agendas and enduring coalitions.",
     "primary_question": "How was this particular competition made, funded and sustained, and what did Schmidt contribute at each step?",
     "alpha_go_scope": "Political deployment and interpretation of DeepMind’s achievement; technical authorship is not alleged.",
-    "finance_scope": "Resources and institutional capacity; personal enrichment is a secondary issue.",
+    "finance_scope": "Corporate stakes, public awards and weapons manufacture form part of the policy history. Trace each role and each award separately.",
     "comparative_method": "Use Garvey’s FGCS history to identify mechanisms and alternatives. Do not transfer historical findings of intent to modern actors or require proof that Schmidt copied Feigenbaum."
   },
   "mechanism": [
@@ -3736,6 +4363,157 @@ window.ARCHIVE = {
         "P11",
         "C02",
         "C03"
+      ]
+    }
+  ],
+  "focused_update": "2026-12-02",
+  "decision_cases": [
+    {
+      "id": "japan",
+      "place": "Japan",
+      "title": "Dwango gives an existing Go team the computing power it asked for",
+      "paragraphs": [
+        {
+          "text": "Yoji Ojima and Hideki Kato already had a competitive Go program, Zen. After DeepMind published its Fan Hui result on January 27, 2016, Ojima and colleagues asked Dwango for access to its computing facilities so they could challenge AlphaGo. A reporter at the March 1 launch described the request and Dwango’s agreement. Dwango committed hardware, workspace and research support. The Japan Go Association joined the project.",
+          "sources": [
+            "O11",
+            "D13",
+            "D12"
+          ]
+        },
+        {
+          "text": "Here we can name who asked, what they asked for and who said yes. The result in print changed the resources available to an existing project eight days before Lee Sedol played his first game. A date for when Dwango would otherwise have made that commitment is unknown.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "korea",
+      "place": "South Korea",
+      "title": "Park Geun-hye brings an existing strategy to the presidential table",
+      "paragraphs": [
+        {
+          "text": "The science ministry had been consulting experts since 2015. On January 18, 2016, it told the government that it would prepare a national strategy. Two days after the Seoul series ended, President Park Geun-hye convened executives, researchers and ministers. Yonhap described the meeting as hastily arranged and reported Park’s own judgment that AlphaGo had been a wake-up call.",
+          "sources": [
+            "D08",
+            "D10"
+          ]
+        },
+        {
+          "text": "At that meeting, science minister Choi Yang-hee announced ₩1 trillion in planned public investment over 2016–20 across intelligent-information industries. Six companies initially agreed to back a research institute. By its October 11 opening in Pangyo, seven companies had contributed ₩3 billion apiece. That ₩21 billion of private founding capital gives us an observable result distinct from the government’s five-year pledge.",
+          "sources": [
+            "D09",
+            "D11"
+          ]
+        },
+        {
+          "text": "The evidence for acceleration is strongest at the presidential meeting. The minister gained a public commitment from the president and corporate partners for work already underway. The available records give no previously scheduled opening date for the institute or match-induced increase in the five-year budget.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "place": "China",
+      "title": "Pan Yunhe’s research proposal reaches central leaders",
+      "paragraphs": [
+        {
+          "text": "Two Chinese initiatives predated public awareness of AlphaGo. In March 2015, Baidu chief Robin Li proposed a state-backed “China Brain” platform. In a reply dated September 2, the science ministry credited his suggestions in drafting Internet Plus and invited Baidu experts into planning. Separately, Pan Yunhe, Xu Kuangdi and Zhou Ji discussed “AI 2.0” in July. The Chinese Academy of Engineering approved Pan’s strategy study in December, after the private Fan Hui match and before its publication.",
+          "sources": [
+            "D01",
+            "D02",
+            "D03",
+            "O11"
+          ]
+        },
+        {
+          "text": "The academy group launched its study on March 22, 2016, a week after Seoul. At the launch, academy president Zhou Ji asked the group for concrete proposals to guide national policy. Minutes of its May 17 meeting show Pan asking his colleagues to finish a proposal for a national science and technology program. Project records reproduced by team member Wu Fei place its submission in May and record a July meeting on central leaders’ instructions. In a December paper, Pan himself used the Lee Sedol result to explain why his field was drawing attention and to make the case for his research agenda.",
+          "sources": [
+            "D24",
+            "D03",
+            "D04"
+          ]
+        },
+        {
+          "text": "The State Council dated its national plan July 8, 2017, and published it July 20. Two professors who had advised the government told reporters at the time of publication that the Seoul result affected politicians and made funding easier to secure. Their account supports a change in political receptivity. The academy records establish who carried the proposal forward. Neither source identifies a leader who moved a deadline, a funding line released by the match, or a previously rejected proposal that passed because of it. Wuzhen came after much of this work.",
+          "sources": [
+            "O17",
+            "D05",
+            "D03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "place": "Chinese industry",
+      "title": "iFLYTEK and Baidu obtain roles in the national program",
+      "paragraphs": [
+        {
+          "text": "During the March 2016 legislative sessions, Xinhua reported on iFLYTEK chairman and National People’s Congress deputy Liu Qingfeng as AlphaGo won its opening game. Liu had predicted the result and was asking the state for AI laboratories and pilot zones. Robin Li was seeking rules and top-level support for autonomous driving. Both men could speak as public delegates and as executives whose firms stood to benefit.",
+          "sources": [
+            "D06"
+          ]
+        },
+        {
+          "text": "On November 15, 2017, ministry official Qin Yong named iFLYTEK to host the national open innovation platform for intelligent speech and Baidu to host the autonomous-driving platform. These were concrete institutional gains. The designations differed from the original requests. The ministry announcement gives no basis for attributing the selection of either company to AlphaGo or pricing the value of its role.",
+          "sources": [
+            "D07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wuzhen",
+      "place": "Google, DeepMind and the Chinese Weiqi Association",
+      "title": "The Seoul audience helps sell a second match",
+      "paragraphs": [
+        {
+          "text": "Journalist Cade Metz reports that Google and DeepMind executives had discussed a match in China before Seoul as a way to reopen doors for Google’s services. He says the audience response in Korea gave the idea momentum, and that Google CEO Sundar Pichai personally met Ke Jie. This reconstruction appeared in 2021. It does not identify Schmidt as an author of the pre-Seoul proposal.",
+          "sources": [
+            "O20"
+          ]
+        },
+        {
+          "text": "There is contemporary corroboration for the negotiation. In June 2016, Chinese sports official Yang Jun’an described several contacts between Google and the Chinese Weiqi Association and their hope for a match that year. The event took place in Wuzhen on May 23–27, 2017. Its organizers promoted joint research and the game of Go. An idea gained partners and became a real event, later than the timetable Yang had discussed. The match secured neither the return of Google Search nor the live Chinese broadcasts organizers sought.",
+          "sources": [
+            "D17",
+            "O15",
+            "O16",
+            "O20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "washington",
+      "place": "United States",
+      "title": "Work sells a strategy, Carter acts on advice, Schmidt makes a national appeal",
+      "paragraphs": [
+        {
+          "text": "Defense Secretary Chuck Hagel announced the Third Offset, a strategy for sustaining US military advantage, in November 2014. On April 28, 2016, his deputy Robert Work cited AlphaGo’s 4–1 win in Brussels to explain why the Pentagon wanted to invest in machine learning. The record identifies the official, the audience and the argument. It supplies no changed vote or budget line attributable to his use of the game.",
+          "sources": [
+            "D14",
+            "D15"
+          ]
+        },
+        {
+          "text": "Ash Carter had named Schmidt to lead the Pentagon’s innovation advisory board on March 2, a week before the Seoul series. In October the board recommended a defense AI research institute. On October 28 Carter credited the board, chose a virtual center model and directed the Defense Innovation Unit Experimental to pilot a prize challenge. Here a decision-maker explicitly accepted and modified a proposal. Carter’s explanation does not credit AlphaGo for that choice.",
+          "sources": [
+            "P01",
+            "C01",
+            "D16"
+          ]
+        },
+        {
+          "text": "At the November 1, 2017 CNAS summit, Schmidt recalled the Chinese computer scientists he had seen at Wuzhen. He used their attendance and Beijing’s published strategy to argue that the US needed a national strategy and faster Pentagon adoption. He also promoted his board’s institute proposal. The dated record puts Carter’s action a year before this speech. Congress created the National Security Commission on Artificial Intelligence in 2018. By July 2019, Schmidt was its chairman and Work its vice chairman. That is a documented link between the men who used Seoul and Wuzhen to argue for US action. The speech and the statute establish advocacy and enactment separately. Connecting the two would require evidence from the legislators or staff who made the decision.",
+          "sources": [
+            "O18",
+            "D16",
+            "P04",
+            "D23"
+          ]
+        }
       ]
     }
   ],

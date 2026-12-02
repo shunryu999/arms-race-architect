@@ -1,0 +1,3971 @@
+{
+  "schema_version": "1.0",
+  "research_cutoff": "2026-10-06",
+  "id_aliases": {
+    "O24": "P03",
+    "R08": "P22"
+  },
+  "sources": [
+    {
+      "id": "O01",
+      "title": "Start of the 5th Generation Computer Project for Knowledge-Based Information Processing",
+      "url": "https://museum.ipsj.or.jp/en/computer/other/0002.html",
+      "publisher": "Information Processing Society of Japan, Computer Museum",
+      "published_date": null,
+      "event_date": "1982",
+      "accessed_date": "2026-10-06",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "Institutional history dates MITI's Fifth Generation project to 1982, identifies ICOT as its organizing body, and reports approximately ¥54 billion spent over eleven years through fiscal 1992.",
+      "supports": "An earlier government-led AI initiative provides a historical comparison for national technology competition.",
+      "limits": "Retrospective institutional account; neither a Schmidt connection nor a motive claim. Do not convert the nominal yen total into a present-day dollar comparison without an explicit method.",
+      "entities": [
+        "MITI",
+        "ICOT",
+        "Japan"
+      ],
+      "tags": [
+        "FGCS",
+        "historical-background",
+        "public-funding"
+      ],
+      "evidence_group": "O01",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O02",
+      "title": "The fifth generation: Japan's computer challenge to the world",
+      "url": "https://www.atarimagazines.com/creative/v10n8/103_The_fifth_generation_Jap.php",
+      "publisher": "Creative Computing; text by Edward Feigenbaum and Pamela McCorduck, archived by AtariMagazines",
+      "published_date": "1984-08",
+      "event_date": "1981-10/1984-08",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The authors describe Japanese AI ambitions, fault US lack of a national plan, and urge immediate action. They date the international announcement to October 1981 and ICOT's formal launch to April 14, 1982. Their rhetoric links knowledge, commercial advantage, and national defense.",
+      "supports": "A direct historical example of expert advocacy translating foreign technological development into demands for a domestic response.",
+      "limits": "This is a 1984 magazine text associated with their 1983 book, not the book's first publication. It also expresses admiration for Japan and frames the project as an opportunity; it does not prove manufactured threat or Schmidt's imitation.",
+      "quote": "We have resisted calling this a crisis for the United States.",
+      "entities": [
+        "Edward Feigenbaum",
+        "Pamela McCorduck",
+        "ICOT",
+        "Kazuhiro Fuchi",
+        "Japan",
+        "United States"
+      ],
+      "tags": [
+        "FGCS",
+        "rhetoric",
+        "national-strategy",
+        "primary-statement"
+      ],
+      "citation_locations": "Creative Computing 10(8), August 1984, p.103; archived text paragraphs beginning 'In October 1981' and 'We have resisted'.",
+      "evidence_group": "O02",
+      "locator": "Creative Computing 10(8), August 1984, p.103; archived text paragraphs beginning 'In October 1981' and 'We have resisted'."
+    },
+    {
+      "id": "O03",
+      "title": "Strategic Computing: DARPA and the Quest for Machine Intelligence, 1983–1993",
+      "url": "https://mitpress.mit.edu/9780262529266/strategic-computing/",
+      "publisher": "MIT Press; Alex Roland with Philip Shiman",
+      "published_date": "2002-09-13",
+      "event_date": "1983/1993",
+      "accessed_date": "2026-10-06",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "The history describes a roughly $1 billion DARPA program and its mixed results. It reports that officials privately judged Japan behind the United States yet used Japanese competition to sell the program. It also traces Strategic Computing contracts involving Feigenbaum-associated IntelliCorp and Teknowledge.",
+      "supports": "A well-documented precedent for threat rhetoric helping secure public research funding and for private AI firms participating in that ecosystem.",
+      "limits": "Historical scholarship, including retrospective interviews; not proof of Schmidt's intentions. Full-text passages were checked in a third-party PDF, with bibliographic details checked at the publisher. Distinguish technical accomplishments from failure to achieve the overarching machine-intelligence goal.",
+      "quote": "We trundled out the Japanese as the arch-enemies",
+      "entities": [
+        "DARPA",
+        "Robert Cooper",
+        "Robert Kahn",
+        "Edward Feigenbaum",
+        "IntelliCorp",
+        "Teknowledge",
+        "Lynn Conway"
+      ],
+      "tags": [
+        "FGCS",
+        "DARPA",
+        "public-funding",
+        "historical-background",
+        "threat-rhetoric"
+      ],
+      "citation_locations": "Printed p.93 (PDF index 121) for Cooper quotation; printed pp.196–209 for company contracts; publisher description for total program spending.",
+      "alternate_urls": [
+        "https://gwern.net/doc/cs/hardware/2002-roland-strategiccomputing-darpaandthequestformachineintelligence19831993.pdf"
+      ],
+      "evidence_group": "O03",
+      "locator": "Printed p.93 (PDF index 121) for Cooper quotation; printed pp.196–209 for company contracts; publisher description for total program spending."
+    },
+    {
+      "id": "O04",
+      "title": "Google Names Dr. Eric Schmidt Chief Executive Officer",
+      "url": "https://googlepress.blogspot.com/2001/08/google-names-dr-eric-schmidt-chief.html",
+      "publisher": "Google",
+      "published_date": "2001-08-06",
+      "event_date": "2001-08-06",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Google announced Schmidt as CEO, succeeding Larry Page, after appointing him board chairman in March 2001. Page and Sergey Brin retained senior product and technology roles.",
+      "supports": "Starting point for the requested executive-role chronology and the relationship between Schmidt and Google's founders.",
+      "limits": "Announcement date is August 6; later SEC biographies date the tenure from July 2001. Preserve this distinction if displaying exact appointment dates. Corporate leadership does not imply personal authorship of every later product.",
+      "entities": [
+        "Eric Schmidt",
+        "Google",
+        "Larry Page",
+        "Sergey Brin"
+      ],
+      "tags": [
+        "Google",
+        "executive-role",
+        "chronology"
+      ],
+      "evidence_group": "O04",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O05",
+      "title": "Google in China",
+      "url": "https://googleblog.blogspot.com/2006/01/google-in-china.html",
+      "publisher": "Google; Andrew McLaughlin",
+      "published_date": "2006-01-27",
+      "event_date": "2006-01",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Google explained its launch of Google.cn and acknowledged agreeing to remove sensitive search results. It defended the compromise as increasing access to information despite censorship.",
+      "supports": "Google pursued commercial and informational engagement with China during Schmidt's CEO tenure.",
+      "limits": "Company policy statement by counsel, not a personal Schmidt quotation or proof of his individual decision-making.",
+      "quote": "Filtering our search results clearly compromises our mission.",
+      "entities": [
+        "Google",
+        "China",
+        "Andrew McLaughlin",
+        "Eric Schmidt"
+      ],
+      "tags": [
+        "Google-China",
+        "censorship",
+        "engagement",
+        "counterevidence"
+      ],
+      "evidence_group": "O05",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O06",
+      "title": "A new approach to China",
+      "url": "https://googleblog.blogspot.com/2010/01/new-approach-to-china.html?hl=en_GB",
+      "publisher": "Google; David Drummond",
+      "published_date": "2010-01-12",
+      "event_date": "2009-12/2010-01-12",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Google reported a targeted attack originating from China, theft of intellectual property, and attempted access to activists' accounts. It announced that it was no longer willing to censor Google.cn results and would discuss operating an unfiltered search engine.",
+      "supports": "A documented Google-China rupture predates AlphaGo by years and supplies an alternative context for later hostile rhetoric.",
+      "limits": "These are Google's contemporary findings and stated reasons. The post alone does not independently establish attribution to the Chinese government or Schmidt's personal stance.",
+      "entities": [
+        "Google",
+        "China",
+        "David Drummond",
+        "Eric Schmidt"
+      ],
+      "tags": [
+        "Google-China",
+        "cybersecurity",
+        "chronology",
+        "alternative-explanation"
+      ],
+      "evidence_group": "O06",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O07",
+      "title": "An update from the Chairman",
+      "url": "https://googleblog.blogspot.com/2011/01/update-from-chairman.html",
+      "publisher": "Google; Eric Schmidt",
+      "published_date": "2011-01-20",
+      "event_date": "2011-04-04",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt announced Larry Page would become CEO on April 4. He described his own executive-chairman remit as deals, partnerships, government outreach, technology thought leadership, and advising the founders.",
+      "supports": "His transition into external influence is documented in his own words. He was not Google's CEO during the 2014 DeepMind acquisition or 2016–17 AlphaGo matches.",
+      "limits": "A stated remit establishes role, not authority over every subsequent activity or private intention.",
+      "quote": "government outreach and technology thought leadership",
+      "entities": [
+        "Eric Schmidt",
+        "Larry Page",
+        "Sergey Brin",
+        "Google"
+      ],
+      "tags": [
+        "executive-role",
+        "government-relations",
+        "primary-statement",
+        "correction"
+      ],
+      "evidence_group": "O07",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O08",
+      "title": "Google's Eric Schmidt calls China 'most sophisticated hacker' in new book",
+      "url": "https://www.theguardian.com/technology/2013/feb/01/google-eric-schmidt-china-hacker-book",
+      "publisher": "The Guardian; Dominic Rushe",
+      "published_date": "2013-02-01",
+      "event_date": "2013",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Reports Schmidt and Jared Cohen's book criticizing Chinese cyberespionage.",
+      "supports": "Pre-AlphaGo adversarial rhetoric.",
+      "limits": "Book extracts reported secondhand; obtain original before extended use.",
+      "entities": [
+        "Eric Schmidt",
+        "Jared Cohen",
+        "China"
+      ],
+      "tags": [
+        "rhetoric",
+        "cybersecurity",
+        "book-lead"
+      ],
+      "source_word_limit": 25,
+      "evidence_group": "O08",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O09",
+      "title": "Google Acquires Artificial Intelligence Startup DeepMind For More Than $500M",
+      "url": "https://techcrunch.com/2014/01/26/google-deepmind/",
+      "publisher": "TechCrunch; Catherine Shu",
+      "published_date": "2014-01-26",
+      "event_date": "2014-01-26",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "DeepMind confirmed Google's acquisition; deal terms were undisclosed.",
+      "supports": "Ownership chronology.",
+      "limits": "Price in headline is reported, not confirmed.",
+      "entities": [
+        "Google",
+        "DeepMind",
+        "Demis Hassabis"
+      ],
+      "tags": [
+        "acquisition",
+        "DeepMind",
+        "finance"
+      ],
+      "source_word_limit": 25,
+      "evidence_group": "O09",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O10",
+      "title": "State Council Guiding Opinions on Vigorously Advancing Internet Plus (国务院关于积极推进“互联网+”行动的指导意见)",
+      "url": "https://www.cac.gov.cn/2015-07/04/c_1115815010.htm",
+      "publisher": "State Council of the People's Republic of China; republished by Cyberspace Administration of China",
+      "published_date": "2015-07-04",
+      "event_date": "2015-07-01",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Section eleven explicitly prioritizes artificial intelligence, deep-learning computing infrastructure, training data, core technologies, commercial applications, and internationally leading enterprises and innovation teams.",
+      "supports": "China had a formal national AI policy before AlphaGo's March 2016 victory; the match cannot be the origin of all Chinese AI ambition.",
+      "limits": "Policy intention does not show implemented spending or disprove a later acceleration. The issue date is July 1, while this republication is July 4.",
+      "entities": [
+        "China State Council",
+        "NDRC",
+        "Ministry of Science and Technology",
+        "MIIT",
+        "Cyberspace Administration of China"
+      ],
+      "tags": [
+        "Chinese-policy",
+        "pre-AlphaGo",
+        "counterevidence",
+        "public-funding"
+      ],
+      "citation_locations": "Section (十一), Internet Plus Artificial Intelligence.",
+      "alternate_urls": [
+        "https://digichina.stanford.edu/work/state-council-guiding-opinions-concerning-vigorously-moving-forward-the-internet-plus-plan/"
+      ],
+      "evidence_group": "O10",
+      "locator": "Section (十一), Internet Plus Artificial Intelligence."
+    },
+    {
+      "id": "O11",
+      "title": "Mastering the game of Go with deep neural networks and tree search",
+      "url": "https://www.nature.com/articles/nature16961",
+      "publisher": "Nature; David Silver, Aja Huang, Chris J. Maddison and colleagues",
+      "published_date": "2016-01-27",
+      "event_date": "2015-10/2016-01-27",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The original AlphaGo paper describes the methods and victory over Fan Hui. Its author-contribution statement names the researchers who designed the search and neural networks and identifies project management and advisers. Schmidt is absent from the author and contribution lists.",
+      "supports": "Technical authorship belongs to the DeepMind research team; distinguish corporate sponsorship from designing AlphaGo.",
+      "limits": "An omitted author credit cannot rule out undisclosed corporate strategy, but this record does not substantiate the claim that Schmidt personally designed AlphaGo or intended a geopolitical provocation.",
+      "entities": [
+        "David Silver",
+        "Aja Huang",
+        "Demis Hassabis",
+        "Thore Graepel",
+        "DeepMind",
+        "AlphaGo",
+        "Fan Hui"
+      ],
+      "tags": [
+        "AlphaGo",
+        "technical-authorship",
+        "correction",
+        "counterevidence"
+      ],
+      "citation_locations": "Nature 529, 484–489; Contributions section; DOI 10.1038/nature16961.",
+      "evidence_group": "O11",
+      "locator": "Nature 529, 484–489; Contributions section; DOI 10.1038/nature16961."
+    },
+    {
+      "id": "O12",
+      "title": "AlphaGo’s ultimate challenge: a five-game match against the legendary Lee Sedol",
+      "url": "https://blog.google/innovation-and-ai/products/alphagos-ultimate-challenge/",
+      "publisher": "Google; Demis Hassabis",
+      "published_date": "2016-03-08",
+      "event_date": "2016-03-09/2016-03-15",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The organizer's match log records five games in Seoul on March 9, 10, 12, 13, and 15; AlphaGo won four and Lee Sedol won game four. The final update records the 4–1 result and donation of the prize money.",
+      "supports": "Reliable chronology separating the Korean 2016 match from the Chinese 2017 event.",
+      "limits": "Updated live blog: publication date precedes the last update. Lee Sedol is South Korean, not Chinese; this event happened in Seoul, not China.",
+      "entities": [
+        "AlphaGo",
+        "DeepMind",
+        "Demis Hassabis",
+        "Lee Sedol",
+        "South Korea"
+      ],
+      "tags": [
+        "AlphaGo",
+        "chronology",
+        "correction",
+        "Seoul"
+      ],
+      "evidence_group": "O12",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O13",
+      "title": "Go master Lee Sedol tempers expectations for match against Google's AlphaGo",
+      "url": "https://www.dongascience.com/en/news/10756",
+      "publisher": "DongA Science",
+      "published_date": "2016-03-09",
+      "event_date": "2016-03-08",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Contemporary Korean reporting places Schmidt at the Seoul pre-match press conference and records his public framing of the contest as beneficial to humanity.",
+      "supports": "Schmidt personally helped promote AlphaGo's public demonstration.",
+      "limits": "English rendering of a Korean outlet; check the video before using the quotation in the episode. Promotional language is not evidence of hidden intent.",
+      "quote": "Regardless of who wins, the winner of this match will be humanity.",
+      "entities": [
+        "Eric Schmidt",
+        "Lee Sedol",
+        "Google",
+        "AlphaGo"
+      ],
+      "tags": [
+        "AlphaGo",
+        "primary-statement-reported",
+        "public-promotion"
+      ],
+      "evidence_group": "O13",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O14",
+      "title": "Accelerate construction of a joint operations command system with our military's characteristics (加快构建具有我军特色的联合作战指挥体系)",
+      "url": "https://news.12371.cn/2016/08/16/ARTI1471297440873942.shtml",
+      "publisher": "CMC Joint Staff Department; Qiushi, republished by Communist Party member website",
+      "published_date": "2016-08-16",
+      "event_date": "2016-08-15",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The CMC Joint Staff Department explicitly cites AlphaGo's recent victory as demonstrating AI's potential for combat command, plan simulation and assisted decision-making, within an argument for improving joint command systems.",
+      "supports": "Direct contemporary evidence that Chinese military leadership interpreted AlphaGo as relevant to military capability after Seoul and before Wuzhen.",
+      "limits": "Military interpretation does not establish that the demonstration caused a particular appropriation or that Schmidt intended that interpretation. Author is the Joint Staff Department, not the Joint Operations Command Center. Translation should be independently reviewed before publication.",
+      "quote": "展示了人工智能在作战指挥、方案推演、辅助决策中的巨大潜能",
+      "entities": [
+        "Central Military Commission Joint Staff Department",
+        "PLA",
+        "AlphaGo",
+        "Xi Jinping"
+      ],
+      "tags": [
+        "AlphaGo",
+        "Chinese-military",
+        "military-interpretation",
+        "primary-document"
+      ],
+      "citation_locations": "Paragraph beginning 紧贴联合作战指挥需要; originally Qiushi 2016 issue 16, August 15.",
+      "alternate_urls": [
+        "http://www.qstheory.cn/dukan/qs/2016-08/15/c_1119374690.htm",
+        "https://theory.people.com.cn/n1/2016/0815/c40531-28636710.html"
+      ],
+      "evidence_group": "O14",
+      "locator": "Paragraph beginning 紧贴联合作战指挥需要; originally Qiushi 2016 issue 16, August 15."
+    },
+    {
+      "id": "O15",
+      "title": "Exploring the mysteries of Go with AlphaGo and China's top players",
+      "url": "https://blog.google/innovation-and-ai/products/exploring-mysteries-go-alphago-and-chinas-top-players/",
+      "publisher": "Google; Demis Hassabis",
+      "published_date": "2017-04-10",
+      "event_date": "2017-05-23/2017-05-27",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Google announced the Future of Go Summit in Wuzhen for May 23–27, in collaboration with the China Go Association and Chinese government, bringing players and AI experts together.",
+      "supports": "The China demonstration was planned and publicized by Google and Chinese institutional partners.",
+      "limits": "The organizers’ collaborative and scientific purposes are part of the event’s political context. They do not establish Schmidt’s prior intention or rule out concurrent competitive purposes.",
+      "entities": [
+        "Google",
+        "DeepMind",
+        "China Go Association",
+        "Chinese government",
+        "Ke Jie",
+        "Demis Hassabis"
+      ],
+      "tags": [
+        "AlphaGo",
+        "Wuzhen",
+        "collaboration",
+        "chronology",
+        "political-deployment"
+      ],
+      "evidence_group": "O15",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O16",
+      "title": "AlphaGo's next move",
+      "url": "https://deepmind.google/blog/alphagos-next-move/",
+      "publisher": "Google DeepMind; Demis Hassabis and David Silver",
+      "published_date": "2017-05-27",
+      "event_date": "2017-05-23/2017-05-27",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "DeepMind's closing account discusses Ke Jie's play, the Wuzhen event, and AlphaGo's retirement from competitive matches. It describes the program as a scientific tool and proposes future work on medicine, energy and materials.",
+      "supports": "Confirms event timing, institutional authorship and Google's contemporaneous public explanation of the demonstration.",
+      "limits": "A corporate account of aims, not independent evidence that every participant shared those aims. The program that played Ke Jie must not be conflated with AlphaGo Zero, published later in 2017.",
+      "entities": [
+        "AlphaGo",
+        "DeepMind",
+        "Demis Hassabis",
+        "David Silver",
+        "Ke Jie"
+      ],
+      "tags": [
+        "AlphaGo",
+        "Wuzhen",
+        "chronology",
+        "stated-purpose"
+      ],
+      "evidence_group": "O16",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O17",
+      "title": "New Generation Artificial Intelligence Development Plan (新一代人工智能发展规划)",
+      "url": "https://app.www.gov.cn/govdata/gov/201707/20/408540/article.html",
+      "publisher": "State Council of the People's Republic of China",
+      "published_date": "2017-07-20",
+      "event_date": "2017-07-08",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The plan sets 2020, 2025 and 2030 ambitions, including world leadership by 2030, and calls for military-civilian integration. It describes earlier Chinese initiatives and substantial existing AI capabilities. Its 2030 core-industry target is RMB1 trillion.",
+      "supports": "The Chinese strategy Schmidt subsequently invoked was real, ambitious, and concerned with both economic and national-security power.",
+      "limits": "Industry-output targets are not government appropriations. The document postdates the matches but does not demonstrate that AlphaGo alone caused it. It also calls for international cooperation and managing AI risks.",
+      "entities": [
+        "China State Council",
+        "China",
+        "PLA"
+      ],
+      "tags": [
+        "Chinese-policy",
+        "military-civilian-integration",
+        "public-funding",
+        "financial-denominator",
+        "chronology"
+      ],
+      "citation_locations": "State Council document 国发〔2017〕35号; issue date July 8, publication July 20.",
+      "alternate_urls": [
+        "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm"
+      ],
+      "evidence_group": "O17",
+      "locator": "State Council document 国发〔2017〕35号; issue date July 8, publication July 20."
+    },
+    {
+      "id": "O18",
+      "title": "Eric Schmidt keynote at the CNAS Artificial Intelligence and Global Security Summit",
+      "url": "https://www.cnas.org/publications/transcript/eric-schmidt-keynote-address-at-the-center-for-a-new-american-security-artificial-intelligence-and-global-security-summit",
+      "publisher": "Center for a New American Security",
+      "published_date": "2017-11-13",
+      "event_date": "2017-11-01",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt recounted the Wuzhen visit, forecast Chinese commercial and military use of AI, and urged an American national strategy and government-industry mobilization. He invoked Sputnik while criticizing slow Pentagon processes and praising Chinese technical talent.",
+      "supports": "Direct evidence that Schmidt publicly translated China's AI strategy into urgency for US mobilization, using his firsthand AlphaGo experience as authority.",
+      "limits": "Not an admission that he engineered China's response. Transcript edited for clarity. He misdates Wuzhen as April and appears to conflate the match system with later self-taught AlphaGo Zero; use original organizers' records for technical chronology. Transcript publication was November 13, event November 1.",
+      "quote": "This is the moment where the government collectively with private industry needs to say these technologies are important.",
+      "entities": [
+        "Eric Schmidt",
+        "CNAS",
+        "Paul Scharre",
+        "Google",
+        "Alphabet",
+        "China",
+        "Department of Defense"
+      ],
+      "tags": [
+        "primary-statement",
+        "rhetoric",
+        "national-strategy",
+        "militarization",
+        "AlphaGo",
+        "Sputnik"
+      ],
+      "alternate_urls": [
+        "https://s3.us-east-1.amazonaws.com/files.cnas.org/hero/documents/CNAS-Eric-Schmidt-remarks-at-AI-Summit-11.1.17.pdf"
+      ],
+      "evidence_group": "CNAS-2017-11-01",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O19",
+      "title": "Ex-Google boss defends multiple controversies",
+      "url": "https://www.bbc.com/news/technology-48262148",
+      "publisher": "BBC Newsnight; interview by Emily Maitlis; excerpt independently accessible via Global Financial Market Review",
+      "published_date": "2019-05-13",
+      "event_date": "2019-05-13",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "A republication of the BBC interview reports Schmidt defending engagement with China and acknowledging benefits from interacting with the country, despite US military criticism of Google's Chinese work.",
+      "supports": "His public posture included continued commercial engagement; the record is more complex than uninterrupted advocacy of separation or conflict.",
+      "limits": "BBC original failed to load. Only the accessible excerpt of the republication was checked. Obtain the BBC video or original text before extensive quotation or treating this as a fully verified transcript.",
+      "quote": "There are many, many benefits interacting, among other things, with China.",
+      "entities": [
+        "Eric Schmidt",
+        "Google",
+        "China",
+        "Emily Maitlis",
+        "Joseph Dunford"
+      ],
+      "tags": [
+        "counterevidence",
+        "engagement",
+        "primary-statement-reported",
+        "verification-needed"
+      ],
+      "alternate_urls": [
+        "https://www.gfmreview.com/technology/ex-google-boss-defends-multiple-controversies"
+      ],
+      "evidence_group": "O19",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O20",
+      "title": "How Google tried—and failed—to use AlphaGo as a bridge to China",
+      "url": "https://www.fastcompany.com/90609350/google-alphago-china-genius-makers-cade-metz-excerpt",
+      "publisher": "Fast Company; Cade Metz; authorized excerpt from Genius Makers",
+      "published_date": "2021-03-20",
+      "event_date": "2016/2017-05",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "full_text",
+      "summary": "Metz reports that Google saw AlphaGo's China event as a route back into the Chinese market, discussed before the Seoul match. He describes a year of preparation, Pichai's visits, speeches planned by Schmidt and Jeff Dean, and a Chinese broadcast blackout.",
+      "supports": "A concrete commercial rationale and documented planning for Wuzhen; Schmidt's participation was part of a broader corporate effort.",
+      "limits": "A reported reconstruction, not an internal planning memo. Market-entry diplomacy and organized competition can coexist. The account complicates a single-purpose provocation thesis but does not settle the broader institutional-construction argument.",
+      "quote": "They saw it as “ping-pong diplomacy,”",
+      "entities": [
+        "Google",
+        "DeepMind",
+        "Eric Schmidt",
+        "Jeff Dean",
+        "Sundar Pichai",
+        "Demis Hassabis",
+        "Ke Jie",
+        "China"
+      ],
+      "tags": [
+        "AlphaGo",
+        "Wuzhen",
+        "commercial-motive",
+        "reported-reconstruction",
+        "overlapping-purposes"
+      ],
+      "evidence_group": "O20",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "O21",
+      "title": "Artificial intelligence’s hybrid, public–private sense-makers: The geopolitical race case",
+      "url": "https://doi.org/10.1017/S2977670826100025",
+      "publisher": "Cambridge Forum on Technology and Global Affairs; Elisabeth Siegel",
+      "published_date": "2026-07-01",
+      "event_date": "2015/2023",
+      "accessed_date": "2026-10-06",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "The article argues that Schmidt and other figures crossing corporate and policy roles helped construct and institutionalize an AI-race narrative. It analyzes rhetoric, institutional developments and policy documents while considering competing explanations.",
+      "supports": "Recent scholarly support for examining Schmidt's unusual power to frame AI as geopolitical competition and shape policymaking.",
+      "limits": "The author rejects a single-cause account and treats some connections as associative. The analysis does not establish original AlphaGo planning intent. The original CNAS event was November 1, not its November 13 publication date; references to Work’s role around late 2016 also require chronological correction.",
+      "entities": [
+        "Eric Schmidt",
+        "NSCAI",
+        "SCSP",
+        "China",
+        "Department of Defense",
+        "Elisabeth Siegel"
+      ],
+      "tags": [
+        "peer-reviewed",
+        "narrative-analysis",
+        "government-influence",
+        "2026-update",
+        "limitations"
+      ],
+      "citation_locations": "Sections 1, 3.1, 3.3, 3.4; Cambridge Forum on Technology and Global Affairs 1 (2026), e1.",
+      "alternate_urls": [
+        "https://www.cambridge.org/core/journals/cambridge-forum-on-technology-and-global-affairs/article/artificial-intelligences-hybrid-publicprivate-sensemakers-the-geopolitical-race-case/7E2A9E7E51FDEF9208EEA81BB3405DDA"
+      ],
+      "evidence_group": "O21",
+      "locator": "Sections 1, 3.1, 3.3, 3.4; Cambridge Forum on Technology and Global Affairs 1 (2026), e1."
+    },
+    {
+      "id": "O22",
+      "title": "Oral History of Edward Feigenbaum, interviewed by Don Knuth",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/04/102658162-05-01-acc.pdf",
+      "publisher": "Computer History Museum",
+      "published_date": "2007",
+      "event_date": "2007-04-04/2007-05-02",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Feigenbaum recounts Japanese research contacts before FGCS, receiving a draft of its plan, collaborating with McCorduck, and consulting on AI for the Air Force. He also describes earlier DARPA-funded work and its movement between military and civilian applications.",
+      "supports": "First-person background for how scientific, commercial and defense networks intersected in the earlier AI era.",
+      "limits": "Retrospective oral history with transcription uncertainty. His admiration for Japanese researchers complicates a simple hostile-provocation narrative. No evidence here that Schmidt studied or adopted his strategy.",
+      "entities": [
+        "Edward Feigenbaum",
+        "Donald Knuth",
+        "Pamela McCorduck",
+        "DARPA",
+        "US Air Force",
+        "Japan"
+      ],
+      "tags": [
+        "FGCS",
+        "oral-history",
+        "historical-background",
+        "counterevidence"
+      ],
+      "citation_locations": "CHM X3897.2007; printed pp.77–81, including Japan discussion and DARPA submarine example.",
+      "evidence_group": "O22",
+      "locator": "CHM X3897.2007; printed pp.77–81, including Japan discussion and DARPA submarine example."
+    },
+    {
+      "id": "O23",
+      "title": "AlphaGo: Can an ancient Chinese board game give Google the keys to the Middle Kingdom?",
+      "url": "https://www.abc.net.au/lateline/archive/articles/2017/05/29/s4677216.htm",
+      "publisher": "ABC News Lateline; Bill Birtles",
+      "published_date": "2017-05-29",
+      "event_date": "2017-05-24",
+      "accessed_date": "2026-10-06",
+      "type": "reporting",
+      "verification": "full_text",
+      "summary": "The contemporary broadcast transcript records Schmidt urging Chinese firms to use TensorFlow at the AI forum between the first two Wuzhen games. ABC frames the appearance as re-engagement with China and reports the local livestream blackout.",
+      "supports": "Directly reported public commercial pitch at the supposed moment of provocation; supports promotion and the market-access alternative.",
+      "limits": "News transcript contains a likely transcription error in its list of Chinese companies. Check original video for precise delivery and list; retained quotation below avoids that passage. Forum date inferred from placement between May 23 and May 25 games.",
+      "quote": "All of them would be better off if they used Tensorflow.",
+      "entities": [
+        "Eric Schmidt",
+        "Google",
+        "Alphabet",
+        "TensorFlow",
+        "Alibaba",
+        "Tencent",
+        "Ke Jie",
+        "David Silver"
+      ],
+      "tags": [
+        "Wuzhen",
+        "commercial-motive",
+        "primary-statement-reported",
+        "counterevidence"
+      ],
+      "citation_locations": "Transcript passage following caption describing Schmidt as the key AI-forum speaker.",
+      "evidence_group": "O23",
+      "locator": "Transcript passage following caption describing Schmidt as the key AI-forum speaker."
+    },
+    {
+      "id": "P01",
+      "title": "Pentagon to Establish Defense Innovation Advisory Board",
+      "url": "https://www.defense.gov/News/News-Stories/Article/Article/684366/pentagon-to-establish-defense-innovation-advisory-board/",
+      "publisher": "U.S. Department of Defense",
+      "published_date": "2016-03-02",
+      "event_date": "2016-03-02",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Ash Carter announced an advisory board chaired by Alphabet executive chairman Eric Schmidt; Carter and Schmidt would jointly select members.",
+      "supports": "Formal institutional bridge between Schmidt, Silicon Valley and Pentagon leadership.",
+      "limits": "The stated mandate was organizational and technological advice; the announcement expressly excluded military operations or strategy. Advisory influence is not procurement authority.",
+      "entities": [
+        "Eric Schmidt",
+        "Ash Carter",
+        "Alphabet",
+        "Defense Innovation Board",
+        "Department of Defense"
+      ],
+      "tags": [
+        "government-role",
+        "advisory-influence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P01",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P02",
+      "title": "Eric Schmidt keynote at CNAS Artificial Intelligence and Global Security Summit",
+      "url": "https://s3.us-east-1.amazonaws.com/files.cnas.org/hero/documents/CNAS-Eric-Schmidt-remarks-at-AI-Summit-11.1.17.pdf",
+      "publisher": "Center for a New American Security",
+      "published_date": "2017-11-13",
+      "event_date": "2017-11-01",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt connected his AlphaGo China visit to a call for national AI investment, invoked Sputnik, and treated fear or leadership as alternative motivations for mobilization. He also endorsed human control in kinetic activity.",
+      "supports": "Direct evidence of threat framing and an effort to expand government AI demand; pp. 4–5, 9–10, 13.",
+      "limits": "He explicitly resisted assuming an inevitable arms race and predicted less conflict. The transcript mixes up AlphaGo dates/versions. It does not establish prior intent to provoke China.",
+      "entities": [
+        "Eric Schmidt",
+        "CNAS",
+        "AlphaGo",
+        "China",
+        "Department of Defense",
+        "Defense Innovation Board"
+      ],
+      "tags": [
+        "China-statements",
+        "AlphaGo",
+        "mobilization",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "publication_page_url": "https://www.cnas.org/publications/transcript/eric-schmidt-keynote-address-at-the-center-for-a-new-american-security-artificial-intelligence-and-global-security-summit",
+      "date_note": "Summit remarks occurred November 1, 2017; CNAS published the transcript page November 13, 2017.",
+      "evidence_group": "CNAS-2017-11-01",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P03",
+      "title": "A Super Evolution is coming",
+      "url": "https://www.innovationendeavors.com/insights/a-super-evolution-is-coming",
+      "publisher": "Innovation Endeavors",
+      "published_date": "2018-06-04",
+      "event_date": "2018-06-04",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Innovation Endeavors announced a $333 million third fund. Schmidt was the sole investor in its first two funds and remained a co-founder, non-managing member and anchor investor in Fund III.",
+      "supports": "Direct evidence of investment vehicle, historical capital role and limits on management role.",
+      "limits": "The $333 million is total fund capital, not Schmidt’s contribution. No personal stake percentage or share of returns disclosed.",
+      "entities": [
+        "Eric Schmidt",
+        "Innovation Endeavors",
+        "Dror Berman"
+      ],
+      "tags": [
+        "private-investment",
+        "fund-size",
+        "role-definition"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P03",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P04",
+      "title": "FY2019 NDAA, Section 1051: National Security Commission on Artificial Intelligence",
+      "url": "https://www.congress.gov/115/plaws/publ232/PLAW-115publ232.pdf",
+      "publisher": "United States Congress",
+      "published_date": "2018-08-13",
+      "event_date": "2018-08-13",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Section 1051 created a 15-member federal commission to review AI advances and propose means of addressing national security needs. Review topics expressly included competitiveness, public-private partnerships and investment.",
+      "supports": "NSCAI’s statutory origin and advisory remit; PDF pp. 328–332.",
+      "limits": "Congress created the commission; Schmidt did not independently create a public spending authority. The original termination date was later extended.",
+      "entities": [
+        "Congress",
+        "NSCAI",
+        "Department of Defense",
+        "Department of Commerce"
+      ],
+      "tags": [
+        "charter",
+        "government-role",
+        "advisory-influence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P04",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P05",
+      "title": "Pentagon’s Former Top Hacker Wants His Startup to Inject Some Silicon Valley into the Defense Industry",
+      "url": "https://www.defenseone.com/technology/2019/09/exclusive-former-dod-hacker-chief-wants-make-defense-software-delightful-use/159861/",
+      "publisher": "Defense One",
+      "published_date": "2019-09",
+      "event_date": "2019-09",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "An interview with Rebellion Defense’s founders identifies Innovation Endeavors and Venrock as co-lead backers and Schmidt among financial supporters. Chris Lynch had left the Defense Digital Service earlier that year.",
+      "supports": "Contemporaneous evidence of private investment in a company seeking defense software business.",
+      "limits": "Exact Schmidt contribution, equity and realized returns are not stated; interview statements are company claims.",
+      "entities": [
+        "Eric Schmidt",
+        "Rebellion Defense",
+        "Innovation Endeavors",
+        "Venrock",
+        "Chris Lynch",
+        "Nicole Camarillo",
+        "Oliver Lewis",
+        "Defense Digital Service"
+      ],
+      "tags": [
+        "private-investment",
+        "revolving-door",
+        "defense-contractor"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P05",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P06",
+      "title": "NSCAI FOIA emails: ES personal trip to China",
+      "url": "https://s3.documentcloud.org/documents/24449492/09262019-1028am.pdf",
+      "publisher": "NSCAI emails released under FOIA; hosted by DocumentCloud/TTP",
+      "published_date": null,
+      "event_date": "2019-09-25/2019-09-26",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Two released pages show Schmidt Futures staff seeking NSCAI input about possible personal-capacity AI engagements during a planned November China trip with Henry Kissinger. A reply agrees to help; follow-up tasks include a company briefing.",
+      "supports": "Direct evidence of requests crossing private and public staff roles; identifiers NSCAI-FOIA-2020-011-004019–004020.",
+      "limits": "Redactions obscure who performed tasks. The emails alone do not establish expenditure, completed meetings, commercial transactions or a legal violation.",
+      "entities": [
+        "Eric Schmidt",
+        "Schmidt Futures",
+        "NSCAI",
+        "Ylli Bajraktari",
+        "Henry Kissinger",
+        "China"
+      ],
+      "tags": [
+        "FOIA",
+        "China",
+        "conflict-of-interest-question"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P06",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P07",
+      "title": "EPIC v. NSCAI: Memorandum Opinion, June 1, 2020",
+      "url": "https://epic.org/wp-content/uploads/foia/epic-v-ai-commission/EPIC-v-AI-Commission-19-2906-Memorandum-Opinion-060120.pdf",
+      "publisher": "U.S. District Court for the District of Columbia; copy hosted by EPIC",
+      "published_date": "2020-06-01",
+      "event_date": "2020-06-01",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Judicial opinion addresses public access to NSCAI records and meetings and the commission’s obligations under federal advisory committee law.",
+      "supports": "A documentary path for accountability and retrieval of the commission’s deliberative records.",
+      "limits": "A transparency-law dispute is not an adjudication of Schmidt’s personal financial conflicts or motive.",
+      "entities": [
+        "NSCAI",
+        "EPIC",
+        "U.S. District Court"
+      ],
+      "tags": [
+        "transparency",
+        "court-record",
+        "FOIA"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P07",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P08",
+      "title": "Joint written testimony: interim review of NSCAI effort and recommendations",
+      "url": "https://nsarchive.gwu.edu/media/24794/ocr",
+      "publisher": "NSCAI testimony to House Armed Services Committee; National Security Archive copy",
+      "published_date": "2020-09-17",
+      "event_date": "2020-09-17",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt, Work, Clyburn and Griffiths urged a fully supported strategy for AI competition, characterized China as a pacing competitor, and described commission recommendations reflected in pending defense legislation.",
+      "supports": "Direct evidence of national-security framing and legislative influence during Schmidt’s chairmanship.",
+      "limits": "Joint testimony attributes views to the commission. It also supports openness in research and responsible use; inclusion in draft bills is not proof of appropriated money.",
+      "entities": [
+        "Eric Schmidt",
+        "Robert Work",
+        "Mignon Clyburn",
+        "Jose-Marie Griffiths",
+        "NSCAI",
+        "Congress"
+      ],
+      "tags": [
+        "testimony",
+        "China-statements",
+        "legislative-influence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P08",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P09",
+      "title": "Contracts for Nov. 4, 2020",
+      "url": "https://www.defense.gov/News/Contracts/Contract/Article/2405436/",
+      "publisher": "U.S. Department of Defense",
+      "published_date": "2020-11-04",
+      "event_date": "2020-11-04",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Rebellion Defense (FA8612-21-D-0082) appears among 24 firms collectively awarded $950 million ceiling IDIQ contracts to compete for future joint all-domain command-and-control work, expected through May 28, 2025.",
+      "supports": "Verified access to a defense contracting vehicle for a Schmidt-backed firm.",
+      "limits": "The $950 million is a collective ceiling, not Rebellion’s revenue, obligations, profit or Schmidt’s gain. Future orders determine actual funded work.",
+      "entities": [
+        "Rebellion Defense",
+        "U.S. Air Force",
+        "Department of Defense",
+        "Air Force Life Cycle Management Center"
+      ],
+      "tags": [
+        "contract-ceiling",
+        "finance-correction",
+        "defense-contractor"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P09",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P10",
+      "title": "Silicon Valley Takes the Battlespace",
+      "url": "https://prospect.org/2021/01/19/silicon-valley-takes-battlespace-eric-schmidt-rebellion/",
+      "publisher": "The American Prospect",
+      "published_date": "2021-01-19",
+      "event_date": "2019/2021",
+      "type": "reporting",
+      "verification": "full_text",
+      "summary": "Jonathan Guyer investigated Schmidt’s simultaneous policy-advisory and defense-investment roles, focusing on Rebellion Defense and its links to national-security personnel.",
+      "supports": "Early investigative account of overlapping public and commercial incentives, useful for leads and interviews.",
+      "limits": "Critical reporting and quoted watchdog concerns do not prove intentional escalation or that investments caused policy recommendations. Verify underlying financial figures independently.",
+      "entities": [
+        "Eric Schmidt",
+        "Rebellion Defense",
+        "NSCAI",
+        "Defense Innovation Board",
+        "Chris Lynch"
+      ],
+      "tags": [
+        "investigative-reporting",
+        "conflict-of-interest-question"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P10",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P11",
+      "title": "NSCAI Final Report: AI funding and weapons policy",
+      "url": "https://www.dwt.com/-/media/files/blogs/artificial-intelligence-law-advisor/2021/03/nscai-final-report--2021.pdf",
+      "publisher": "National Security Commission on Artificial Intelligence; preserved copy hosted by Davis Wright Tremaine",
+      "published_date": "2021-03-01",
+      "event_date": "2021-03-01",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "NSCAI proposed an integrated national strategy: government organization, research infrastructure, creation of AI markets, military adoption, talent, chip capacity, export controls and alliances. It recommended large AI research increases and some safeguards alongside competition.",
+      "supports": "Deliberate design of a competitive political-economic program, including public creation of AI markets (p. 12), government reorganization and military readiness; funding and risk policy remain separately identified.",
+      "limits": "Recommendations are not enacted appropriations or control of funds. The report supports some safeguards and future arms-control verification, so describing it as rejecting all governance is inaccurate.",
+      "entities": [
+        "Eric Schmidt",
+        "Robert Work",
+        "NSCAI",
+        "Department of Defense",
+        "Congress"
+      ],
+      "tags": [
+        "institution-building",
+        "market-creation",
+        "funding-recommendation",
+        "weapons-policy",
+        "competition-and-cooperation"
+      ],
+      "accessed_date": "2026-10-06",
+      "locator": "Local report: printed pp. 7–13 (PDF 9–15), 68 (PDF 70), 97–98 (PDF 99–100), 162 (PDF 164), 733 (PDF 735). Relevant sections inspected; funding table visually checked.",
+      "evidence_group": "NSCAI-FINAL-2021"
+    },
+    {
+      "id": "P12",
+      "title": "Final Report Appendix E, p. 733: requested non-defense AI R&D funding schedule",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc1851188/m1/735/",
+      "publisher": "NSCAI; University of North Texas Digital Library",
+      "published_date": "2021-03-01",
+      "event_date": "2021-03-01",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Appendix E lists requested non-defense AI R&D amounts of $2 billion FY2022, $4 billion FY2023, $8 billion FY2024, $16 billion FY2025 and $32 billion FY2026 across multiple agencies.",
+      "supports": "Exact fiscal-year series for a recommendation chart, independently preserved by a government-documents library.",
+      "limits": "These are proposed annual allocations, not actual spending or money managed by Schmidt. The proposed series totals $62 billion over five years; that computed total must be labeled as such.",
+      "entities": [
+        "NSCAI",
+        "National Science Foundation",
+        "Department of Energy",
+        "NIST",
+        "NIH",
+        "NASA"
+      ],
+      "tags": [
+        "funding-recommendation",
+        "fiscal-year",
+        "finance-correction"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "NSCAI-FINAL-2021",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P13",
+      "title": "Rebellion Defense military tech startup valued at $1B",
+      "url": "https://fedscoop.com/rebellion-defense-military-tech-startup-earns-1b-valuation/",
+      "publisher": "FedScoop",
+      "published_date": "2021-09",
+      "event_date": "2021-09",
+      "type": "reporting",
+      "verification": "full_text",
+      "summary": "Rebellion raised a $150 million round co-led by Insight Partners and Venrock, with Innovation Endeavors, Declaration Partners and Lupa Systems participating. The report identifies Schmidt and James Murdoch as existing board members.",
+      "supports": "Financing and governance connections during the final month of NSCAI’s life.",
+      "limits": "The round is collective investor capital, not Schmidt’s personal contribution. A $1 billion valuation is not realized profit.",
+      "entities": [
+        "Eric Schmidt",
+        "Rebellion Defense",
+        "Innovation Endeavors",
+        "Insight Partners",
+        "Venrock",
+        "Declaration Partners",
+        "Lupa Systems",
+        "James Murdoch"
+      ],
+      "tags": [
+        "private-investment",
+        "round-total",
+        "board-role"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P13",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P14",
+      "title": "Dr. Eric Schmidt announces Special Competitive Studies Project",
+      "url": "https://www.scsp.ai/2021/10/dr-eric-schmidt-announces-special-competitive-studies-project-oct-5-2021-3/",
+      "publisher": "Special Competitive Studies Project",
+      "published_date": "2021-10-05",
+      "event_date": "2021-10-05",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt launched SCSP with Robert Work, Nadia Schadlow, Michèle Flournoy and Mac Thornberry on its board and Ylli Bajraktari as CEO. The release explicitly invokes Rockefeller and Kissinger’s Cold War Special Studies Project.",
+      "supports": "Institutional continuity from governmental advisory work into a private policy organization.",
+      "limits": "SCSP recommends policy; the release does not show control over government budget decisions. The current website footer’s legal structure should not be backdated automatically.",
+      "entities": [
+        "Eric Schmidt",
+        "SCSP",
+        "Robert Work",
+        "Ylli Bajraktari",
+        "Nadia Schadlow",
+        "Michèle Flournoy",
+        "Mac Thornberry",
+        "Henry Kissinger"
+      ],
+      "tags": [
+        "institutional-continuity",
+        "policy-network",
+        "Cold-War-analogy"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P14",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P15",
+      "title": "How a Google billionaire helped pay for Biden’s science office",
+      "url": "https://www.politico.com/news/2022/03/28/google-billionaire-joe-biden-science-office-00020712",
+      "publisher": "POLITICO",
+      "published_date": "2022-03-28",
+      "event_date": "2021/2022",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Alex Thompson reported that Schmidt Futures indirectly supported two OSTP employee salaries and that counsel Rachel Wallace raised ethical concerns about Schmidt-linked staffing.",
+      "supports": "Another mechanism of influence: private support for personnel in public policymaking.",
+      "limits": "Original URL failed to fetch; substantial text was available through an indexed mirror. The article includes Schmidt Futures’ public-purpose explanation. Allegations are not adjudicated findings.",
+      "entities": [
+        "Eric Schmidt",
+        "Schmidt Futures",
+        "OSTP",
+        "Eric Lander",
+        "Rachel Wallace",
+        "Tom Kalil",
+        "Marc Aidinoff"
+      ],
+      "tags": [
+        "staff-funding",
+        "conflict-of-interest-question",
+        "investigative-reporting"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P15",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P16",
+      "title": "FY2023 NDAA executive summary of Senate Armed Services Committee bill",
+      "url": "https://www.armed-services.senate.gov/download/fy23-ndaa-executive-summary?download=1",
+      "publisher": "Senate Armed Services Committee",
+      "published_date": "2022-06",
+      "event_date": "2022-06-16",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The committee bill summary says it authorizes an increase of $75 million for DARPA to execute NSCAI recommendations.",
+      "supports": "A concrete legislative funding proposal explicitly attributed to NSCAI recommendations; printed p. 12.",
+      "limits": "This is the committee bill advanced June 16, 2022, not proof of final enactment, appropriations, obligations or payments. Do not call the amount Schmidt-controlled.",
+      "entities": [
+        "Congress",
+        "Senate Armed Services Committee",
+        "DARPA",
+        "NSCAI"
+      ],
+      "tags": [
+        "authorization-proposal",
+        "legislative-influence",
+        "finance-correction"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P16",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P17",
+      "title": "How Google’s former CEO Eric Schmidt helped write A.I. laws in Washington without publicly disclosing investments in A.I. start-ups",
+      "url": "https://www.cnbc.com/2022/10/24/how-googles-former-ceo-eric-schmidt-helped-write-ai-laws-in-washington-without-publicly-disclosing-investments-in-ai-start-ups.html",
+      "publisher": "CNBC",
+      "published_date": "2022-10-24",
+      "event_date": "2018/2021",
+      "type": "reporting",
+      "verification": "metadata",
+      "summary": "Eamon Javers’ investigation is a central lead on NSCAI influence and Schmidt’s AI investments, including Beacon.",
+      "supports": "Title and publication are corroborated by Senator Warren’s letter; retrieve full article for quotation and detailed assertions.",
+      "limits": "CNBC blocked the fetch. Do not mark full-text verified. Public nondisclosure must not be conflated with failing to disclose to government ethics officials; see P18.",
+      "entities": [
+        "Eric Schmidt",
+        "NSCAI",
+        "Beacon"
+      ],
+      "tags": [
+        "investigative-reporting",
+        "access-gap",
+        "conflict-of-interest-question"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P17",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P18",
+      "title": "Elizabeth Warren letter to Defense Secretary Lloyd Austin on Schmidt’s advisory roles",
+      "url": "https://www.warren.senate.gov/download/20221213-letter-to-austin-on-eric-schmidts-defense-advisory-board-conflicts-of-interest&download=1",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "published_date": "2022-12-13",
+      "event_date": "2022-12-13",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Warren asked for information on financial disclosures, ethics waivers, recusals and investments after reporting about Schmidt’s DIB/NSCAI roles. The letter acknowledges that the Beacon investment was disclosed to government.",
+      "supports": "Official scrutiny and precise questions that can guide records requests.",
+      "limits": "A senator’s concern and request for investigation are not findings of wrongdoing. The letter repeats reporting, including finance claims requiring independent verification.",
+      "entities": [
+        "Elizabeth Warren",
+        "Lloyd Austin",
+        "Eric Schmidt",
+        "NSCAI",
+        "Defense Innovation Board",
+        "Beacon"
+      ],
+      "tags": [
+        "oversight",
+        "conflict-of-interest-question",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "WARREN-2022-12-13",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P19",
+      "title": "Eric Schmidt House Select Committee witness disclosure form",
+      "url": "https://docs.house.gov/meetings/ZS/ZS00/20230517/115974/HHRG-118-ZS00-TTF-SchmidtE-20230517.pdf",
+      "publisher": "U.S. House of Representatives",
+      "published_date": "2023-05-17",
+      "event_date": "2023-05-15",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt’s signed form acknowledges numerous investments, including passive fund interests, and lists Hillspire, SandboxAQ, Civis Analytics, Rebellion Defense and several charitable organizations among affiliations.",
+      "supports": "Schmidt’s own public acknowledgment of overlapping investment and fiduciary relationships.",
+      "limits": "The broad list does not quantify equity or distinguish every role by company. It is a dated snapshot, not a complete current portfolio.",
+      "entities": [
+        "Eric Schmidt",
+        "Hillspire",
+        "SandboxAQ",
+        "Civis Analytics",
+        "Rebellion Defense",
+        "SCSP",
+        "Schmidt Family Foundation"
+      ],
+      "tags": [
+        "disclosure",
+        "primary-financial-evidence",
+        "network"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P19",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P20",
+      "title": "How Rebellion Defense, the $1 Billion Military AI Startup Hyped by Silicon Valley, Wound Up in a Nosedive",
+      "url": "https://www.forbes.com/sites/davidjeans/2023/12/22/how-rebellion-defense-the-1-billion-military-ai-startup-hyped-by-silicon-valley-wound-up-in-a-nosedive/",
+      "publisher": "Forbes",
+      "published_date": "2023-12-22",
+      "event_date": "2019/2023",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Reporting on Rebellion’s difficulties describes Schmidt’s Innovation Endeavors backing its $11 million seed round and cites former employees and DoD staff who characterized him as largely unengaged.",
+      "supports": "Counterevidence against treating a headline valuation as assured financial success or a board relationship as daily operational control.",
+      "limits": "Full article access redirected to a restricted page; indexed excerpts verified. Seed round amount is total capital, not his personal check. Later outcomes require separate update.",
+      "entities": [
+        "Eric Schmidt",
+        "Innovation Endeavors",
+        "Rebellion Defense",
+        "Ash Carter"
+      ],
+      "tags": [
+        "counterevidence",
+        "private-investment",
+        "access-gap"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P20",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P21",
+      "title": "Eric Schmidt Cozies Up to China’s AI Industry While Warning U.S. of its Dangers",
+      "url": "https://www.techtransparencyproject.org/articles/eric-schmidt-cozies-up-to-chinas-ai-industry-while",
+      "publisher": "Tech Transparency Project",
+      "published_date": "2024-04-11",
+      "event_date": "2019/2022",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "The watchdog traces a nearly $17 million foundation holding in Gaoling Feeder in 2019 and reports 2019 private-trip assistance requests to NSCAI. Its article links the underlying tax filings and FOIA records.",
+      "supports": "Reviewable investigative leads on indirect financial exposure and private/public staff boundaries.",
+      "limits": "Advocacy interpretation, not adjudication. Its proposed link to Chinese AI investments must be read with the Hillhouse response in P22. A foundation asset is not Schmidt’s personal cash flow.",
+      "entities": [
+        "Eric Schmidt",
+        "Schmidt Futures",
+        "NSCAI",
+        "Eric and Wendy Schmidt Fund for Strategic Innovation",
+        "Gaoling Feeder",
+        "Hillhouse"
+      ],
+      "tags": [
+        "China-investments",
+        "FOIA",
+        "conflict-of-interest-question"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P21",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "P22",
+      "title": "Eric Schmidt Warned Against China’s AI Industry. Emails Show He Also Sought Connections to It",
+      "url": "https://www.wired.com/story/eric-schmidt-china-ai-ties/",
+      "publisher": "WIRED",
+      "published_date": "2024-04-11",
+      "event_date": "2019/2022",
+      "type": "reporting",
+      "verification": "full_text",
+      "summary": "WIRED adds responses: a Schmidt source said the trip was not NSCAI-managed and fund decisions were independent. Hillhouse denied U.S.-investor exposure to Yitu and said the cited public-equities portfolio had no wholly AI-focused holdings.",
+      "supports": "Essential responses to P21; article updated April 16, 2024.",
+      "limits": "No evidence identified of NSCAI use to further Schmidt’s business goals. Indirect foundation exposure must not become a direct investment allegation.",
+      "entities": [
+        "Eric Schmidt",
+        "Hillhouse",
+        "NSCAI",
+        "Gaoling Feeder"
+      ],
+      "tags": [
+        "right-of-response",
+        "counterevidence",
+        "China-investments"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "P22",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R01",
+      "title": "Mid-Decade Challenges to National Competitiveness",
+      "url": "https://www.scsp.ai/wp-content/uploads/2022/09/SCSP-Mid-Decade-Challenges-to-National-Competitiveness.pdf",
+      "publisher": "Special Competitive Studies Project",
+      "published_date": "2022-09-12",
+      "event_date": "2022-09",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "SCSP describes China competition as economic, military, and ideological, advocating stronger export controls and outbound-investment screening.",
+      "supports": "Organized policy campaign; threat framing; proposed restrictions on flows of technology and capital.",
+      "limits": "Collective advocacy report, not evidence that Schmidt caused competition or controlled appropriations. September 12 release date corroborated by contemporary coverage.",
+      "entities": [
+        "Eric Schmidt",
+        "SCSP",
+        "China"
+      ],
+      "tags": [
+        "policy",
+        "china",
+        "export-controls"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R01",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R02",
+      "title": "Letter to Secretary Austin on Eric Schmidt defense advisory board conflicts of interest",
+      "url": "https://www.warren.senate.gov/imo/media/doc/2022.12.13%20Letter%20to%20Austin%20on%20Eric%20Schmidt%27s%20defense%20advisory%20board%20conflicts%20of%20interest.pdf",
+      "publisher": "Senator Elizabeth Warren",
+      "published_date": "2022-12-13",
+      "event_date": "2022-12-13",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Warren asks Austin about Schmidt’s overlapping advisory roles and AI investments, citing reporting on Innovation Endeavors and federal contractors.",
+      "supports": "Contemporaneous official scrutiny of potential conflicts of interest.",
+      "limits": "A senator’s allegations and questions are not an adjudicated finding. Its Rebellion $950m language requires award-level checking: do not present as money paid to Schmidt. Direct PDF fetch failed; indexed excerpts reviewed.",
+      "entities": [
+        "Eric Schmidt",
+        "Elizabeth Warren",
+        "Lloyd Austin",
+        "NSCAI",
+        "Defense Innovation Board",
+        "Innovation Endeavors",
+        "Rebellion Defense"
+      ],
+      "tags": [
+        "conflicts",
+        "oversight"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "WARREN-2022-12-13",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R03",
+      "title": "Senate AI Insight Forum: Written Statement of Dr. Eric Schmidt",
+      "url": "https://www.schumer.senate.gov/imo/media/doc/Eric%20Schmidt%20-%20Statement.pdf",
+      "publisher": "U.S. Senate / Eric Schmidt",
+      "published_date": "2023-12-06",
+      "event_date": "2023-12-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt reiterates a $32bn non-defense AI R&D investment and links military technological superiority to China’s modernization. The statement presents SCSP’s Offset-X strategy.",
+      "supports": "Direct public advocacy for expanded public AI investment and AI-enabled military changes.",
+      "limits": "Policy recommendation, not an appropriation, award, or Schmidt-controlled fund. The $32bn formulation here should be reconciled with the original NSCAI annual-by-2026 target before charting.",
+      "entities": [
+        "Eric Schmidt",
+        "SCSP",
+        "NSCAI",
+        "U.S. Senate",
+        "China"
+      ],
+      "tags": [
+        "statement",
+        "funding-proposal",
+        "military"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R03",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R04",
+      "title": "What is SandboxAQ?",
+      "url": "https://www.sandboxaq.com/sandboxaq-insights/what-is-sandboxaq",
+      "publisher": "SandboxAQ",
+      "published_date": "2026-03-11",
+      "event_date": "2022/2025",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Company overview states it spun out of Alphabet in 2022; reports a $500m February 2023 round and more than $450m total Series E closed April 2025.",
+      "supports": "Company origins and dated financing totals.",
+      "limits": "Round totals are pooled investor contributions, not Schmidt’s personal investment. Do not double-count the previously announced $300m portion of Series E. Retrospective company account.",
+      "entities": [
+        "SandboxAQ",
+        "Alphabet",
+        "Jack Hidary",
+        "Eric Schmidt",
+        "Google",
+        "NVIDIA"
+      ],
+      "tags": [
+        "private-finance",
+        "round-total"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R04",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R05",
+      "title": "Air Force awards Istari Digital $19M contract to develop world’s first digitally certified airplane",
+      "url": "https://www.airframer.com/news/release/air-force-awards-istari-digital-19m-contract-to-develop-world-s-first-digitally",
+      "publisher": "Istari Digital / Airframer",
+      "published_date": "2023-09-20",
+      "event_date": "2023-09-20",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Company release announces a $19.1m Air Force Research Laboratory contract for the Flyer Øne digital aircraft certification program.",
+      "supports": "A Schmidt-backed engineering venture’s public-sector business; Will Roper connection.",
+      "limits": "Company-issued release republished by a trade outlet. Contract amount is not personal gain, net profit, or cash paid. Schmidt backing corroborated separately by contemporary reporting.",
+      "entities": [
+        "Istari Digital",
+        "Will Roper",
+        "Eric Schmidt",
+        "Air Force Research Laboratory"
+      ],
+      "tags": [
+        "public-contract",
+        "defense",
+        "revolving-door"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R05",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R06",
+      "title": "D3 military tech accelerator is to launch in Ukraine. Ex-Google CEO Eric Schmidt is among the LPs",
+      "url": "https://ain.capital/2023/05/11/d3-military-tech-accelerator-is-to-launch-in-ukraine-ex-google-ceo-eric-schmidt-is-among-the-lps/",
+      "publisher": "AIN.Capital",
+      "published_date": "2023-05-11",
+      "event_date": "2023-05",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Reports Schmidt as a D3 limited partner, a fund that began at $10m and had exceeded $30m, with $125,000 initial startup investments.",
+      "supports": "Schmidt’s participation in Ukraine’s military-technology investment ecosystem.",
+      "limits": "Fund size is not Schmidt’s contribution. Sources differ on commitments, fundraising, and invested capital; do not combine their totals. His stake and realized proceeds remain unknown.",
+      "entities": [
+        "Eric Schmidt",
+        "D3",
+        "Ukraine"
+      ],
+      "tags": [
+        "private-finance",
+        "defense",
+        "limited-partner"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R06",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R07",
+      "title": "Eric Schmidt’s Secret Military Project Revealed: Attack Drones",
+      "url": "https://www.forbes.com/sites/sarahemerson/2024/01/23/eric-schmidts-secret-white-stork-project-aims-to-build-ai-combat-drones/",
+      "publisher": "Forbes",
+      "published_date": "2024-01-23",
+      "event_date": "2023/2024",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Forbes identifies White Stork as Schmidt’s AI combat-drone venture, developed following visits to Ukraine, and describes his support for D3.",
+      "supports": "Transition from policy advocate and investor to direct military-drone development.",
+      "limits": "Original reporting relies partly on unnamed sources. Article later updated August 27, 2025; direct fetch reached a restricted page. No public ownership percentage or audited profits established.",
+      "entities": [
+        "Eric Schmidt",
+        "White Stork",
+        "D3",
+        "Will Roper",
+        "Ukraine"
+      ],
+      "tags": [
+        "defense",
+        "drones",
+        "private-finance"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R07",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R09",
+      "title": "Will China’s open-source AI end U.S. supremacy in the field?",
+      "url": "https://www.washingtonpost.com/opinions/2025/01/28/china-deekseek-ai-us-supremacy/",
+      "publisher": "The Washington Post / Eric Schmidt and Dhaval Adjodah",
+      "published_date": "2025-01-28",
+      "event_date": "2025-01-28",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt urges open-source development and infrastructure investment after DeepSeek.",
+      "supports": "Public policy position.",
+      "limits": "Opinion; no proof of motive or realized benefit.",
+      "entities": [
+        "Eric Schmidt",
+        "Dhaval Adjodah",
+        "DeepSeek"
+      ],
+      "tags": [
+        "statement",
+        "china",
+        "open-source"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R09",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R10",
+      "title": "Superintelligence Strategy: Expert Version",
+      "url": "https://arxiv.org/html/2503.05628v2",
+      "publisher": "arXiv / Dan Hendrycks, Eric Schmidt, Alexandr Wang",
+      "published_date": "2025-03-07",
+      "event_date": "2025-03-07",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Hendrycks, Schmidt, and Wang propose Mutual Assured AI Malfunction: reciprocal ability to sabotage destabilizing AI projects, combined with nonproliferation and competitiveness. Section 4.2 recommends an understood escalation ladder, cyber capabilities, and measures to limit collateral harm. Section 3.3.3 warns that rivalry can encourage unacceptable loss-of-control risks; the conclusion also allows negotiated, supervised development and détente.",
+      "supports": "Direct participation in a strategy that explicitly contemplates sabotage and AI deterrence while acknowledging dangers of competitive acceleration.",
+      "limits": "Version 2, revised April 14, 2025, reviewed. The authors present deterrence as a stabilizing response, not a confession of wanting war; their predictions and preferred mechanisms are arguments, not established outcomes. See sections 3.3.3, 4.2, and 7.",
+      "entities": [
+        "Eric Schmidt",
+        "Dan Hendrycks",
+        "Alexandr Wang"
+      ],
+      "tags": [
+        "statement",
+        "deterrence",
+        "risk",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R10",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R11",
+      "title": "Leadership: Eric Schmidt, Chief Executive Officer and Executive Chairman",
+      "url": "https://www.relativityspace.com/leadership",
+      "publisher": "Relativity Space",
+      "published_date": null,
+      "event_date": "2025-03-10",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Company leadership page identifies Schmidt as Relativity Space CEO and executive chairman.",
+      "supports": "Current operating control role and aerospace connection.",
+      "limits": "Undated live page; March 10 appointment date comes from contemporaneous reporting (R12). Does not disclose equity percentage or personal capital invested.",
+      "entities": [
+        "Eric Schmidt",
+        "Relativity Space",
+        "Maria Seferian"
+      ],
+      "tags": [
+        "role",
+        "aerospace"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R11",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R12",
+      "title": "Former Google CEO Eric Schmidt is the new leader of Relativity Space",
+      "url": "https://arstechnica.com/space/2025/03/former-google-ceo-eric-schmidt-is-the-new-leader-of-relativity-space/",
+      "publisher": "Ars Technica",
+      "published_date": "2025-03-10",
+      "event_date": "2025-03-10",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Reports Schmidt acquired a controlling interest and had bankrolled the company since October after fundraising dried up.",
+      "supports": "Controlling investment in an aerospace company.",
+      "limits": "Dollar amount and equity percentage not established by the reviewed excerpt. Do not substitute company launch backlog or rumored investment amounts.",
+      "entities": [
+        "Eric Schmidt",
+        "Relativity Space",
+        "Tim Ellis"
+      ],
+      "tags": [
+        "private-finance",
+        "control",
+        "aerospace"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R12",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R13",
+      "title": "Ukraine and Swift Beat Sign Memorandum to Expand Production of Unmanned Systems",
+      "url": "https://www.president.gov.ua/en/news/ukrayina-ta-kompaniya-swift-beat-pidpisali-memorandum-pro-ro-98813",
+      "publisher": "President of Ukraine",
+      "published_date": "2025-07-03",
+      "event_date": "2025-07-03",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt, identified as Swift Beat CEO, signs a production-expansion memorandum with Ukraine’s defense minister. Ukraine says drones will be provided at cost price on preferential terms.",
+      "supports": "Direct operational role in AI-powered drones; public government partnership.",
+      "limits": "Planned production is not delivered quantity. At-cost provision is material counterevidence to a claim that these Ukraine sales establish personal profits. This source does not prove Swift Beat and Perennial are the same legal entity.",
+      "entities": [
+        "Eric Schmidt",
+        "Swift Beat",
+        "Rustem Umerov",
+        "Volodymyr Zelenskyy",
+        "Ukraine Ministry of Defense"
+      ],
+      "tags": [
+        "role",
+        "defense",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R13",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R14",
+      "title": "China Is Building the Future",
+      "url": "https://www.theatlantic.com/ideas/archive/2025/10/united-states-china-technology/684754/",
+      "publisher": "The Atlantic / Eric Schmidt and Selina Xu",
+      "published_date": "2025-10-29",
+      "event_date": "2025-10-29",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt and Xu urge America to learn from Chinese manufacturing, practical AI applications, and open-source innovation.",
+      "supports": "China competition remains central to his public argument.",
+      "limits": "Material counterevidence: advocates learning from China; warns a focus on undermining its rival could produce U.S. stagnation. Opinion does not establish hidden motives.",
+      "entities": [
+        "Eric Schmidt",
+        "Selina Xu",
+        "China"
+      ],
+      "tags": [
+        "statement",
+        "china",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R14",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R15",
+      "title": "How the U.S. Can Win the AI Race",
+      "url": "https://time.com/7339638/eric-schmidt-ai/",
+      "publisher": "TIME / Eric Schmidt",
+      "published_date": "2025-12-11",
+      "event_date": "2025-12-11",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt distinguishes U.S. frontier-model emphasis from China’s diffusion strategy and calls for energy capacity, adoption, and open-source leadership.",
+      "supports": "Continuing competition rhetoric and infrastructure advocacy after DeepSeek.",
+      "limits": "Opinion; does not establish personal benefit. Tool extraction included unrelated sponsor text, excluded here; actual bylined article begins with its December 11 date.",
+      "entities": [
+        "Eric Schmidt",
+        "China",
+        "DeepSeek"
+      ],
+      "tags": [
+        "statement",
+        "china",
+        "infrastructure"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R15",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R16",
+      "title": "JIATF-401 acquires advanced kinetic counter-drone system to enhance warfighter lethality",
+      "url": "https://www.army.mil/article/290392/jiatf_401_acquires_advanced_kinetic_counter_drone_system_to_enhance_warfighter_lethality",
+      "publisher": "U.S. Army",
+      "published_date": "2026-02-06",
+      "event_date": "2026-01-30",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Army confirms a $5.2m agreement with Perennial Autonomy for Bumblebee V2 counter-drone systems, awarded January 30, with deliveries scheduled from March.",
+      "supports": "Confirmed government purchase from the Schmidt-backed drone venture; autonomous targeting-related capability.",
+      "limits": "Award value is not expenditure, profit, or Schmidt’s personal receipt. Army describes a defensive collision interceptor. Schmidt link comes from reporting R18.",
+      "entities": [
+        "Perennial Autonomy",
+        "JIATF-401",
+        "U.S. Army",
+        "Bumblebee"
+      ],
+      "tags": [
+        "public-contract",
+        "defense",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R16",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R17",
+      "title": "Joint Interagency Task Force 401 awards $500 million counter-UAS contract",
+      "url": "https://www.jbsa.mil/News/News/Article/4496078/joint-interagency-task-force-401-awards-500-million-counter-uas-contract/",
+      "publisher": "Joint Interagency Task Force 401 Public Affairs / Joint Base San Antonio",
+      "published_date": "2026-05-19",
+      "event_date": "2026-05",
+      "type": "primary",
+      "verification": "excerpt",
+      "summary": "Military release confirms a three-year $500m-ceiling IDIQ award to Perennial Autonomy for Merops, Bumblebee, and Hornet systems.",
+      "supports": "Documented scale of the venture’s government contracting opportunity.",
+      "limits": "Ceiling is maximum potential orders, not $500m paid or guaranteed revenue. Release says humans retain authority over lethal force. Direct opening blocked; substantial indexed text reviewed.",
+      "entities": [
+        "Perennial Autonomy",
+        "JIATF-401",
+        "Merops",
+        "Bumblebee",
+        "Hornet"
+      ],
+      "tags": [
+        "public-contract",
+        "ceiling",
+        "defense",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R17",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R18",
+      "title": "Pentagon awards $500 million contract to Perennial Autonomy for counter-drone systems",
+      "url": "https://defensescoop.com/2026/05/19/pentagon-awards-500-million-contract-to-perennial-autonomy-for-counter-drone-systems/",
+      "publisher": "DefenseScoop",
+      "published_date": "2026-05-19",
+      "event_date": "2026-05",
+      "type": "reporting",
+      "verification": "excerpt",
+      "summary": "Identifies Perennial as Schmidt-backed and reports its Pentagon contract, Ukraine deployment, and manufacturing partnership in Germany.",
+      "supports": "Connects the corporate procurement record to Schmidt’s investment network.",
+      "limits": "No disclosed stake, profit distribution, or evidence Schmidt caused the award. War-demand context includes Russia and Iran, so China-only causation is unsupported. Contract ceiling classification comes from R17.",
+      "entities": [
+        "Eric Schmidt",
+        "Perennial Autonomy",
+        "Twentyfour Industries",
+        "JIATF-401"
+      ],
+      "tags": [
+        "public-contract",
+        "private-finance",
+        "defense",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R18",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R19",
+      "title": "Department of Commerce Announces Definitive Agreement with SandboxAQ for a $500 Million CHIPS R&D Award",
+      "url": "https://www.nist.gov/news-events/news/2026/06/department-commerce-announces-definitive-agreement-sandboxaq-500-million",
+      "publisher": "NIST / U.S. Department of Commerce",
+      "published_date": "2026-06-17",
+      "event_date": "2026-06-17",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Commerce confirms a $500m CHIPS R&D award to SandboxAQ for semiconductor materials discovery; government receives a minority, non-controlling equity stake.",
+      "supports": "A company associated with Schmidt gains a major public award explicitly justified by national security and foreign supply-chain risk.",
+      "limits": "Definitive corporate award, not Schmidt personal income or proof of a causal NSCAI-to-award chain. No disbursement schedule, equity percentage, or independent performance outcomes verified.",
+      "entities": [
+        "SandboxAQ",
+        "U.S. Department of Commerce",
+        "NIST",
+        "Howard Lutnick"
+      ],
+      "tags": [
+        "public-award",
+        "equity",
+        "2026",
+        "industrial-policy"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "SANDBOX-AWARD-2026",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R20",
+      "title": "SandboxAQ Signs Definitive Agreement with the US Department of Commerce for $500 Million CHIPS R&D Award",
+      "url": "https://www.sandboxaq.com/press/sandboxaq-us-department-of-commerce-500-million-chips-award",
+      "publisher": "SandboxAQ",
+      "published_date": "2026-06-17",
+      "event_date": "2026-06-17",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Company release corroborates the award and names Eric Schmidt among its investors; describes Commerce’s equity as minority and non-voting.",
+      "supports": "Primary confirmation of Schmidt’s financial association with the award recipient.",
+      "limits": "Same award as R19, not additional funding. Investor list does not establish ownership fraction, realized profits, or influence over the award decision.",
+      "entities": [
+        "Eric Schmidt",
+        "SandboxAQ",
+        "Jack Hidary",
+        "Google",
+        "NVIDIA",
+        "IQT",
+        "U.S. Department of Commerce"
+      ],
+      "tags": [
+        "private-finance",
+        "public-award",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "SANDBOX-AWARD-2026",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R21",
+      "title": "Written Testimony of Dr. Eric Schmidt: Converting Energy into Intelligence",
+      "url": "https://docs.house.gov/meetings/IF/IF00/20250409/118133/HHRG-119-IF00-Wstate-SchmidtE-20250409.pdf",
+      "publisher": "U.S. House Committee on Energy and Commerce",
+      "published_date": "2025-04-09",
+      "event_date": "2025-04-09",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt frames AI and energy investment as competition with China. He seeks federal infrastructure investment, a vice-president-led Technology Competitiveness Council, and public-private space partnerships. He also calls for dialogue with China about shared catastrophic risks.",
+      "supports": "Contemporaneous advocacy linking China competition, accelerated infrastructure, and federal investment; the space request follows his Relativity appointment.",
+      "limits": "Policy recommendations, not funding decisions or proof of self-dealing. Locations: printed pp. 1, 4–5, 7–8. Written testimony differs from oral remarks.",
+      "quote": "We are in a race, and we must win.",
+      "entities": [
+        "Eric Schmidt",
+        "China",
+        "House Energy and Commerce Committee",
+        "Relativity Space"
+      ],
+      "tags": [
+        "statement",
+        "China",
+        "energy",
+        "space",
+        "policy advocacy",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R21",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R22",
+      "title": "Converting Energy into Intelligence: official hearing transcript",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60129/html/CHRG-119hhrg60129.htm",
+      "publisher": "U.S. Government Publishing Office / House Energy and Commerce Committee",
+      "published_date": null,
+      "event_date": "2025-04-09",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt urges rapid energy supply, lighter regulation, transmission preemption, and American leadership in superintelligence. His opening ties those requests to China and acknowledges his own fusion investments. In questioning he argues that overlapping rules slow competition.",
+      "supports": "Direct evidence that the China rivalry argument supports regulatory acceleration and energy expansion.",
+      "limits": "Official text reviewed, not audio. Opening statement and Guthrie questioning are the relevant locators. Its anomalous 99-percent electricity forecast needs audiovisual checking before quotation or use as a factual estimate.",
+      "quote": "we need energy in all forms, renewable, nonrenewable, whatever.",
+      "entities": [
+        "Eric Schmidt",
+        "China",
+        "House Energy and Commerce Committee"
+      ],
+      "tags": [
+        "statement",
+        "China",
+        "energy",
+        "regulation",
+        "public hearing"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R22",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R23",
+      "title": "When AIs Develop Their Own Language, Pull The Plug, Says Eric Schmidt",
+      "url": "https://www.noemamag.com/mapping-ais-rapid-advance/",
+      "publisher": "Noema / Nathan Gardels interview",
+      "published_date": "2024-05-21",
+      "event_date": "2024-05-21",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Schmidt describes informal talks with China following Kissinger’s visit, advocates mutual notice of frontier training and safety agreements, and discusses bioweapon, cyber, and nuclear-command risks. He supports Western restrictions but says chip barriers impose costs rather than permanently halt China.",
+      "supports": "A primary record of his simultaneous competition and cooperation positions, and awareness of military escalation risks.",
+      "limits": "His account of Track II discussions is self-report, not an independently obtained diplomatic record. Publication date, not known interview date. Reposted links dated 2026 must not be treated as new remarks.",
+      "entities": [
+        "Eric Schmidt",
+        "Nathan Gardels",
+        "Henry Kissinger",
+        "China"
+      ],
+      "tags": [
+        "statement",
+        "China",
+        "dialogue",
+        "export controls",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R23",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R24",
+      "title": "AI Is About to Make Social Media (Much) More Toxic",
+      "url": "https://www.theatlantic.com/technology/archive/2023/05/generative-ai-social-media-integration-dangers-disinformation-addiction/673940/",
+      "publisher": "The Atlantic / Jonathan Haidt and Eric Schmidt",
+      "published_date": "2023-05-05",
+      "event_date": "2023-05-05",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Haidt and Schmidt argue that generative AI can intensify manipulation, child harms, polarization, and authoritarian power. They propose identity authentication, synthetic-content labels, research transparency, revised platform liability, and stronger age protections.",
+      "supports": "Direct coauthorship with Haidt and an explicit case for regulation; helps distinguish his views by domain.",
+      "limits": "This is a 2023 article, not a 2024 joint Stanford appearance. It does not address White Stork or establish motives for military investment.",
+      "entities": [
+        "Eric Schmidt",
+        "Jonathan Haidt",
+        "Dan Huttenlocher"
+      ],
+      "tags": [
+        "statement",
+        "regulation",
+        "social media",
+        "counterevidence"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R24",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R25",
+      "title": "Former Google CEO Eric Schmidt: The Road to Superintelligence",
+      "url": "https://www.blackstone.com/insights/article/former-google-ceo-eric-schmidt-the-road-to-superintelligence/",
+      "publisher": "Blackstone / Inside Blackstone",
+      "published_date": "2026-09-29",
+      "event_date": "2026-09-29",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "In the official interview transcript, Schmidt promotes AI infrastructure and financing, favors long reasoning as an investment theme, and describes applying AI across Relativity’s factory. He doubts a two-year timeline for the strongest forms of discovery and suggests a decade is possible.",
+      "supports": "A late-2026 primary record of his commercial AI agenda, executive activity, and uncertainty about timelines.",
+      "limits": "Publication date; recording date not specified. His forecasts are opinions. Blackstone hosts’ financing claims must not be attributed to Schmidt; no personal investment amounts are disclosed.",
+      "entities": [
+        "Eric Schmidt",
+        "Blackstone",
+        "Christine Anderson",
+        "Relativity Space"
+      ],
+      "tags": [
+        "statement",
+        "investment",
+        "infrastructure",
+        "aerospace",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R25",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R26",
+      "title": "We Must Act Now: A Statement on AI’s Transformation of the Economy",
+      "url": "https://www.wemustactnow.ai/",
+      "publisher": "We Must Act Now signatories",
+      "published_date": null,
+      "event_date": "2026-07-13",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The public statement lists Schmidt as a signatory and calls for incentives, guardrails, and institutions that make transformative AI complement people and benefit society. It recognizes potential job displacement and improvements in living standards.",
+      "supports": "A contemporary public endorsement of constraints and distributional goals, relevant to evaluating an exclusively acceleration-focused characterization.",
+      "limits": "The live primary page is undated; July 13 release is corroborated by the Santa Barbara Independent, July 14, 2026. Signing is not proof of implementation, expenditure, or sincerity.",
+      "entities": [
+        "Eric Schmidt",
+        "Erik Brynjolfsson",
+        "Dan Hendrycks"
+      ],
+      "tags": [
+        "statement",
+        "regulation",
+        "labor",
+        "counterevidence",
+        "2026"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R26",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "R27",
+      "title": "Econ 295/CS323 Spring 2024 syllabus: Eric Schmidt, The Age of AI",
+      "url": "https://digitaleconomy.stanford.edu/wp-content/uploads/2024/12/Econ-295_CS323-Spring-2024-Syllabus.pdf",
+      "publisher": "Stanford Digital Economy Lab",
+      "published_date": null,
+      "event_date": "2024-04-09",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The official course schedule lists Schmidt’s The Age of AI session on April 9, 2024. Assigned readings include his work on AI, great-power competition, national security, and innovation power.",
+      "supports": "A primary date and institutional-context anchor for the Stanford talk that circulated online in August 2024.",
+      "limits": "Schedule pp. 3–4 establishes a planned session, not the exact content or actual delivery of every reported remark. The removed original video and unofficial transcripts require audiovisual verification before publishing drone quotations.",
+      "entities": [
+        "Eric Schmidt",
+        "Stanford University",
+        "Erik Brynjolfsson"
+      ],
+      "tags": [
+        "event",
+        "Stanford",
+        "verification lead"
+      ],
+      "accessed_date": "2026-10-06",
+      "evidence_group": "R27",
+      "locator": "See source and branch research notes"
+    },
+    {
+      "id": "X01",
+      "title": "Chinese Public AI R&D Spending: Provisional Findings",
+      "url": "https://cset.georgetown.edu/publication/chinese-public-ai-rd-spending-provisional-findings/",
+      "publisher": "Georgetown CSET",
+      "published_date": "2019-12",
+      "event_date": "2018",
+      "accessed_date": "2026-10-06",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "CSET estimated Chinese public AI R&D at a few billion dollars in 2018, with low to moderate confidence. It rejected much larger annual R&D estimates with greater confidence.",
+      "supports": "Some claims of a vast Chinese public-spending lead relied on incompatible measures.",
+      "limits": "Not a current estimate. Guidance funds, industry activity and R&D are different measures; this does not establish that Schmidt fabricated figures or that China posed no security challenge.",
+      "locator": "Executive findings and footnote 2",
+      "entities": [
+        "China",
+        "CSET"
+      ],
+      "tags": [
+        "spending",
+        "counterevidence",
+        "China"
+      ],
+      "evidence_group": "X01"
+    },
+    {
+      "id": "X02",
+      "title": "The Visual Display of Quantitative Information",
+      "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/",
+      "publisher": "Edward Tufte / Graphics Press",
+      "published_date": "2001",
+      "event_date": "1983",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The author's book description emphasizes small multiples, time series, relational graphics and detection of graphical deception.",
+      "supports": "Design basis for comparable time scales, restrained decoration and transparent quantitative encodings.",
+      "limits": "The book description was reviewed, not the full book. The archive's specific design choices are our applications, not Tufte's endorsement.",
+      "locator": "Book description",
+      "entities": [
+        "Edward Tufte"
+      ],
+      "tags": [
+        "design"
+      ],
+      "evidence_group": "X02"
+    },
+    {
+      "id": "X03",
+      "title": "Beautiful Evidence",
+      "url": "https://www.edwardtufte.com/book/beautiful-evidence/",
+      "publisher": "Edward Tufte / Graphics Press",
+      "published_date": "2006",
+      "event_date": "2006",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Tufte presents analytical design as a means of reasoning about evidence.",
+      "supports": "Present evidence and its qualifications beside the graphic rather than conceal them in a separate bibliography.",
+      "limits": "Publisher description reviewed, not the entire book. Visualization proposals are the research team's interpretation.",
+      "locator": "Book description",
+      "entities": [
+        "Edward Tufte"
+      ],
+      "tags": [
+        "design"
+      ],
+      "evidence_group": "X03"
+    },
+    {
+      "id": "X04",
+      "title": "Alphabet Inc. 2018 proxy statement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817918000222/lgoog2018-def14a.htm",
+      "publisher": "Alphabet / U.S. Securities and Exchange Commission",
+      "published_date": "2018",
+      "event_date": "2018-01",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The proxy states that Schmidt served as executive chairman until January 2018, following his earlier CEO tenure.",
+      "supports": "Precise corporate-role chronology.",
+      "limits": "Corporate office does not establish technical authorship or intent.",
+      "locator": "Printed pp. 19 and 22: biography and Board Leadership Structure",
+      "entities": [
+        "Eric Schmidt",
+        "Alphabet"
+      ],
+      "tags": [
+        "corporate-role",
+        "disclosure"
+      ],
+      "evidence_group": "X04"
+    },
+    {
+      "id": "G01",
+      "title": "Artificial Intelligence and Japan’s Fifth Generation: The Information Society, Neoliberalism, and Alternative Modernities",
+      "url": "https://doi.org/10.1525/phr.2019.88.4.619",
+      "publisher": "Pacific Historical Review; Colin Garvey",
+      "published_date": "2019",
+      "event_date": "1978/1993",
+      "accessed_date": "2026-10-06",
+      "type": "analysis",
+      "verification": "full_text",
+      "summary": "Garvey reconstructs FGCS’s social goals, open research organization and international invitations, then examines its reinterpretation as a threat and the Western programs that followed. The article challenges retrospective commercial criteria of failure and recovers an alternative organization of computing research.",
+      "supports": "A comparative mechanism for studying how threat interpretations narrow policy choices and mobilize institutions and resources. Printed pp. 649–650 recount private skepticism and public threat use by DARPA officials, drawing on Roland and Shiman.",
+      "limits": "Historical scholarship about Japan, not direct evidence of Schmidt’s intent. The article distinguishes China’s contemporary political conditions from allied Japan and critiques FGCS planners’ own hubris. Supplied PDF page 6 (printed p. 624) is blank; no finding uses it.",
+      "locator": "User-supplied 40-page PDF, all available text read; main comparison pp. 638–651, retrospective evaluation pp. 654–658, China comparison pp. 652–653. Local extraction and SHA-256 provenance retained privately.",
+      "entities": [
+        "Colin Garvey",
+        "Edward Feigenbaum",
+        "Pamela McCorduck",
+        "Kazuhiro Fuchi",
+        "MITI",
+        "ICOT",
+        "DARPA",
+        "Robert Cooper",
+        "Robert Kahn",
+        "MCC",
+        "Alvey",
+        "ESPRIT"
+      ],
+      "tags": [
+        "FGCS",
+        "public-goods",
+        "threat-framing",
+        "institution-building",
+        "alternative-modernities",
+        "comparative-history",
+        "user-supplied-scholarship"
+      ],
+      "evidence_group": "G01"
+    },
+    {
+      "id": "C01",
+      "title": "Defense Innovation Board Recommendation 5: Catalyze Innovations in Artificial Intelligence and Machine Learning",
+      "url": "https://stib.cto.mil/wp-content/uploads/2026/01/2017-2-2R_Recommendation_5_Catalyze_Innovations_in_Artificial.pdf",
+      "publisher": "Defense Innovation Board; preserved by Science, Technology and Innovation Board",
+      "published_date": null,
+      "event_date": "2016/2017",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "The recommendation models a military AI institution partly on nuclear-weapons laboratories. It proposes coordination with industry and universities, strategic access to DoD data, rapid prototyping, acquisition integration and sustained budget, training and doctrine support.",
+      "supports": "Concrete institutional machinery connecting the threat of an adversary to research networks, commercial collaboration and recurring military deployment.",
+      "limits": "A recommendation, not proof of implementation or a China-specific causal claim. The PDF contains no visible publication date; its filename suggests a February 2017 revision, while a linked contemporaneous DoD announcement dates the interim proposal to October 5, 2016. The 2026 upload path is not the document's original date.",
+      "locator": "PDF pp. 1-2, Executive Summary, Full Recommendation 5, and three proposed center functions. Page 3 acknowledges ethical concerns. Text inspected; screenshot fetch failed.",
+      "entities": [
+        "Defense Innovation Board",
+        "Department of Defense",
+        "Eric Schmidt",
+        "National Nuclear Security Administration",
+        "universities",
+        "private industry"
+      ],
+      "tags": [
+        "institution-building",
+        "military-AI",
+        "procurement",
+        "data-access",
+        "Cold-War-analogy"
+      ],
+      "source_group": "DIB-AI-CENTER-RECOMMENDATION",
+      "publication_page_url": "https://stib.cto.mil/products-dib/",
+      "alternate_urls": [
+        "https://www.defense.gov/News/News-Stories/Article/Article/965196/defense-innovation-board-makes-interim-recommendations/"
+      ],
+      "date_note": "Initial public proposal: October 5, 2016, documented in the linked DoD announcement. The preserved recommendation PDF is a later expanded text with no visible publication date.",
+      "evidence_group": "C01"
+    },
+    {
+      "id": "C02",
+      "title": "Remarks by National Security Advisor Jake Sullivan at the SCSP Global Emerging Technologies Summit",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/09/16/remarks-by-national-security-advisor-jake-sullivan-at-the-special-competitive-studies-project-global-emerging-technologies-summit/",
+      "publisher": "The White House",
+      "published_date": "2022-09-16",
+      "event_date": "2022-09-16",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "Speaking at SCSP, Sullivan announced a shift from remaining a few technology generations ahead to preserving the largest possible lead in foundational technologies. He connected export controls, industrial investment, talent and alliances in an integrated strategy.",
+      "supports": "An official policy decision publicly articulated at the institution Schmidt founded: competitive advantage becomes an explicit governing objective, backed by identifiable instruments.",
+      "limits": "Prepared remarks establish the administration's stated policy and SCSP's convening access. They do not prove Schmidt authored or caused that policy; the speech explicitly credits the president and builds on earlier administration work.",
+      "locator": "Opening congratulations to SCSP; four-pillar strategy; paragraphs beginning On export controls and Given the foundational nature. Web text lines 63-88 and 131-145.",
+      "quote": "we must maintain as large of a lead as possible.",
+      "entities": [
+        "Jake Sullivan",
+        "SCSP",
+        "White House",
+        "China",
+        "NSCAI"
+      ],
+      "tags": [
+        "policy-adoption",
+        "export-controls",
+        "industrial-policy",
+        "competition",
+        "public-private-network"
+      ],
+      "evidence_group": "C02"
+    },
+    {
+      "id": "C03",
+      "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the PRC",
+      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+      "publisher": "U.S. Department of Commerce, Bureau of Industry and Security",
+      "published_date": "2022-10-07",
+      "event_date": "2022-10-07",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "BIS announced restrictions on China's access to advanced computing chips, supercomputers and semiconductor-manufacturing technology, including controls on some U.S.-person support. The announcement explicitly links them to China's 2030 AI ambitions, military capabilities and human-rights abuses.",
+      "supports": "A concrete transition from competitive policy advocacy to administrative restrictions on cross-border technology relationships, with phased effective dates of October 7, 12 and 21, 2022.",
+      "limits": "This establishes the agency's action and stated rationale, not that Schmidt ordered or uniquely caused it. The release documents preceding BIS actions; September's SCSP report was not the beginning of export-control policymaking. It is a contemporaneous historical record, not current legal guidance.",
+      "locator": "Opening rationale; numbered measures 1-9; effective-date paragraph; Additional Background. Web text lines 38-48, 51-74 and 85-93.",
+      "entities": [
+        "Bureau of Industry and Security",
+        "Department of Commerce",
+        "Alan Estevez",
+        "Thea Rozman Kendler",
+        "China"
+      ],
+      "tags": [
+        "policy-implementation",
+        "export-controls",
+        "China",
+        "semiconductors",
+        "2022"
+      ],
+      "evidence_group": "C03"
+    },
+    {
+      "id": "C04",
+      "title": "SCSP Welcomes White House's AI Action Plan as an Important Step to Strengthen America's Long-Term Competitiveness",
+      "url": "https://www.scsp.ai/2025/07/scsp-welcomes-white-houses-ai-action-plan-as-an-important-step-to-strengthen-americas-long-term-competitiveness/",
+      "publisher": "Special Competitive Studies Project",
+      "published_date": "2025-07-23",
+      "event_date": "2025-07-23",
+      "accessed_date": "2026-10-06",
+      "type": "primary",
+      "verification": "full_text",
+      "summary": "SCSP welcomed the Trump administration's AI Action Plan as aligned with its longstanding program of infrastructure investment, military AI, talent development and global adoption of U.S. models, hardware and standards. Bajraktari explicitly connected this work to NSCAI and pledged continued work toward lasting national policy.",
+      "supports": "Self-described continuity of an organized policy campaign across NSCAI, SCSP and successive administrations; competition is reproduced through institutions and policy packages.",
+      "limits": "SCSP is an interested advocate. Its claim of alignment is not independent evidence that its recommendations caused the government's plan or that the entire plan was implemented.",
+      "locator": "Main release, paragraphs 2-4; web text lines 72-75.",
+      "entities": [
+        "SCSP",
+        "Ylli Bajraktari",
+        "NSCAI",
+        "White House",
+        "Eric Schmidt"
+      ],
+      "tags": [
+        "institutional-continuity",
+        "policy-advocacy",
+        "industrial-policy",
+        "2025",
+        "AI-action-plan"
+      ],
+      "evidence_group": "C04"
+    }
+  ],
+  "claims": [
+    {
+      "title": "The AI race has an institutional history, not an inevitable script",
+      "status": "Inference",
+      "finding": "Commissions, policy organizations, funding proposals and rules translated technological developments into an organized contest for national power. Schmidt repeatedly participated in constructing this agenda. The argument concerns these identifiable choices and their cumulative effects.",
+      "limit": "National-security differences and other actors matter. Establishing that a rivalry was organized does not establish a single origin or sole architect.",
+      "sources": [
+        "G01",
+        "O18",
+        "O21",
+        "P04",
+        "P11",
+        "P14"
+      ]
+    },
+    {
+      "title": "Schmidt made political use of AlphaGo’s success",
+      "status": "Documented",
+      "finding": "After participating in the AlphaGo events, Schmidt used his China experience in his November 2017 CNAS address to argue for a national AI strategy, government–industry action and a faster Pentagon response. A technical achievement became evidence in a political argument about American power.",
+      "limit": "This directly establishes his subsequent use of AlphaGo. The extent of his strategic direction of the original events and his intended effect on Chinese policy require further records.",
+      "sources": [
+        "O13",
+        "O15",
+        "O18",
+        "P02"
+      ]
+    },
+    {
+      "title": "He openly treated fear as a means of mobilization",
+      "status": "Documented",
+      "finding": "The CNAS transcript presents fear of China and a desire for leadership as acceptable routes to the national investment effort Schmidt sought. This is direct evidence that he was trying to produce a political response, not merely describing a competition already under way.",
+      "limit": "The same speech rejects an inevitable arms race. Conscious mobilization is established more strongly than any secret plan for the original Chinese reaction.",
+      "sources": [
+        "O18",
+        "P02"
+      ]
+    },
+    {
+      "title": "Schmidt’s geopolitical planning before AlphaGo remains unresolved",
+      "status": "Not established",
+      "finding": "Chinese military commentary interpreted AlphaGo’s significance, and China’s 2017 AI plan followed the matches. Schmidt later folded both into his case for US mobilization. The missing link is contemporaneous evidence showing how far he intended, planned or directed that initial international reaction.",
+      "limit": "China already had AI initiatives. Wuzhen’s scientific collaboration and Google’s market-entry aims can coexist with political competition; they do not by themselves settle the provocation hypothesis.",
+      "sources": [
+        "O10",
+        "O14",
+        "O15",
+        "O17",
+        "O18",
+        "O20"
+      ]
+    },
+    {
+      "title": "Advisory positions gave the agenda institutional form",
+      "status": "Documented",
+      "finding": "Schmidt chaired the Defense Innovation Board and NSCAI. The latter developed a program for research, military adoption and national competitiveness. He then launched SCSP with senior defense figures and NSCAI personnel, extending the project beyond the public commission.",
+      "limit": "These roles establish organizational work and access. Recommendations and convening power differ from statutory command or unilateral budget authority.",
+      "sources": [
+        "P01",
+        "P04",
+        "P11",
+        "P14",
+        "C01"
+      ]
+    },
+    {
+      "title": "NSCAI proposed the resources to make competition material",
+      "status": "Documented",
+      "finding": "The commission proposed non-defense AI R&D rising from $2 billion in FY2022 to $32 billion annually in FY2026, and at least $8 billion annually for Defense Department AI R&D. Its program also called for government-created AI markets, research infrastructure, acquisition reform, chip capacity, export controls and allied coordination.",
+      "limit": "Proposals must be traced separately into enacted law, appropriations, obligations and implementation. The chart shows a desired trajectory, not expenditure already made.",
+      "sources": [
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "title": "Private institutions sustained a public policy project",
+      "status": "Documented",
+      "finding": "SCSP’s founding announcement links Schmidt’s DIB and NSCAI experience to a new organization devoted to strengthening American competitiveness. It names Rockefeller and Kissinger’s Cold War Special Studies Project as its inspiration. The competitive agenda gained a vehicle able to continue after NSCAI ended.",
+      "limit": "This is an explicit institutional lineage. No claim that Schmidt copied Feigenbaum is needed; the Japanese case supplies a comparison of mechanisms.",
+      "sources": [
+        "P14",
+        "R01",
+        "R03",
+        "C04"
+      ]
+    },
+    {
+      "title": "Capital matters because it builds capacity and constituencies",
+      "status": "Inference",
+      "finding": "Investment in defense and AI companies, policy advocacy and public procurement together help form an industrial base with a stake in continued mobilization. Rebellion, Perennial and SandboxAQ provide distinct records of how private organization and public demand intersect.",
+      "limit": "Each relationship and funding category must be traced. A linked company’s award alone cannot establish who influenced selection or which policy caused it.",
+      "sources": [
+        "P03",
+        "P05",
+        "P09",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ]
+    },
+    {
+      "title": "The competitive strategy proceeded with acknowledged risks",
+      "status": "Documented",
+      "finding": "NSCAI discussed unintended escalation while promoting military AI and rejecting a categorical autonomous-weapons ban. Schmidt’s coauthored 2025 strategy recognizes dangerous competitive pressure while proposing deterrence, including the possibility of disrupting destabilizing AI projects.",
+      "limit": "The record also advocates safeguards, dialogue and negotiated arrangements. The critique concerns the consequences of the strategy its authors chose, not a demonstrated desire for war.",
+      "sources": [
+        "P11",
+        "R10",
+        "R21",
+        "R23"
+      ]
+    },
+    {
+      "title": "The Japanese precedent exposes the choices hidden by “necessity”",
+      "status": "Inference",
+      "finding": "Garvey reconstructs FGCS as an open, socially oriented research project that Western advocates reinterpreted as a threat. That interpretation helped mobilize different institutions: military applications, commercial consortia and public support for firms. The relevant comparison is how a preferred political economy becomes presented as the required response to a rival.",
+      "limit": "Japan was an ally and FGCS had distinctive public-goods commitments. Contemporary China is not equivalent. The comparison concerns the making of policy, not the absence of real security disputes.",
+      "sources": [
+        "G01",
+        "O03"
+      ]
+    },
+    {
+      "title": "The strongest case is cumulative construction",
+      "status": "Inference",
+      "finding": "The critical sequence is AlphaGo’s political interpretation, the call for national mobilization, commission work, proposed resources, institutional continuation and industrial capacity. Schmidt’s importance lies in repeatedly connecting these stages over years. This can be argued without making an individual investment return the purpose of the story.",
+      "limit": "Evidence is strongest for agenda-setting and institutional continuity. The contribution of each intervention to rival behavior and subsequent US decisions needs process tracing, with alternative explanations retained.",
+      "sources": [
+        "G01",
+        "O18",
+        "O21",
+        "P11",
+        "P14",
+        "R03"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "1982-04-14",
+      "track": "context",
+      "title": "Japan launches the Fifth Generation project",
+      "description": "MITI’s ICOT program pursues knowledge-processing computers with social goals, open results and invitations to international collaboration.",
+      "caveat": "Its antecedents include the October 1981 announcement. This is background, not a Schmidt connection.",
+      "sources": [
+        "O01",
+        "O02",
+        "G01"
+      ]
+    },
+    {
+      "date": "1983",
+      "track": "context",
+      "title": "An earlier AI mobilization takes shape",
+      "description": "Feigenbaum and McCorduck’s threat narrative helps mobilize national responses. Garvey reconstructs the different military and commercial institutions built in response to FGCS.",
+      "caveat": "Printed pp. 644–651 distinguish Japanese goals, Western interpretations and the institutions that followed.",
+      "sources": [
+        "O02",
+        "O03",
+        "G01"
+      ]
+    },
+    {
+      "date": "1983-06-29",
+      "track": "context",
+      "title": "Congress debates competition and cooperation with Japan",
+      "description": "Feigenbaum advocates a national response; Representative Buddy MacKay probes the omission of cooperation with an allied democracy. Garvey compares this exchange with Japan’s invitations to collaborate.",
+      "caveat": "Historical reconstruction in Garvey, printed p. 649; original testimony is a further archival lead.",
+      "sources": [
+        "G01"
+      ]
+    },
+    {
+      "date": "2001-08-06",
+      "track": "technology",
+      "title": "Google announces Schmidt as CEO",
+      "description": "Google publicly announces Schmidt as CEO after naming him chairman earlier that year.",
+      "caveat": "Announcement date shown; later filings date his CEO tenure from July.",
+      "sources": [
+        "O04"
+      ]
+    },
+    {
+      "date": "2006-01-27",
+      "track": "technology",
+      "title": "Google explains its China compromise",
+      "description": "Google defends launching a censored Chinese search service as a means of increasing access to information.",
+      "caveat": "Company statement, not a personal Schmidt quotation.",
+      "sources": [
+        "O05"
+      ]
+    },
+    {
+      "date": "2010-01-12",
+      "track": "technology",
+      "title": "Google changes course in China",
+      "description": "The company cites cyberattacks and censorship in announcing a new approach to its Chinese search operations.",
+      "caveat": "Attribution and reasons are Google’s stated account.",
+      "sources": [
+        "O06"
+      ]
+    },
+    {
+      "date": "2011-04-04",
+      "track": "technology",
+      "title": "Schmidt moves from CEO to executive chairman",
+      "description": "His announced remit includes partnerships, government outreach and technology thought leadership.",
+      "caveat": "He was executive chairman, not Google CEO, during the AlphaGo matches.",
+      "sources": [
+        "O07"
+      ]
+    },
+    {
+      "date": "2013-02-01",
+      "track": "policy",
+      "title": "Schmidt’s book criticizes Chinese cyberespionage",
+      "description": "Contemporary reporting describes a sharply critical characterization of China in the book co-written with Jared Cohen.",
+      "caveat": "Book extracts reviewed through reporting; original needed for extended quotation.",
+      "sources": [
+        "O08"
+      ]
+    },
+    {
+      "date": "2014-01-26",
+      "track": "capital",
+      "title": "Google acquires DeepMind",
+      "description": "The acquisition places the research laboratory inside Google.",
+      "caveat": "Deal price was undisclosed; reported valuations are not Schmidt’s personal investment.",
+      "sources": [
+        "O09"
+      ]
+    },
+    {
+      "date": "2015-07-01",
+      "track": "technology",
+      "title": "China already prioritizes AI",
+      "description": "The State Council’s Internet Plus policy includes AI infrastructure, techniques and commercial applications.",
+      "caveat": "Predates AlphaGo’s public victory over Lee Sedol.",
+      "sources": [
+        "O10"
+      ]
+    },
+    {
+      "date": "2016-01-27",
+      "track": "technology",
+      "title": "The AlphaGo research paper is published",
+      "description": "DeepMind researchers publish the system and its victory over Fan Hui.",
+      "caveat": "DeepMind’s technical achievement supplies the object of later political interpretation.",
+      "sources": [
+        "O11"
+      ]
+    },
+    {
+      "date": "2016-03-02",
+      "track": "policy",
+      "title": "Schmidt is named to lead a Pentagon advisory board",
+      "description": "Defense Secretary Ash Carter announces the Defense Innovation Advisory Board.",
+      "caveat": "The mandate is advisory and excludes military operations or strategy.",
+      "sources": [
+        "P01"
+      ]
+    },
+    {
+      "date": "2016-03-09/15",
+      "track": "technology",
+      "title": "AlphaGo defeats Lee Sedol in Seoul",
+      "description": "A five-game match ends 4–1 for AlphaGo, with Schmidt present at the opening press conference.",
+      "caveat": "Lee Sedol is South Korean; the match was not in China.",
+      "sources": [
+        "O12",
+        "O13"
+      ]
+    },
+    {
+      "date": "2016-08-15",
+      "track": "policy",
+      "title": "A Chinese military article draws lessons from AlphaGo",
+      "description": "The CMC Joint Staff Department cites potential uses in combat command and decision support.",
+      "caveat": "Interpretation is documented; budgetary or strategic causation is not isolated. Republication dated August 16.",
+      "sources": [
+        "O14"
+      ]
+    },
+    {
+      "date": "2016/2017",
+      "track": "policy",
+      "title": "The DIB proposes machinery for military AI",
+      "description": "Its expanded recommendation describes an AI center coordinating industry and universities, government data, prototyping and acquisition.",
+      "caveat": "Original interim proposal was announced October 5, 2016; the preserved expanded PDF is undated. This initiative was under way before Wuzhen.",
+      "sources": [
+        "C01"
+      ]
+    },
+    {
+      "date": "2017-05-23/27",
+      "track": "technology",
+      "title": "AlphaGo appears at the Wuzhen summit",
+      "description": "Google and Chinese partners stage a summit involving Ke Jie and other players.",
+      "caveat": "Scientific collaboration, market access and political competition can coexist. Event planning is central to the provocation question.",
+      "sources": [
+        "O15",
+        "O16",
+        "O20"
+      ]
+    },
+    {
+      "date": "2017-07-20",
+      "track": "policy",
+      "title": "China publishes its national AI plan",
+      "description": "The plan seeks world leadership by 2030 and includes military-civilian integration.",
+      "caveat": "Issued July 8, published July 20. Industry-size targets are not government spending commitments.",
+      "sources": [
+        "O17"
+      ]
+    },
+    {
+      "date": "2017-11-01",
+      "track": "policy",
+      "title": "Schmidt uses China’s progress to press for US mobilization",
+      "description": "At CNAS, he invokes Sputnik, recounts AlphaGo and argues for a national AI effort with industry.",
+      "caveat": "The speech treats fear and leadership as routes to mobilization while rejecting an inevitable arms race. Use event records to correct its AlphaGo date/version errors.",
+      "sources": [
+        "P02",
+        "O18"
+      ]
+    },
+    {
+      "date": "2018-06-04",
+      "track": "capital",
+      "title": "Innovation Endeavors announces a $333 million fund",
+      "description": "The firm describes Schmidt as an anchor investor in its third fund and sole investor in the first two.",
+      "caveat": "He is described as non-managing; the fund total is not his individual contribution.",
+      "sources": [
+        "P03"
+      ]
+    },
+    {
+      "date": "2018-08-13",
+      "track": "policy",
+      "title": "Congress creates NSCAI",
+      "description": "The FY2019 NDAA establishes a commission to review AI and make recommendations.",
+      "caveat": "This creates an advisory body, not a fund under Schmidt’s control.",
+      "sources": [
+        "P04"
+      ]
+    },
+    {
+      "date": "2019-09",
+      "track": "capital",
+      "title": "Rebellion’s backers and defense ambitions are reported",
+      "description": "An interview identifies Innovation Endeavors and Schmidt among the defense startup’s supporters.",
+      "caveat": "Individual contribution and equity fraction are not disclosed.",
+      "sources": [
+        "P05"
+      ]
+    },
+    {
+      "date": "2019-09-25/26",
+      "track": "policy",
+      "title": "A private China trip crosses into commission correspondence",
+      "description": "Released emails record requests for assistance on personal-capacity engagements.",
+      "caveat": "The request alone does not establish unlawful use, completed meetings or a commercial benefit.",
+      "sources": [
+        "P06",
+        "P22"
+      ]
+    },
+    {
+      "date": "2019-12",
+      "track": "context",
+      "title": "CSET challenges inflated spending comparisons",
+      "description": "Researchers estimate Chinese public AI R&D at a few billion dollars in 2018.",
+      "caveat": "R&D, private activity and guidance funds are different categories. This is not a current estimate.",
+      "sources": [
+        "X01"
+      ]
+    },
+    {
+      "date": "2020-06-01",
+      "track": "policy",
+      "title": "A court addresses NSCAI transparency obligations",
+      "description": "EPIC’s case tests public access to commission records and meetings.",
+      "caveat": "The opinion does not adjudicate Schmidt’s motives or personal conflicts.",
+      "sources": [
+        "P07"
+      ]
+    },
+    {
+      "date": "2020-11-04",
+      "track": "capital",
+      "title": "Rebellion joins a multi-company Pentagon contract vehicle",
+      "description": "Rebellion appears among 24 firms sharing a $950 million-ceiling opportunity.",
+      "caveat": "It is not $950 million paid to Rebellion, and not Schmidt’s income.",
+      "sources": [
+        "P09"
+      ]
+    },
+    {
+      "date": "2021-03-01",
+      "track": "policy",
+      "title": "NSCAI publishes its final recommendations",
+      "description": "A funding expansion and a military-AI strategy accompany opposition to a categorical autonomous-weapons ban.",
+      "caveat": "Recommendations are not actual appropriations; the report also supports safeguards.",
+      "sources": [
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "date": "2021-09",
+      "track": "capital",
+      "title": "Rebellion raises a $150 million round",
+      "description": "Innovation Endeavors participates; reporting identifies Schmidt as an existing board member.",
+      "caveat": "Collective financing at a reported valuation, not realized profit.",
+      "sources": [
+        "P13"
+      ]
+    },
+    {
+      "date": "2021-10-05",
+      "track": "policy",
+      "title": "SCSP carries the policy project forward",
+      "description": "Schmidt announces a private organization with former defense officials and NSCAI personnel.",
+      "caveat": "The organization explicitly cites the Rockefeller–Kissinger Special Studies Project as inspiration.",
+      "sources": [
+        "P14"
+      ]
+    },
+    {
+      "date": "2022-03-28",
+      "track": "policy",
+      "title": "Reporting questions philanthropy’s role at OSTP",
+      "description": "POLITICO reports on Schmidt Futures support for science-office personnel and internal ethics concerns.",
+      "caveat": "Excerpt-level access; retain Schmidt Futures’ public-purpose response.",
+      "sources": [
+        "P15"
+      ]
+    },
+    {
+      "date": "2022-09-16",
+      "track": "policy",
+      "title": "At SCSP, Sullivan calls for the largest possible technology lead",
+      "description": "The national security advisor connects industrial investment, export controls, talent and alliances in a competitive strategy.",
+      "caveat": "SCSP hosted the address. Authorship or decisive influence by Schmidt is not established.",
+      "sources": [
+        "C02"
+      ]
+    },
+    {
+      "date": "2022-10-07",
+      "track": "policy",
+      "title": "BIS restricts China’s access to advanced computing technology",
+      "description": "The agency announces controls on advanced chips, supercomputers, manufacturing technology and some US-person support.",
+      "caveat": "Historical action with phased effective dates in October. The causal link from specific Schmidt interventions to these rules remains to be traced.",
+      "sources": [
+        "C03"
+      ]
+    },
+    {
+      "date": "2022-10-24",
+      "track": "policy",
+      "title": "CNBC investigates investment and policy overlap",
+      "description": "The report becomes a central lead on Schmidt’s AI investments during his commission tenure.",
+      "caveat": "Original full text inaccessible here. Public nondisclosure is not absence of government ethics disclosure.",
+      "sources": [
+        "P17",
+        "P18"
+      ]
+    },
+    {
+      "date": "2022-12-13",
+      "track": "policy",
+      "title": "Warren requests answers about conflicts",
+      "description": "A letter to Defense Secretary Austin seeks information on disclosures, waivers and recusals.",
+      "caveat": "Questions from a senator are not findings of wrongdoing.",
+      "sources": [
+        "P18"
+      ]
+    },
+    {
+      "date": "2023-05-05",
+      "track": "policy",
+      "title": "Schmidt and Haidt argue for social-media AI regulation",
+      "description": "Their essay proposes measures against manipulation, child harms and polarization.",
+      "caveat": "His views on regulation vary by domain; this does not establish a military-investment motive.",
+      "sources": [
+        "R24"
+      ]
+    },
+    {
+      "date": "2023-05-11",
+      "track": "capital",
+      "title": "D3 investment links Schmidt to Ukrainian defense technology",
+      "description": "Reporting identifies him as a limited partner in the accelerator fund.",
+      "caveat": "Fund totals do not identify his individual commitment.",
+      "sources": [
+        "R06"
+      ]
+    },
+    {
+      "date": "2023-05-17",
+      "track": "policy",
+      "title": "Schmidt’s House witness form lists affiliations",
+      "description": "The disclosure lists investment and organizational relationships relevant to the investigation.",
+      "caveat": "Dated disclosure; it does not supply a complete cap table.",
+      "sources": [
+        "P19"
+      ]
+    },
+    {
+      "date": "2023-12-06",
+      "track": "policy",
+      "title": "Schmidt presses an AI investment and defense strategy",
+      "description": "Written Senate testimony promotes a large non-defense research investment and military technological superiority.",
+      "caveat": "A policy proposal, not an appropriation.",
+      "sources": [
+        "R03"
+      ]
+    },
+    {
+      "date": "2024-01-23",
+      "track": "capital",
+      "title": "White Stork’s attack-drone project is reported",
+      "description": "Forbes identifies a Schmidt venture developing AI combat drones.",
+      "caveat": "Original reporting has restricted access and anonymous sourcing; corporate identity requires care.",
+      "sources": [
+        "R07"
+      ]
+    },
+    {
+      "date": "2024-04-11",
+      "track": "policy",
+      "title": "China-trip emails and foundation exposure face scrutiny",
+      "description": "TTP and WIRED examine private links to China and include responses on fund independence.",
+      "caveat": "The financial route is indirect, and WIRED reports no evidence of personal business advanced through NSCAI.",
+      "sources": [
+        "P21",
+        "P22"
+      ]
+    },
+    {
+      "date": "2024-05-21",
+      "track": "policy",
+      "title": "Schmidt describes risk-reduction talks with China",
+      "description": "A Noema interview advocates dialogue and safety agreements while discussing cyber, biological and nuclear risks.",
+      "caveat": "Publication date shown; private talks are his account, not independently obtained diplomatic records.",
+      "sources": [
+        "R23"
+      ]
+    },
+    {
+      "date": "2025-01-28",
+      "track": "policy",
+      "title": "DeepSeek prompts a call for open-source and infrastructure",
+      "description": "Schmidt responds to China’s model progress with an argument for US investment and openness.",
+      "caveat": "Opinion and advocacy, not evidence of a prior plan.",
+      "sources": [
+        "R09"
+      ]
+    },
+    {
+      "date": "2025-03-07",
+      "track": "policy",
+      "title": "A strategy paper proposes AI deterrence",
+      "description": "Schmidt and coauthors outline Mutual Assured AI Malfunction alongside nonproliferation and competitiveness.",
+      "caveat": "A theory of deterrence has escalation implications; it is not an admission of intent to start conflict.",
+      "sources": [
+        "R10"
+      ]
+    },
+    {
+      "date": "2025-03-10",
+      "track": "capital",
+      "title": "Schmidt takes the helm at Relativity Space",
+      "description": "Reporting describes a controlling interest; the company identifies him as CEO and executive chairman.",
+      "caveat": "Publicly reviewed materials do not disclose his investment amount or equity percentage.",
+      "sources": [
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "date": "2025-04-09",
+      "track": "policy",
+      "title": "China competition becomes an argument for energy and space investment",
+      "description": "House testimony calls for rapid infrastructure expansion, federal investment and public-private space partnerships. The space request follows his Relativity appointment.",
+      "caveat": "The temporal overlap warrants scrutiny but does not establish self-dealing. Written testimony also calls for dialogue with China.",
+      "sources": [
+        "R21",
+        "R22",
+        "R12"
+      ]
+    },
+    {
+      "date": "2025-07-03",
+      "track": "capital",
+      "title": "Ukraine signs a Swift Beat production memorandum",
+      "description": "The presidency identifies Schmidt as CEO and describes expansion of drone production.",
+      "caveat": "It specifies at-cost provision. Planned production is not delivered units, and at-cost sales are not proven profits.",
+      "sources": [
+        "R13"
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "track": "policy",
+      "title": "SCSP identifies continuity in a new administration’s AI plan",
+      "description": "The organization welcomes the White House AI Action Plan and links it to its longstanding program and NSCAI origins.",
+      "caveat": "An advocate’s claim of alignment is evidence of continuing advocacy, not independent proof of policy authorship.",
+      "sources": [
+        "C04"
+      ]
+    },
+    {
+      "date": "2025-10-29",
+      "track": "policy",
+      "title": "Schmidt argues America should learn from China",
+      "description": "An essay with Selina Xu praises elements of China’s manufacturing and technology deployment.",
+      "caveat": "Material evidence against portraying every China statement as a call for confrontation.",
+      "sources": [
+        "R14"
+      ]
+    },
+    {
+      "date": "2025-12-11",
+      "track": "policy",
+      "title": "Schmidt calls for energy, adoption and open-source leadership",
+      "description": "His TIME essay addresses how the United States could prevail in AI competition.",
+      "caveat": "Advocacy does not by itself identify individual financial gain.",
+      "sources": [
+        "R15"
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "track": "capital",
+      "title": "Perennial receives a $5.2 million agreement",
+      "description": "An Army release identifies a counter-drone award, with deliveries planned from March.",
+      "caveat": "Award value is not a disbursement or profit figure; the Schmidt connection is separately reported.",
+      "sources": [
+        "R16",
+        "R18"
+      ]
+    },
+    {
+      "date": "2026-05-19",
+      "track": "capital",
+      "title": "Perennial announces a $500 million-ceiling contract",
+      "description": "A military release describes a three-year IDIQ for counter-drone systems.",
+      "caveat": "Public announcement date; maximum potential orders, not a guaranteed $500 million payment.",
+      "sources": [
+        "R17",
+        "R18"
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "track": "capital",
+      "title": "Commerce announces a $500 million SandboxAQ award",
+      "description": "The CHIPS R&D agreement includes a minority government equity interest.",
+      "caveat": "Schmidt is a listed investor; no personal receipt, ownership percentage or NSCAI-to-award causal path is established.",
+      "sources": [
+        "R19",
+        "R20"
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "track": "context",
+      "title": "New scholarship examines Schmidt’s role in constructing the race",
+      "description": "Elisabeth Siegel analyzes how figures crossing corporate and policy roles institutionalize AI competition.",
+      "caveat": "The study explicitly avoids a single-cause origin story.",
+      "sources": [
+        "O21"
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "track": "policy",
+      "title": "A new interview addresses AI infrastructure and investment",
+      "description": "An official Blackstone transcript records Schmidt’s commercial AI outlook and work at Relativity.",
+      "caveat": "Publication date shown; recording date is not specified. Forecasts are opinions and no personal investment amounts are disclosed.",
+      "sources": [
+        "R25"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "to": "Google / Alphabet",
+      "relation": "CEO then executive chairman",
+      "type": "corporate",
+      "date": "CEO 2001–2011; executive chair 2011–January 2018",
+      "note": "The SEC proxy establishes the end of the executive-chair term. Corporate leadership is not technical authorship.",
+      "sources": [
+        "O04",
+        "O07",
+        "X04"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "DeepMind",
+      "relation": "acquired",
+      "type": "corporate",
+      "date": "2014",
+      "note": "Company acquisition; reported consideration was not publicly confirmed.",
+      "sources": [
+        "O09"
+      ],
+      "from": "Google / Alphabet"
+    },
+    {
+      "to": "AlphaGo researchers",
+      "relation": "developed AlphaGo",
+      "type": "corporate",
+      "date": "2016",
+      "note": "The research team includes David Silver, Aja Huang and Demis Hassabis.",
+      "sources": [
+        "O11"
+      ],
+      "from": "DeepMind"
+    },
+    {
+      "to": "Defense Innovation Board",
+      "relation": "announced chair",
+      "type": "policy",
+      "date": "2016",
+      "note": "Advisory mandate, not procurement authority.",
+      "sources": [
+        "P01"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "NSCAI",
+      "relation": "chair",
+      "type": "policy",
+      "date": "2019–2021",
+      "note": "Federal commission recommends policy and spending priorities.",
+      "sources": [
+        "P08",
+        "P11"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "NSCAI",
+      "relation": "vice chair",
+      "type": "policy",
+      "date": "2019–2021",
+      "note": "Joint commission leadership; decisions were not Schmidt’s alone.",
+      "sources": [
+        "P08",
+        "P11"
+      ],
+      "from": "Robert Work"
+    },
+    {
+      "to": "SCSP",
+      "relation": "founder",
+      "type": "policy",
+      "date": "2021",
+      "note": "Private policy organization launched after commission work.",
+      "sources": [
+        "P14"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "SCSP",
+      "relation": "announced board member",
+      "type": "policy",
+      "date": "2021",
+      "note": "Continuity of national-security personnel.",
+      "sources": [
+        "P14"
+      ],
+      "from": "Robert Work"
+    },
+    {
+      "to": "SCSP",
+      "relation": "announced CEO",
+      "type": "policy",
+      "date": "2021",
+      "note": "Executive leadership stated in launch announcement.",
+      "sources": [
+        "P14"
+      ],
+      "from": "Ylli Bajraktari"
+    },
+    {
+      "to": "Innovation Endeavors",
+      "relation": "co-founder / anchor investor",
+      "type": "financial",
+      "date": "2018 disclosure",
+      "note": "Non-managing member as described by the fund; contribution to Fund III unknown.",
+      "sources": [
+        "P03"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "Rebellion Defense",
+      "relation": "investor",
+      "type": "financial",
+      "date": "2019 / 2021",
+      "note": "Participant in collective financing rounds, not sole capital provider.",
+      "sources": [
+        "P05",
+        "P13"
+      ],
+      "from": "Innovation Endeavors"
+    },
+    {
+      "to": "Rebellion Defense",
+      "relation": "reported board member",
+      "type": "corporate",
+      "date": "2021",
+      "note": "Board role reported in round coverage; current role not assumed.",
+      "sources": [
+        "P13"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "SandboxAQ",
+      "relation": "listed investor",
+      "type": "financial",
+      "date": "2026",
+      "note": "Investor status is public; equity fraction is not supplied by the announcement.",
+      "sources": [
+        "R20"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "SandboxAQ",
+      "relation": "CHIPS R&D award",
+      "type": "financial",
+      "date": "2026",
+      "note": "Award to company, with government equity; not Schmidt personal income.",
+      "sources": [
+        "R19"
+      ],
+      "from": "Commerce / NIST"
+    },
+    {
+      "to": "Perennial Autonomy",
+      "relation": "reported backer",
+      "type": "financial",
+      "date": "2026",
+      "note": "Link rests on reporting; stake and individual contribution unknown.",
+      "sources": [
+        "R18"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "Perennial Autonomy",
+      "relation": "counter-drone awards",
+      "type": "financial",
+      "date": "2026",
+      "note": "Keep the $5.2m agreement and $500m ceiling distinct.",
+      "sources": [
+        "R16",
+        "R17"
+      ],
+      "from": "US military"
+    },
+    {
+      "to": "Swift Beat",
+      "relation": "identified CEO",
+      "type": "corporate",
+      "date": "2025",
+      "note": "Ukraine presidency identifies his role; do not merge legal identities of drone ventures.",
+      "sources": [
+        "R13"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "Relativity Space",
+      "relation": "CEO / executive chairman",
+      "type": "corporate",
+      "date": "2025 / current page",
+      "note": "Company confirms leadership; controlling interest is separately reported.",
+      "sources": [
+        "R11",
+        "R12"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "D3",
+      "relation": "reported limited partner",
+      "type": "financial",
+      "date": "2023",
+      "note": "Personal contribution and proceeds undisclosed.",
+      "sources": [
+        "R06"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "Schmidt Futures",
+      "relation": "associated private staff network",
+      "type": "policy",
+      "date": "2019",
+      "note": "Released correspondence concerns private-trip assistance. This is not proof of a completed business transaction.",
+      "sources": [
+        "P06"
+      ],
+      "from": "Eric Schmidt"
+    },
+    {
+      "to": "NSCAI",
+      "relation": "requested trip assistance",
+      "type": "policy",
+      "date": "2019",
+      "note": "A documented request and response; redactions limit attribution.",
+      "sources": [
+        "P06"
+      ],
+      "from": "Schmidt Futures"
+    },
+    {
+      "to": "Gaoling Feeder",
+      "relation": "reported foundation holding",
+      "type": "financial",
+      "date": "2019 / 2022",
+      "note": "EIN 46-3460261. Distinct from The Schmidt Family Foundation. TTP cites tax filings; foundation assets are not personal income.",
+      "sources": [
+        "P21"
+      ],
+      "from": "Eric and Wendy Schmidt Fund for Strategic Innovation"
+    },
+    {
+      "to": "Hillhouse",
+      "relation": "reported fund structure",
+      "type": "financial",
+      "date": "2019 / 2022",
+      "note": "Hillhouse denies US investors’ Yitu exposure; do not draw unsupported edges to specific AI companies.",
+      "sources": [
+        "P21",
+        "P22"
+      ],
+      "from": "Gaoling Feeder"
+    },
+    {
+      "relation": "recommended an AI coordinating center to",
+      "to": "Department of Defense",
+      "date": "2016/2017",
+      "type": "policy",
+      "note": "Design includes industry and university networks, access to data, prototyping and acquisition. Advice, not proof of execution.",
+      "sources": [
+        "C01"
+      ],
+      "from": "Defense Innovation Board"
+    },
+    {
+      "relation": "hosted a policy address by",
+      "to": "Jake Sullivan",
+      "date": "2022-09-16",
+      "type": "policy",
+      "note": "The national security advisor outlined the administration’s technology strategy. Hosting does not establish authorship.",
+      "sources": [
+        "C02"
+      ],
+      "from": "SCSP"
+    },
+    {
+      "relation": "endorsed and claimed alignment with",
+      "to": "White House AI Action Plan",
+      "date": "2025-07-23",
+      "type": "policy",
+      "note": "The release explicitly links its advocacy to NSCAI. It does not establish sole or decisive causal influence.",
+      "sources": [
+        "C04"
+      ],
+      "from": "SCSP"
+    }
+  ],
+  "money": [
+    {
+      "date": "2018-06-04",
+      "entity": "Innovation Endeavors III",
+      "amount": 333000000,
+      "currency": "USD",
+      "display_amount": "$333M",
+      "category": "Collective fund size",
+      "description": "Announced capital for the third venture fund.",
+      "relationship": "Schmidt: co-founder, non-managing member and anchor investor.",
+      "limit": "His contribution and ownership share are not disclosed.",
+      "sources": [
+        "P03"
+      ]
+    },
+    {
+      "date": "2019",
+      "entity": "Eric and Wendy Schmidt Fund for Strategic Innovation / Gaoling Feeder",
+      "amount": null,
+      "currency": "USD",
+      "display_amount": "≈ $17M",
+      "category": "Reported foundation holding",
+      "description": "TTP reports a nearly $17m position in 2019 from tax records. Basis and underlying holdings require further reconciliation.",
+      "relationship": "Nonprofit EIN 46-3460261 via a feeder fund; distinct from The Schmidt Family Foundation.",
+      "limit": "Not personal cash flow or direct ownership of all Hillhouse portfolio firms. Read Hillhouse’s response.",
+      "sources": [
+        "P21",
+        "P22"
+      ]
+    },
+    {
+      "date": "2020-11-04",
+      "entity": "24-firm defense vehicle",
+      "amount": 950000000,
+      "currency": "USD",
+      "display_amount": "$950M",
+      "category": "Shared contract ceiling",
+      "description": "Rebellion is one of 24 firms able to compete for work under this vehicle.",
+      "relationship": "Innovation Endeavors backed Rebellion.",
+      "limit": "Collective ceiling; not Rebellion receipts, funded orders or Schmidt profit.",
+      "sources": [
+        "P09"
+      ]
+    },
+    {
+      "date": "2021-09",
+      "entity": "Rebellion Defense",
+      "amount": 150000000,
+      "currency": "USD",
+      "display_amount": "$150M",
+      "category": "Collective financing round",
+      "description": "Innovation Endeavors participated alongside other investors.",
+      "relationship": "Schmidt was reported as an existing board member.",
+      "limit": "No disclosed personal check or realized return.",
+      "sources": [
+        "P13"
+      ]
+    },
+    {
+      "date": "2021 recommendation",
+      "entity": "DoD AI research",
+      "amount": 8000000000,
+      "currency": "USD",
+      "display_amount": "≥ $8B / yr",
+      "category": "Public spending recommendation",
+      "description": "NSCAI recommended at least this annual military AI R&D level.",
+      "relationship": "Schmidt chaired the commission.",
+      "limit": "Not an appropriation or Schmidt-controlled fund.",
+      "sources": [
+        "P11"
+      ]
+    },
+    {
+      "date": "2022-06 committee bill",
+      "entity": "DARPA",
+      "amount": 75000000,
+      "currency": "USD",
+      "display_amount": "$75M",
+      "category": "Proposed authorization increase",
+      "description": "Senate committee summary proposes additional DARPA authorization for NSCAI recommendations.",
+      "relationship": "Commission policy influence is the link.",
+      "limit": "Final enactment, appropriation and obligation not traced in this edition.",
+      "sources": [
+        "P16"
+      ]
+    },
+    {
+      "date": "2023-05 reporting",
+      "entity": "D3",
+      "amount": null,
+      "currency": "USD",
+      "display_amount": "> $30M",
+      "category": "Reported fund size",
+      "description": "Reporting describes fundraising beyond a $10m starting fund.",
+      "relationship": "Schmidt is reported as a limited partner.",
+      "limit": "Not his commitment; fundraising and invested capital must be separated.",
+      "sources": [
+        "R06"
+      ]
+    },
+    {
+      "date": "2023-02",
+      "entity": "SandboxAQ",
+      "amount": 500000000,
+      "currency": "USD",
+      "display_amount": "$500M",
+      "category": "Collective financing round",
+      "description": "Company retrospective reports the February 2023 financing.",
+      "relationship": "Schmidt appears on the company’s investor list.",
+      "limit": "Company total, not personal investment.",
+      "sources": [
+        "R04",
+        "R20"
+      ]
+    },
+    {
+      "date": "2025-04 close",
+      "entity": "SandboxAQ",
+      "amount": null,
+      "currency": "USD",
+      "display_amount": "> $450M",
+      "category": "Collective Series E total",
+      "description": "Company retrospective reports the completed round.",
+      "relationship": "Investor relationship separately established.",
+      "limit": "Includes earlier announced financing; do not add a prior $300m announcement again.",
+      "sources": [
+        "R04",
+        "R20"
+      ]
+    },
+    {
+      "date": "2025-03 reporting",
+      "entity": "Relativity Space",
+      "amount": null,
+      "currency": "USD",
+      "display_amount": "Undisclosed",
+      "category": "Reported controlling interest",
+      "description": "Reporting says Schmidt acquired control; the company confirms leadership.",
+      "relationship": "CEO and executive chairman.",
+      "limit": "Equity percentage, personal outlay and returns not established.",
+      "sources": [
+        "R11",
+        "R12"
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "entity": "Perennial Autonomy",
+      "amount": 5200000,
+      "currency": "USD",
+      "display_amount": "$5.2M",
+      "category": "Agreement award value",
+      "description": "Army reports the Bumblebee V2 counter-drone agreement.",
+      "relationship": "Schmidt backing is independently reported.",
+      "limit": "Award value, not actual spending or investor distributions.",
+      "sources": [
+        "R16",
+        "R18"
+      ]
+    },
+    {
+      "date": "2026-05-19",
+      "entity": "Perennial Autonomy",
+      "amount": 500000000,
+      "currency": "USD",
+      "display_amount": "$500M",
+      "category": "Three-year IDIQ ceiling",
+      "description": "Maximum potential counter-drone orders under the announced contract.",
+      "relationship": "Reported Schmidt-backed venture.",
+      "limit": "Not guaranteed orders or $500m paid. Do not assume additive treatment with prior agreements.",
+      "sources": [
+        "R17",
+        "R18"
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "entity": "SandboxAQ",
+      "amount": 500000000,
+      "currency": "USD",
+      "display_amount": "$500M",
+      "category": "Definitive CHIPS R&D award",
+      "description": "Commerce award for AI-assisted semiconductor-materials discovery, with minority government equity.",
+      "relationship": "Company lists Schmidt as an investor.",
+      "limit": "Not personal receipts. No disbursement schedule or causal NSCAI linkage verified.",
+      "sources": [
+        "R19",
+        "R20"
+      ]
+    }
+  ],
+  "budget": {
+    "unit": "USD billions per fiscal year",
+    "status": "recommendation",
+    "values": [
+      {
+        "year": 2022,
+        "value": 2
+      },
+      {
+        "year": 2023,
+        "value": 4
+      },
+      {
+        "year": 2024,
+        "value": 8
+      },
+      {
+        "year": 2025,
+        "value": 16
+      },
+      {
+        "year": 2026,
+        "value": 32
+      }
+    ],
+    "note": "Proposed annual non-defense AI R&D, Appendix E, p. 733. Common zero baseline. This is the scale of the commission’s desired mobilization; enacted funding and obligations require separate records.",
+    "sources": [
+      "P12"
+    ]
+  },
+  "history_sources": [
+    "G01",
+    "O01",
+    "O03",
+    "O22"
+  ],
+  "coverage": "Core chronology: 2001–6 October 2026; historical context from the 1980s. Searches cover the cutoff date; the latest fully inspected dated source is 29 September 2026. An October 2 interview remains a secondary-transcript lead, not a verified original. Public records cannot reveal every private holding or conversation. Excerpt-only and metadata-only records remain labeled. Repeated coverage of a document is not independent corroboration.",
+  "questions": [
+    {
+      "title": "Recover the political planning of AlphaGo",
+      "detail": "Seek event planning, corporate approvals, correspondence and contemporary participant accounts. Separate the choice to stage the events, Chinese interpretations, and Schmidt’s later US mobilization. The issue is political deployment, not technical authorship."
+    },
+    {
+      "title": "Trace one policy from proposal to implementation",
+      "detail": "Start with a specific NSCAI recommendation. Match text, sponsors, staff contacts, enacted provisions, appropriations, award IDs and implementation. This tests influence on the organization of competition without assuming control over every dollar."
+    },
+    {
+      "title": "Find the alternatives that were available",
+      "detail": "At each decision, record proposals for cooperation, civilian research, reciprocal limits and primacy. Identify which actors narrowed or expanded the menu and why. Cooperation in commerce can coexist with military competition."
+    },
+    {
+      "title": "Distinguish assessment from mobilization",
+      "detail": "Compare private forecasts, public threat claims, budget requests and timing. Garvey’s evidence on Cooper and Kahn supplies a demanding model for showing instrumental threat use; the finding must be established separately for Schmidt."
+    },
+    {
+      "title": "Map the continuity of people and programs",
+      "detail": "Follow DIB, NSCAI, SCSP, government offices, universities and industrial projects by appointment dates, staff movement, proposals and resources. Shared personnel establish a route to investigate, not automatic control."
+    },
+    {
+      "title": "Test the international feedback loop",
+      "detail": "Use Chinese-language planning histories and policy debate alongside US records. Identify which actors interpreted which actions as threats, what they changed, and whether those changes were later used to justify escalation."
+    },
+    {
+      "title": "Audit outcomes against original promises",
+      "detail": "Preserve forecasts and measure what followed: scientific outputs, public benefit, military capacity and international security. Keep the initial definition of success visible when later rhetoric changes."
+    },
+    {
+      "title": "Close the remaining source-access gaps",
+      "detail": "Obtain legitimate originals of excerpt-only investigations and missing records. Ownership, disclosures and ethics responses remain relevant supporting research, but individual wealth is not the organizing question."
+    }
+  ],
+  "executive_summary": [
+    {
+      "text": "The case against Eric Schmidt is that he helped organize AI into a sustained contest for national power. Over years, he connected corporate technological authority, political persuasion, security advisory bodies, proposed public investment and private institutions. These were choices that helped give the competition its form and momentum. Treating the resulting race as the automatic expression of different national values conceals the work required to build it.",
+      "sources": [
+        "O18",
+        "O21",
+        "P01",
+        "P04",
+        "P11",
+        "P14"
+      ]
+    },
+    {
+      "text": "AlphaGo is an early, revealing episode. DeepMind built the system; Schmidt’s significance lies in its political use. At CNAS in November 2017, he invoked the China visit and Chinese AI ambitions to press for US mobilization, treating fear and leadership as acceptable motivations. NSCAI subsequently translated the competitive agenda into recommendations for research spending and military adoption. SCSP gave it an enduring organization after the commission ended. This is evidence of purposeful political and institutional construction.",
+      "sources": [
+        "O11",
+        "O18",
+        "P02",
+        "P11",
+        "P14"
+      ]
+    },
+    {
+      "text": "Garvey’s history of Japan’s Fifth Generation project explains what to look for. A project designed to augment ordinary users, widen natural-language access and share research openly was recast as a threat to Western supremacy; that interpretation helped authorize military programs, commercial consortia and new uses of public money. The precedent exposes how one possible response becomes represented as necessity. Schmidt operates through a different configuration: a corporate demonstration, advisory authority, private policy organizations and industrial capacity. The comparison tests mechanisms rather than alleging that he copied Feigenbaum.",
+      "sources": [
+        "G01",
+        "O03",
+        "P01",
+        "P14"
+      ]
+    },
+    {
+      "text": "The evidence is strongest for Schmidt’s role in mobilizing and institutionalizing competition. The next causal tasks are to trace interventions into government decisions, resources and reciprocal responses. His intended effect on China before the AlphaGo events is a further question within that larger investigation. Cooperation and pre-existing security disputes belong in that investigation. Investment matters because it helps build capability and constituencies; proving a personal payout is unnecessary to this argument. Responsibility turns on the competitive order he helped build, its available alternatives, and the dangers he acknowledged while advancing it.",
+      "sources": [
+        "O10",
+        "O15",
+        "O20",
+        "P11",
+        "R10",
+        "R21"
+      ]
+    }
+  ],
+  "editorial_revision": "2026-10-06-construction-of-competition",
+  "framing": {
+    "thesis": "Schmidt helped organize AI into a contest for national power through public demonstrations, political persuasion, advisory institutions, funding agendas and enduring coalitions.",
+    "primary_question": "How was this particular competition made, funded and sustained, and what did Schmidt contribute at each step?",
+    "alpha_go_scope": "Political deployment and interpretation of DeepMind’s achievement; technical authorship is not alleged.",
+    "finance_scope": "Resources and institutional capacity; personal enrichment is a secondary issue.",
+    "comparative_method": "Use Garvey’s FGCS history to identify mechanisms and alternatives. Do not transfer historical findings of intent to modern actors or require proof that Schmidt copied Feigenbaum."
+  },
+  "mechanism": [
+    {
+      "stage": "01 / Define what the technology means",
+      "japan": "FGCS’s open research, social goals and international invitations were reinterpreted as a bid for global economic supremacy.",
+      "japan_pages": "pp. 638–647",
+      "modern": "Schmidt’s CNAS speech made AlphaGo and China’s AI plan evidence for an urgent US national effort.",
+      "modern_sources": [
+        "O18",
+        "P02"
+      ],
+      "status": "Documented political framing",
+      "question": "What political purposes shaped the original AlphaGo events, before their effects were known?"
+    },
+    {
+      "stage": "02 / Frame the available choices",
+      "japan": "Feigenbaum’s congressional menu foregrounded a national response or decline; cooperation was missing despite Japanese invitations.",
+      "japan_pages": "pp. 639–641, 649",
+      "modern": "Leadership and national mobilization dominate the CNAS argument. Cooperation also appears in Schmidt’s record and must be tracked by domain.",
+      "modern_sources": [
+        "O18",
+        "R21",
+        "R23"
+      ],
+      "status": "Comparison to investigate",
+      "question": "Where did specific decisions favor primacy, reciprocal restraint, scientific openness or shared rules?"
+    },
+    {
+      "stage": "03 / Build the organizations",
+      "japan": "Alvey, MCC, Strategic Computing and ESPRIT gave competitive interpretations durable organizational form.",
+      "japan_pages": "pp. 643–651",
+      "modern": "DIB and NSCAI brought corporate expertise into security-policy institutions; SCSP carried the competitive agenda into a private successor organization.",
+      "modern_sources": [
+        "P01",
+        "P04",
+        "P14",
+        "C01",
+        "C02"
+      ],
+      "status": "Documented institutions",
+      "question": "Which people, proposals and relationships moved from one organization to the next?"
+    },
+    {
+      "stage": "04 / Commit resources",
+      "japan": "Garvey recounts DARPA officials using the Japanese threat to obtain support for a project they already sought, despite privately doubting that threat.",
+      "japan_pages": "pp. 649–650",
+      "modern": "NSCAI proposed a large expansion of AI research and military capability. Its recommendations identify an intended resource mobilization.",
+      "modern_sources": [
+        "P11",
+        "P12"
+      ],
+      "status": "Proposals documented; implementation to trace",
+      "question": "Which recommendations became appropriations, obligations and operational capability, and through whose intervention?"
+    },
+    {
+      "stage": "05 / Make the competition durable",
+      "japan": "Programs produced laboratories, contracts and military–commercial arrangements. A narrated race became an organized international activity.",
+      "japan_pages": "pp. 648–652",
+      "modern": "SCSP, its military recommendations and Schmidt-linked ventures show continued organization. The feedback from each side’s actions to the other’s next mobilization needs direct evidence.",
+      "modern_sources": [
+        "P14",
+        "R03",
+        "R16",
+        "R17",
+        "C04"
+      ],
+      "status": "Continuity documented; feedback partly inferred",
+      "question": "When was a response to an earlier initiative cited as a reason for another round of mobilization?"
+    },
+    {
+      "stage": "06 / Audit the promised future",
+      "japan": "FGCS was later judged against commercial domination it had not promised, obscuring its open outputs and alternative model. Garvey also critiques its planners’ overconfidence.",
+      "japan_pages": "pp. 654–658",
+      "modern": "Preserve forecasts, deadlines, public claims and their later revisions. Judge national dominance, security, scientific progress and social benefit as different outcomes.",
+      "modern_sources": [
+        "O18",
+        "P11",
+        "R03",
+        "R10"
+      ],
+      "status": "Ongoing research test",
+      "question": "Did the programs deliver their stated benefits, reduce danger, or mainly justify further competition?"
+    }
+  ],
+  "policy_program": [
+    {
+      "title": "Organize research",
+      "text": "Proposed public research infrastructure, more institutes, talent pipelines and a White House coordinating council.",
+      "sources": [
+        "P11"
+      ]
+    },
+    {
+      "title": "Create demand",
+      "text": "Government creation of AI markets and regional innovation clusters, alongside more agile acquisition.",
+      "sources": [
+        "P11",
+        "C01"
+      ]
+    },
+    {
+      "title": "Build military capacity",
+      "text": "AI readiness targets, digital infrastructure, workforce changes and accelerated adoption in defense and intelligence.",
+      "sources": [
+        "P11"
+      ]
+    },
+    {
+      "title": "Shape international access",
+      "text": "Proposed export controls and allied coordination; later government restrictions are recorded separately from attribution to their advocates.",
+      "sources": [
+        "P11",
+        "C02",
+        "C03"
+      ]
+    }
+  ],
+  "draft_audit": [
+    {
+      "claim": "Superseded reading of the premise: technical authorship of AlphaGo.",
+      "status": "superseded by author clarification",
+      "correction": "The author clarified that no technical-design claim is intended. The investigation concerns Schmidt’s political use of DeepMind’s achievement. For chronology, he was executive chairman during the acquisition and matches, having left the CEO role in 2011.",
+      "source_ids": [
+        "O07",
+        "O11",
+        "O13",
+        "O18"
+      ],
+      "draft_reference": "Initial research wording, clarified by the author on 6 October 2026."
+    },
+    {
+      "claim": "AlphaGo was a deliberate demonstration intended to trigger China’s competitive response and a profitable American arms race.",
+      "status": "reframed; original planning unresolved",
+      "correction": "The current thesis concerns deliberate construction of international competition over multiple initiatives; personal profit is secondary. Schmidt’s later use of AlphaGo for US mobilization is documented. His intended effect on China at the planning stage needs contemporary records. Cooperation and market access can coexist with competition, so they are context rather than automatic refutations.",
+      "source_ids": [
+        "O15",
+        "O18",
+        "O20",
+        "O23",
+        "P03"
+      ],
+      "draft_reference": "draft-1: AlphaGo as Catalyst; draft-2 lines 57 and 64; draft-3 lines 39 and 45."
+    },
+    {
+      "claim": "AlphaGo defeated Lee Sedol 4–1 in Seoul in March 2016.",
+      "status": "supported",
+      "correction": "The five games ran March 9–15, 2016. Lee Sedol is South Korean; distinguish this contest from the May 2017 Wuzhen matches against Chinese champion Ke Jie. Use two separate timeline events.",
+      "source_ids": [
+        "O12",
+        "O15",
+        "O16"
+      ],
+      "draft_reference": "draft-2 opening of AlphaGo section; draft-3 opening paragraph."
+    },
+    {
+      "claim": "AlphaGo’s 2016 victory convinced China to prioritize AI and dramatically increase funding.",
+      "status": "qualify",
+      "correction": "AlphaGo clearly attracted military and policy attention, but China had explicitly prioritized AI in its July 2015 Internet Plus policy. The archive supports a catalyst or accelerant interpretation, not creation of China’s AI policy from nothing. A specific increase in public spending attributable to the match requires budget and policy-drafting evidence beyond this chronology.",
+      "source_ids": [
+        "O10",
+        "O14",
+        "O17"
+      ],
+      "draft_reference": "draft-1 opening research claim; draft-2/3 opening AlphaGo discussion."
+    },
+    {
+      "claim": "Within two months of AlphaGo’s victory, China issued a plan aiming for a 1 trillion RMB AI industry by 2030.",
+      "status": "qualify",
+      "correction": "This timing fits the May 2017 Ke Jie event, not the March 2016 Lee Sedol event. The plan was dated July 8 and publicly released July 20, 2017. Its RMB 1 trillion target is the scale of the core AI industry in 2030, not an appropriation or a government investment pledge. Keep currency conversions dated and separate from the original yuan target.",
+      "source_ids": [
+        "O15",
+        "O16",
+        "O17"
+      ],
+      "draft_reference": "draft-2 line 15; draft-3 line 5."
+    },
+    {
+      "claim": "The Central Military Commission Joint Operations Command Center said AlphaGo demonstrated military potential; the demonstration thus became military doctrine on both sides.",
+      "status": "qualify",
+      "correction": "The August 15, 2016 Qiushi article is attributed to the CMC Joint Staff Department. It explicitly discusses AlphaGo’s relevance to combat command, simulation and assisted decision-making. That is strong evidence of military interpretation after Seoul. It does not, by itself, establish adoption as doctrine on both sides, a procurement decision, or Schmidt’s intention.",
+      "source_ids": [
+        "O14",
+        "O18"
+      ],
+      "draft_reference": "draft-2 line 56; draft-3 line 38."
+    },
+    {
+      "claim": "Google acquired DeepMind in early 2014 for an alleged $617 million.",
+      "status": "qualify",
+      "correction": "The acquisition was confirmed in January 2014, but the reviewed contemporary report says terms were undisclosed. Preserve any price as an attributed estimate and identify the original currency and report. Do not represent it as Schmidt’s personal investment or as proof he directed AlphaGo’s technical design.",
+      "source_ids": [
+        "O09",
+        "O11"
+      ],
+      "draft_reference": "draft-2 line 14; draft-3 line 4."
+    },
+    {
+      "claim": "Within weeks, AlphaGo’s victories drew more than 280 million Chinese viewers.",
+      "status": "unsupported",
+      "correction": "This audience count, its measurement method, date range, and whether it describes 2016 or 2017 were not verified in this archive. Do not merge worldwide viewers, Chinese viewers, cumulative streams, or distinct match events. Retain only after retrieving the original audience estimate with a defined denominator.",
+      "source_ids": [],
+      "draft_reference": "draft-2/3 opening AlphaGo discussion."
+    },
+    {
+      "claim": "Japan announced the Fifth Generation Computer Systems project in 1982.",
+      "status": "incorrect",
+      "correction": "Distinguish the October 1981 international announcement from the project’s 1982 launch. The draft’s later chronology partly acknowledges 1981, so normalize the timeline rather than using both dates for the same event.",
+      "source_ids": [
+        "O01",
+        "O02"
+      ],
+      "draft_reference": "draft-2 line 6; draft-3 lines 51 and 57."
+    },
+    {
+      "claim": "In autumn 1983 Feigenbaum told Congress that America needed a “space shuttle program for knowledge systems” to counter Japan.",
+      "status": "unsupported",
+      "correction": "The 1983 book and his advocacy are documented, but this branch did not locate the original hearing, testimony date, or the quoted passage in a primary transcript. The draft’s secondary quotation is a weak basis for assigning exact words to a congressional appearance. Obtain the hearing record before using the quote or the autumn-1983 scene.",
+      "source_ids": [
+        "O02",
+        "O03",
+        "O22"
+      ],
+      "draft_reference": "draft-2 lines 2, 60 and 69; draft-3 line 53 supplies a secondary citation for the longer quotation."
+    },
+    {
+      "claim": "Feigenbaum’s book framed Japan only as threat and impending loss of American dominance.",
+      "status": "qualify",
+      "correction": "The authors promoted a coordinated American response and competitive urgency, but their contemporaneous account also admired Japan’s initiative and presented an opportunity. A title alone cannot establish their complete argument. Include the primary text’s qualifications when comparing rhetorical strategies.",
+      "source_ids": [
+        "O02",
+        "O22"
+      ],
+      "draft_reference": "draft-3 line 53; related alarmist-text framing in draft-2."
+    },
+    {
+      "claim": "DARPA launched Strategic Computing with $1 billion in funding because of Japan’s FGCS initiative.",
+      "status": "qualify",
+      "correction": "About $1 billion describes spending across 1983–1993, not a single launch appropriation. The institutional history documents use of Japan as a persuasive external challenge, while tracing additional technical and organizational origins. Show a decade-long program total and distinguish the sales argument from the whole cause.",
+      "source_ids": [
+        "O03"
+      ],
+      "draft_reference": "draft-2 line 4; draft-3 line 54; both drafts later more accurately describe a decade."
+    },
+    {
+      "claim": "The companies Feigenbaum founded prospered, proving that his warnings served their purpose.",
+      "status": "qualify",
+      "correction": "The historical account documents private-company links and government contracts, but financial difficulties complicate a simple prosperity story. Revenue or contract awards do not equal personal realized profit. The further conclusion about the intended purpose of his warnings remains an inference.",
+      "source_ids": [
+        "O03"
+      ],
+      "draft_reference": "draft-2 lines 6, 9 and 61; draft-3 line 67."
+    },
+    {
+      "claim": "Schmidt followed Feigenbaum’s playbook so precisely that active study is more likely than coincidence.",
+      "status": "unsupported",
+      "correction": "FGCS offers a useful historical comparison of competition narratives and public/private roles. The reviewed archive contains no evidence that Schmidt studied, copied, or coordinated with Feigenbaum on this strategy. Present the analogy as the author’s analysis and test differences as well as similarities.",
+      "source_ids": [
+        "O02",
+        "O03",
+        "O18",
+        "O21",
+        "O22"
+      ],
+      "draft_reference": "draft-3 line 71; related precise-mirroring claims in draft-2 lines 19 and 25."
+    },
+    {
+      "claim": "China has only fought minor engagements since 1979; the US has intervened militarily in 96 countries since 1945; China would be decimated in a full-scale war.",
+      "status": "unsupported",
+      "correction": "Unverified and out of scope for this historical-origins branch; these claims were not fact-checked here, and this status does not mean each has been disproved. They require explicit definitions of war, engagement and intervention, a dated dataset, and separate assessment of any hypothetical-war prediction. They cannot be treated as established evidence about Schmidt’s intent or the necessity of particular AI programs.",
+      "source_ids": [],
+      "draft_reference": "draft-1 historical comparison; draft-2 lines 41–45; draft-3 Historical Asymmetry section."
+    }
+  ],
+  "captures": [
+    {
+      "id": "P04",
+      "url": "https://www.congress.gov/115/plaws/publ232/PLAW-115publ232.pdf",
+      "why": "Founding statute: section 1051, PDF pages 328–332. Establishes NSCAI advisory remit and appointment structure.",
+      "rights": "US government public document",
+      "retrieved_at": "2026-10-06T02:06:38.003239+00:00",
+      "status": "existing_copy",
+      "bytes": 2204258,
+      "sha256": "46927b5a8580d24789fde05d95a9b6b2edabda4396fe1c2d30545a7352c7563c"
+    },
+    {
+      "id": "P06",
+      "url": "https://s3.documentcloud.org/documents/24449492/09262019-1028am.pdf",
+      "why": "Two-page NSCAI FOIA exhibit with September 25–26, 2019 private-capacity China-trip assistance request; independently opened and read.",
+      "rights": "publicly released FOIA exhibit",
+      "retrieved_at": "2026-10-06T02:06:38.003460+00:00",
+      "status": "existing_copy",
+      "bytes": 530622,
+      "sha256": "12a8b54b31f717183544f8d218461dfccdd6be59d47abbb7368a8f79ffc0d8de"
+    },
+    {
+      "id": "P07",
+      "url": "https://epic.org/wp-content/uploads/foia/epic-v-ai-commission/EPIC-v-AI-Commission-19-2906-Memorandum-Opinion-060120.pdf",
+      "why": "Federal judicial opinion on NSCAI transparency and public access; 36 pages.",
+      "rights": "US government public document",
+      "retrieved_at": "2026-10-06T02:06:38.003523+00:00",
+      "status": "existing_copy",
+      "bytes": 338317,
+      "sha256": "654b557605e700646fd54430c7935f2994c4a12d3d54c855aeb9aaf3e009abf3"
+    },
+    {
+      "id": "P11",
+      "url": "https://www.dwt.com/-/media/files/blogs/artificial-intelligence-law-advisor/2021/03/nscai-final-report--2021.pdf",
+      "why": "Preserved full government final report. Web fetch confirmed live PDF size 14,516,139 bytes but refused full ingest due to size; indexed report excerpts verified. Capture permits page-level funding and safeguards citations.",
+      "rights": "US government public document",
+      "retrieved_at": "2026-10-06T02:06:38.003598+00:00",
+      "status": "existing_copy",
+      "bytes": 14516139,
+      "sha256": "8408d84576cf3baa62259b3dd95dd1f6370eb84efefcbb0438464c9f4807b0e0"
+    },
+    {
+      "id": "P16",
+      "url": "https://www.armed-services.senate.gov/download/fy23-ndaa-executive-summary?download=1",
+      "why": "June 16, 2022 committee-stage FY23 NDAA summary. Printed p12 confirms proposed $75m DARPA increase; p1 establishes legislative stage.",
+      "rights": "US government public document",
+      "retrieved_at": "2026-10-06T02:06:38.004228+00:00",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "P19",
+      "url": "https://docs.house.gov/meetings/ZS/ZS00/20230517/115974/HHRG-118-ZS00-TTF-SchmidtE-20230517.pdf",
+      "why": "Six-page public House witness disclosure signed May15 2023, listing investment and fiduciary affiliations.",
+      "rights": "US government public document",
+      "retrieved_at": "2026-10-06T02:06:38.004690+00:00",
+      "status": "existing_copy",
+      "bytes": 160618,
+      "sha256": "8d556e59dcce814dcca1c6c246c5790f9a4bf006aaa00c78426e5af23936d5c0"
+    },
+    {
+      "id": "R21",
+      "url": "https://docs.house.gov/meetings/IF/IF00/20250409/118133/HHRG-119-IF00-Wstate-SchmidtE-20250409.pdf",
+      "why": "April 9 2025 written testimony on energy, China and public-private space policy.",
+      "rights": "Public congressional witness submission; private research copy",
+      "retrieved_at": "2026-10-06T02:06:38.005730+00:00",
+      "final_url": "https://docs.house.gov/meetings/IF/IF00/20250409/118133/HHRG-119-IF00-Wstate-SchmidtE-20250409.pdf",
+      "content_type": "application/pdf",
+      "status": "captured",
+      "bytes": 89718,
+      "sha256": "dea0dd87f4ae399545397134ac0d330fb571d80afc58c0313f217b82ea9caa98"
+    }
+  ]
+}

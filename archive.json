@@ -3325,6 +3325,358 @@
         "homepage"
       ],
       "evidence_group": "B07"
+    },
+    {
+      "id": "N01",
+      "title": "Telephone summary of Kissinger conveying the order to commence the secret bombing of Cambodia",
+      "lead_author": "White House",
+      "publisher": "National Security Archive",
+      "published_date": "1969-03-15",
+      "event_date": "1969-03-15",
+      "url": "https://nsarchive.gwu.edu/document/30320-document-71-white-house-telcon-summary-kissinger-conveying-nixon-order-commence",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Kissinger relayed Nixon’s order to Defense Secretary Melvin Laird.",
+      "supports": "Kissinger relayed Nixon’s order to Defense Secretary Melvin Laird.",
+      "limits": "Evidence of the secret opening of the campaign. Later phases had different names and levels of secrecy.",
+      "locator": "Digitized White House telephone summary and archival description, March 15.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N01"
+    },
+    {
+      "id": "N02",
+      "title": "The Intergenerational Health Effects of the U.S. Bombing Campaign in Cambodia",
+      "lead_author": "Paloma Moyano",
+      "publisher": "CUNY Graduate Center",
+      "published_date": "2017-10-30",
+      "event_date": "2017-10-30",
+      "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/USBombing_Cambodia_THOR_PLMv1_1.pdf",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The initial secret campaign was followed by bombing that continued into August 1973. The paper traces the impact on Cambodian communities.",
+      "supports": "The initial secret campaign was followed by bombing that continued into August 1973. The paper traces the impact on Cambodian communities.",
+      "limits": "A research paper. No death toll or estimate of individual responsibility is used.",
+      "locator": "Read section 2 on Menu and Freedom Deal, plus the discussion of Cambodian villages and civilian exposure.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N02"
+    },
+    {
+      "id": "N03",
+      "title": "Playing Both Sides: Impact of Tech Industry on Early Federal AI Policy",
+      "lead_author": "Ben Winters",
+      "publisher": "Electronic Privacy Information Center",
+      "published_date": "2022-04-01",
+      "event_date": "2022-04-01",
+      "url": "https://epic.org/playing-both-sides-ai-policy/",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "EPIC identifies Schmidt’s financial disclosure as 38 pages withheld in full in the FOIA release.",
+      "supports": "EPIC identifies Schmidt’s financial disclosure as 38 pages withheld in full in the FOIA release.",
+      "limits": "This is the requester’s account. The index in N04 records the agency’s legal grounds.",
+      "locator": "Read the Eric Schmidt section and followed its link to the commission’s withholding index.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N03"
+    },
+    {
+      "id": "N04",
+      "title": "Eleventh production: index of redactions and withholdings",
+      "lead_author": "National Security Commission on Artificial Intelligence",
+      "publisher": "NSCAI, preserved by EPIC",
+      "published_date": "2020-11-30",
+      "event_date": "2020-11-30",
+      "url": "https://epic.org/wp-content/uploads/foia/epic-v-ai-commission/EPIC-19-09-11-NSCAI-FOIA-20201130-Index-Redactions.pdf#page=2",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The index lists a 38-page confidential financial disclosure, withheld in full under exemptions (b)(3) and (b)(6).",
+      "supports": "The index lists a 38-page confidential financial disclosure, withheld in full under exemptions (b)(3) and (b)(6).",
+      "limits": "The public index establishes the withholding. It gives no inventory of the assets in the form and does not call it classified.",
+      "locator": "PDF page 2, Schmidt OGE 450, EPIC-2019-001-003565–3602; read the disposition and exemption columns.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N04"
+    },
+    {
+      "id": "N05",
+      "title": "Agnotology: The Making and Unmaking of Ignorance",
+      "lead_author": "Robert N. Proctor and Londa Schiebinger (eds.)",
+      "publisher": "Stanford University Press",
+      "published_date": "2008",
+      "event_date": "2008",
+      "url": "https://history.stanford.edu/publications/agnotology-making-and-unmaking-ignorance",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The editors study how ignorance can be produced through cultural and political processes, including military secrecy.",
+      "supports": "The editors study how ignorance can be produced through cultural and political processes, including military secrecy.",
+      "limits": "A conceptual source. It makes no finding about Schmidt.",
+      "locator": "Read the Stanford book description and the table of contents, including the section on secrecy.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N05",
+      "alternate_urls": [
+        "https://supress.sites-pro.stanford.edu/sites/supress/files/media/file/11232_Table_of_Contents.pdf"
+      ]
+    },
+    {
+      "id": "N06",
+      "title": "AI Superpowers: China, Silicon Valley, and the New World Order",
+      "lead_author": "Kai-Fu Lee",
+      "publisher": "Houghton Mifflin Harcourt",
+      "published_date": "2018",
+      "event_date": "2018",
+      "url": "https://www.everand.com/book/623620648/AI-Superpowers-China-Silicon-Valley-and-the-New-World-Order",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Writing about Ke Jie’s match, Lee applies the Sputnik analogy to AlphaGo’s victories collectively.",
+      "supports": "Writing about Ke Jie’s match, Lee applies the Sputnik analogy to AlphaGo’s victories collectively.",
+      "limits": "Lee’s retrospective reading does not time a Chinese government funding decision.",
+      "locator": "Read chapter 1, “China’s Sputnik Moment,” from its discussion of Ke Jie through the satellite analogy.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N06",
+      "alternate_urls": [
+        "https://search.worldcat.org/title/1035622189"
+      ]
+    },
+    {
+      "id": "N07",
+      "title": "Robert O. Work elected to Raytheon Board of Directors",
+      "lead_author": "Raytheon Company",
+      "publisher": "Raytheon Company",
+      "published_date": "2017-08-14",
+      "event_date": "2017-08-14",
+      "url": "https://raytheon.mediaroom.com/2017-08-14-Robert-O-Work-elected-to-Raytheon-Board-of-Directors",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Raytheon elected Work on August 14, 2017, after he left the Pentagon and before the creation of NSCAI.",
+      "supports": "Raytheon elected Work on August 14, 2017, after he left the Pentagon and before the creation of NSCAI.",
+      "limits": "This establishes a board seat, not procurement influence.",
+      "locator": "Read effective date in company release and Item 5.02 of the Form 8-K.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N07",
+      "alternate_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1047122/000104712217000152/rtn-081417x8k.htm"
+      ]
+    },
+    {
+      "id": "N08",
+      "title": "How Kissinger became an asset of China",
+      "lead_author": "Isaac Stone Fish",
+      "publisher": "The Spectator",
+      "published_date": "2022-03-26",
+      "event_date": "2022-03-26",
+      "url": "https://spectator.com/article/how-kissinger-was-played-by-china/",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Stone Fish describes the consulting firm’s access and its work for American firms in China.",
+      "supports": "Stone Fish describes the consulting firm’s access and its work for American firms in China.",
+      "limits": "The essay’s broader characterization is the author’s judgment.",
+      "locator": "Read the account of Kissinger Associates, founded in 1982, opening doors for US companies.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N08"
+    },
+    {
+      "id": "N09",
+      "title": "To Dare More Boldly: The Audacious Story of Political Risk",
+      "lead_author": "John C. Hulsman",
+      "publisher": "Princeton University Press",
+      "published_date": "2018-04-03",
+      "event_date": "2018-04-03",
+      "url": "https://assets.press.princeton.edu/chapters/s11221.pdf#page=14",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Hulsman describes Kissinger Associates’ practice of withholding its corporate client list.",
+      "supports": "Hulsman describes Kissinger Associates’ practice of withholding its corporate client list.",
+      "limits": "Some clients were publicly known. This source concerns the full list, not every client’s identity.",
+      "locator": "Read chapter 1 on the firm’s confidentiality and checked publication details with Princeton.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N09",
+      "alternate_urls": [
+        "https://press.princeton.edu/books/hardcover/9780691172194/to-dare-more-boldly"
+      ]
+    },
+    {
+      "id": "N10",
+      "title": "Memorandum of conversation: Secretary Kissinger and Foreign Minister Esenbel, Ankara",
+      "lead_author": "U.S. Department of State",
+      "publisher": "U.S. Department of State, declassified scan",
+      "published_date": "1975-03-10",
+      "event_date": "1975-03-10",
+      "url": "https://unredacted.com/wp-content/uploads/2010/11/kiss-foia.pdf#page=10",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "During discussion of the arms embargo, Kissinger recalled a line he had used in meetings and commented on the Freedom of Information Act.",
+      "supports": "During discussion of the arms embargo, Kissinger recalled a line he had used in meetings and commented on the Freedom of Information Act.",
+      "limits": "The memorandum records remarks, not a legal finding. The FRUS editorial note does not reproduce the dialogue.",
+      "locator": "Read the original typescript on printed page 10. FRUS vol. XXX, document 218, footnote 1, identifies the March 10 meeting; the quotation is in the scan.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N10",
+      "alternate_urls": [
+        "https://history.state.gov/historicaldocuments/frus1969-76v30/d218",
+        "https://unredacted.com/2012/03/15/document-friday-kissinger-says-the-illegal-we-do-immediately-the-unconstitutional-takes-a-little-longer-but-since-the-foia-im-afraid-to-say-things-like-that/"
+      ]
+    },
+    {
+      "id": "N11",
+      "title": "Cold War History",
+      "lead_author": "U.S. Department of Energy",
+      "publisher": "U.S. Department of Energy",
+      "published_date": null,
+      "event_date": null,
+      "url": "https://www.energy.gov/management/cold-war-history",
+      "type": "analysis",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The department uses 1945–1991 for its historical study, about 45 years.",
+      "supports": "The department uses 1945–1991 for its historical study, about 45 years.",
+      "limits": "Other historians use other starting dates.",
+      "locator": "Read the introduction quoting the federal theme study’s 1945–1991 periodization.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N11"
+    },
+    {
+      "id": "N12",
+      "title": "Henry Kissinger Is Dead at 100; Shaped the Nation’s Cold War History",
+      "lead_author": "David E. Sanger",
+      "publisher": "The New York Times, copy at National Security Archive",
+      "published_date": "2023-11-29",
+      "event_date": "2023-11-29",
+      "url": "https://nsarchive.gwu.edu/sites/default/files/2023-12/2023-11-29_henry_kissinger_who_shaped_u.s._cold_war_history_dies_at_100_-_the_new_york_times.pdf",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Kissinger died on November 29, 2023, aged 100. His influence and divided reputation spanned decades.",
+      "supports": "Kissinger died on November 29, 2023, aged 100. His influence and divided reputation spanned decades.",
+      "limits": "The assessment of his legacy remains contested.",
+      "locator": "Read the death announcement and the account of his relationship with successive presidents.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N12"
+    },
+    {
+      "id": "N13",
+      "title": "How to Make a FOIA Request",
+      "lead_author": "Office of Information Policy",
+      "publisher": "U.S. Department of Justice",
+      "published_date": null,
+      "event_date": null,
+      "url": "https://www.foia.gov/how-to.html",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Official instructions for requesting existing federal records.",
+      "supports": "Official instructions for requesting existing federal records.",
+      "limits": "Some records are exempt. A request does not guarantee disclosure.",
+      "locator": "Read the instructions on identifying records, finding the agency and submitting a written request.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N13"
+    },
+    {
+      "id": "N14",
+      "title": "Presidents, Vice Presidents, and Coinciding Sessions of Congress",
+      "lead_author": "Office of the Historian, U.S. House of Representatives",
+      "publisher": "U.S. House of Representatives",
+      "published_date": null,
+      "event_date": null,
+      "url": "https://history.house.gov/Institution/Presidents-Coinciding/Presidents-Coinciding/",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Obama, Trump, Biden and Trump occupied four successive administrations, comprising three individuals.",
+      "supports": "Obama, Trump, Biden and Trump occupied four successive administrations, comprising three individuals.",
+      "limits": "The dates assign events to terms. They do not imply a president directed a particular award.",
+      "locator": "Checked the entries for the 44th through the 47th presidencies.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N14"
+    },
+    {
+      "id": "N15",
+      "title": "The Next Kissinger: author’s recollections",
+      "lead_author": "Shunryu Garvey",
+      "publisher": "Architect of Annihilation",
+      "published_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "url": "claim-guide.html#author-note",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Garvey recalls the portrayal of Kissinger at Stanford and a conversation in 2018 about markets and public participation in AI.",
+      "supports": "Garvey recalls the portrayal of Kissinger at Stanford and a conversation in 2018 about markets and public participation in AI.",
+      "limits": "First-person testimony. No independent transcript or documentation of those conversations is in this archive.",
+      "locator": "Author-supplied narrative, opening and closing passages, attributed in the public source note.",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N15"
+    },
+    {
+      "id": "N16",
+      "title": "As National AI Panel Shuts Down, New Think Tank Emerges to Continue Its Work",
+      "lead_author": "Amanda Miller",
+      "publisher": "Air & Space Forces Magazine",
+      "published_date": "2021-10-18",
+      "event_date": "2021-10-18",
+      "url": "https://www.airandspaceforces.com/as-national-ai-panel-shuts-down-new-think-tank-emerges-to-continue-its-work/",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The article identifies Schmidt’s fund as the source of financing and describes former commission staff continuing in the new private organization.",
+      "supports": "The article identifies Schmidt’s fund as the source of financing and describes former commission staff continuing in the new private organization.",
+      "limits": "SCSP is a separate private organization with no transfer of the commission’s public mandate.",
+      "locator": "Read the funding and staff paragraphs alongside the October 5 SCSP announcement (P14).",
+      "tags": [
+        "reader edition",
+        "The Next Kissinger"
+      ],
+      "evidence_group": "N16"
     }
   ],
   "claims": [
@@ -5538,406 +5890,2664 @@
   ],
   "homepage_claims": [
     {
-      "id": "H01",
+      "id": "T01",
       "section": "Opening",
-      "text": "Eric Schmidt chaired the federal AI commission. He also sat on a defense contractor’s board.",
+      "status": "ARGUMENT",
+      "text": "The Next Kissinger",
       "sources": [
-        "D23",
-        "P05",
-        "D19"
+        "P14",
+        "K13",
+        "K14"
       ],
-      "status": "Documented",
-      "note": "The two roles overlapped in 2019. The federal award identifies Rebellion Defense as the contractor in 2021."
+      "note": "The series title is Architect of Annihilation. This headline states Garvey’s reading."
     },
     {
-      "id": "H02",
+      "id": "T02",
       "section": "Opening",
-      "text": "The billionaire who once ran Google urged Washington to invest in artificial intelligence to compete with China. He later chaired the commission that proposed how much to spend.",
+      "status": "ARGUMENT",
+      "text": "How Eric Schmidt sold America a new Cold War, and why your grandchildren will still be paying for it.",
       "sources": [
-        "B03",
         "O18",
-        "D23",
-        "P11"
+        "P11",
+        "P14",
+        "N11"
       ],
-      "status": "Documented",
+      "note": "Thesis and forecast."
+    },
+    {
+      "id": "T03",
+      "section": "Opening",
+      "status": "FACT",
+      "text": "By Shunryu Garvey",
+      "sources": [
+        "N15"
+      ],
       "note": ""
     },
     {
-      "id": "H03",
+      "id": "T04",
       "section": "Opening",
-      "text": "This is the moment where the government collectively with private industry needs to say these technologies are important.",
+      "status": "FACT",
+      "text": "March 14, 2016: Eric Schmidt at the Pentagon with Defense Secretary Ash Carter, the day before AlphaGo’s final game against Lee Sedol in Seoul.",
       "sources": [
-        "O18"
+        "B05",
+        "O12"
       ],
-      "status": "Documented",
-      "note": "One complete sentence from Schmidt’s November 1, 2017 CNAS remarks, immediately after his Sputnik example. The link opens the transcript."
+      "note": "B05 dates the photograph; O12 dates game five to March 15."
     },
     {
-      "id": "H04",
+      "id": "T05",
       "section": "Opening",
-      "text": "After invoking Sputnik, Schmidt said fear or a desire to lead could move the country to invest.",
-      "sources": [
-        "O18"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H05",
-      "section": "Opening",
-      "text": "In 2019 Schmidt chaired the federal AI commission and sat on the board of Rebellion Defense. In 2021 the Space Force awarded Rebellion a contract.",
-      "sources": [
-        "D23",
-        "P05",
-        "D19"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H06",
-      "section": "Photograph",
-      "text": "Eric Schmidt, left, with Defense Secretary Ash Carter at the Pentagon on March 14, 2016.",
+      "status": "FACT",
+      "text": "Photograph by Adrian Cadiz, U.S. Department of Defense / DVIDS. Public domain.",
       "sources": [
         "B05"
       ],
-      "status": "Documented",
-      "note": "US Department of Defense photograph by Senior Master Sgt. Adrian Cadiz, via DVIDS. Public domain. Publisher’s unaltered 1000-pixel JPEG."
+      "note": "Unaltered hero photograph. The social image is a rectangular crop of the same photograph."
     },
     {
-      "id": "H07",
-      "section": "Who decided?",
-      "text": "Schmidt chaired the Pentagon’s Defense Innovation Board and the National Security Commission on Artificial Intelligence. Then he started a private policy group, the Special Competitive Studies Project. Nobody voted him into any of those roles.",
+      "id": "S101",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "At Stanford, I learned that Henry Kissinger was a hero.",
       "sources": [
-        "P01",
-        "D23",
-        "P04",
-        "P14"
+        "N15"
       ],
-      "status": "Documented",
+      "note": "The author recounts the view he encountered."
+    },
+    {
+      "id": "S102",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "He kept the peace, they said.",
+      "sources": [
+        "N15"
+      ],
+      "note": "Remembered characterization, not an assessment attributed to Stanford as an institution."
+    },
+    {
+      "id": "S103",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "He managed the balance of terror so well that the bombs never fell on us.",
+      "sources": [
+        "N15"
+      ],
+      "note": "Continues the author’s account of the seminar-room view."
+    },
+    {
+      "id": "S104",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "The bombs fell on other people, in Cambodian villages.",
+      "sources": [
+        "N01",
+        "N02"
+      ],
       "note": ""
     },
     {
-      "id": "H08",
-      "section": "Who profited?",
-      "text": "Schmidt sat on the boards of Rebellion Defense and SandboxAQ. He backed Perennial Autonomy and signed for Swift Beat as CEO. What did he earn? These records tell us who got the public business. His personal return is unknown.",
+      "id": "S105",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "In 1969 Kissinger passed on the order to begin bombing Cambodia in secret.",
       "sources": [
-        "P05",
-        "D18",
-        "R18",
-        "D21",
-        "R19",
-        "D19",
-        "D22"
+        "N01"
       ],
-      "status": "Reported",
-      "note": "Documented roles and the limits of these records. The Perennial backing is identified in DefenseScoop’s reporting. The heading asks a question."
+      "note": ""
     },
     {
-      "id": "H09",
-      "section": "Who pays?",
-      "text": "The commission proposed $2 billion for non-defense AI research in fiscal 2022, rising to $32 billion in fiscal 2026. That adds up to $62 billion in tax dollars over five years. Congress would have to approve the spending.",
+      "id": "S106",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "The bombing continued into 1973.",
+      "sources": [
+        "N02"
+      ],
+      "note": "The initial operation was secret; this wording does not extend secrecy to every later strike."
+    },
+    {
+      "id": "S107",
+      "section": "Two Kissingers",
+      "status": "ARGUMENT",
+      "text": "Which story you hear depends on where you stand: in the seminar room or under the flight path.",
+      "sources": [
+        "N15",
+        "N01",
+        "N02"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S108",
+      "section": "Two Kissingers",
+      "status": "ARGUMENT",
+      "text": "Eric Schmidt is about to get the seminar-room treatment.",
+      "sources": [
+        "N15",
+        "D23",
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S109",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "The former Google CEO chaired America’s federal AI commission.",
+      "sources": [
+        "O04",
+        "D23"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S110",
+      "section": "Two Kissingers",
+      "status": "ARGUMENT",
+      "text": "Here is the view from below.",
+      "sources": [
+        "N15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R101",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "March 1969 – August 1973 · The order and its aftermath — White House, Telephone summary of Kissinger conveying the order to commence the secret bombing of Cambodia / Paloma Moyano, The Intergenerational Health Effects of the U.S. Bombing Campaign in Cambodia",
+      "sources": [
+        "N01",
+        "N02"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R102",
+      "section": "Two Kissingers",
+      "status": "FACT",
+      "text": "2019 / 2026 · The commission and the author’s recollection — National Security Commission on Artificial Intelligence, Initial report to Congress, July 2019 / Shunryu Garvey, The Next Kissinger: author’s recollections",
+      "sources": [
+        "D23",
+        "N15"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S201",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "When Schmidt joined the National Security Commission on Artificial Intelligence, he filed a confidential financial disclosure.",
+      "sources": [
+        "N03",
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S202",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "The commission’s own index lists its length and what it released under the Freedom of Information Act.",
+      "sources": [
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S203",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "38 pages.",
+      "sources": [
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S204",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "Withheld in full.",
+      "sources": [
+        "N03",
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S205",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "The index cites federal disclosure law and personal privacy.",
+      "sources": [
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S206",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "Agnotology is the study of how ignorance is made.",
+      "sources": [
+        "N05"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S207",
+      "section": "What they let you see",
+      "status": "ARGUMENT",
+      "text": "A citizen can read the reason for withholding the form and still know nothing about what Schmidt put on page one.",
+      "sources": [
+        "N04",
+        "N05"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R201",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "November 30, 2020 / April 1, 2022 · The withholding index and the requester’s account — National Security Commission on Artificial Intelligence, Eleventh production: index of redactions and withholdings / Ben Winters, Playing Both Sides: Impact of Tech Industry on Early Federal AI Policy",
+      "sources": [
+        "N04",
+        "N03"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R202",
+      "section": "What they let you see",
+      "status": "FACT",
+      "text": "2008 · The study of ignorance — Robert N. Proctor and Londa Schiebinger (eds.), Agnotology: The Making and Unmaking of Ignorance",
+      "sources": [
+        "N05"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S208",
+      "section": "What they let you see",
+      "status": "GAP",
+      "text": "The public release does not contain the disclosure itself.",
+      "sources": [
+        "N03",
+        "N04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S301",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "AlphaGo beat the Korean champion Lee Sedol four games to one.",
+      "sources": [
+        "O12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S302",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "On March 14, the day before the final game, Schmidt shook hands with Defense Secretary Ash Carter at the Pentagon.",
+      "sources": [
+        "B05",
+        "O12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S303",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Carter had just named him to chair the Pentagon’s new innovation board.",
+      "sources": [
+        "P01"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S304",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Reporter Cade Metz traced Google’s hopes that a match in China would help reopen the Chinese market.",
+      "sources": [
+        "O20"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S305",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "In Wuzhen, AlphaGo beat China’s Ke Jie three games to none.",
+      "sources": [
+        "O15",
+        "O16",
+        "N06"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S306",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Writing about Ke Jie’s match, Kai-Fu Lee called AlphaGo’s victories China’s “Sputnik Moment” for AI.",
+      "sources": [
+        "N06"
+      ],
+      "note": "Lee applies the phrase to the victories collectively, in a retrospective published in 2018.",
+      "link": {
+        "source": "N06",
+        "quote": "Sputnik Moment"
+      }
+    },
+    {
+      "id": "S307",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Schmidt named Baidu, Tencent and Alibaba as companies that could benefit from Google’s AI software.",
+      "sources": [
+        "K05"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S308",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "That July, Beijing published a plan to lead the world in AI by 2030.",
+      "sources": [
+        "O17"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S309",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "On November 1, at the Center for a New American Security, Schmidt pointed to the Chinese scientists who had come to Wuzhen and predicted military as well as commercial uses.",
+      "sources": [
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S310",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "He invoked Sputnik and called for Washington and industry to invest.",
+      "sources": [
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S318",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Fear or leadership could move the country to act, he told the room.",
+      "sources": [
+        "O18"
+      ],
+      "note": "Paraphrase of the fear-or-leadership passage. The next line links the speaker’s exact words."
+    },
+    {
+      "id": "S311",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "I don’t care how we get there.",
+      "sources": [
+        "O18"
+      ],
+      "note": "Schmidt says either fear or leadership can motivate investment. Link opens the complete sentence.",
+      "link": {
+        "source": "O18",
+        "fragment": "So whether it’s from a position of fear"
+      }
+    },
+    {
+      "id": "S312",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "To prevent an AI arms race",
+      "sources": [
+        "O18"
+      ],
+      "note": "Excerpt from the questioner’s answer about limits.",
+      "link": {
+        "source": "O18",
+        "fragment": "To prevent an AI arms race"
+      }
+    },
+    {
+      "id": "S313",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "Schmidt asked whether there was “going to be an AI arms race?”",
+      "sources": [
+        "O18"
+      ],
+      "note": "End of Schmidt’s question about whether there would be one.",
+      "link": {
+        "source": "O18",
+        "fragment": "So the first question is do you think",
+        "quote": "going to be an AI arms race?"
+      }
+    },
+    {
+      "id": "S314",
+      "section": "The loop",
+      "status": "ARGUMENT",
+      "text": "Light the match in Wuzhen.",
+      "sources": [
+        "O15",
+        "K05",
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S315",
+      "section": "The loop",
+      "status": "ARGUMENT",
+      "text": "Sound the alarm in Washington.",
+      "sources": [
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S316",
+      "section": "The loop",
+      "status": "ARGUMENT",
+      "text": "Sell the fire extinguishers.",
+      "sources": [
+        "P05",
+        "D19",
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R301",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "March 2016 · The Seoul match and the Pentagon appointment — Demis Hassabis, AlphaGo’s ultimate challenge: a five-game match against the legendary Lee Sedol / US Department of Defense, Pentagon to Establish Defense Innovation Advisory Board / Adrian Cadiz, SD meets with Eric Schmidt",
+      "sources": [
+        "O12",
+        "P01",
+        "B05"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R302",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "May 2017 / later accounts · The summit and the software pitch — Demis Hassabis, Exploring the mysteries of Go with AlphaGo and China's top players / Demis Hassabis et al., AlphaGo's next move / Cade Metz, Google Is Already Late to China’s AI Revolution / Cade Metz, How Google tried—and failed—to use AlphaGo as a bridge to China / Kai-Fu Lee, AI Superpowers: China, Silicon Valley, and the New World Order",
+      "sources": [
+        "O15",
+        "O16",
+        "K05",
+        "O20",
+        "N06"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R303",
+      "section": "The loop",
+      "status": "FACT",
+      "text": "July / November 2017 · Beijing’s plan and Schmidt’s Washington speech — State Council of China, New Generation Artificial Intelligence Development Plan (新一代人工智能发展规划) / Eric Schmidt, Eric Schmidt keynote at the CNAS Artificial Intelligence and Global Security Summit",
+      "sources": [
+        "O17",
+        "O18"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S317",
+      "section": "The loop",
+      "status": "GAP",
+      "text": "The public records here do not establish who made Google’s final decision to take AlphaGo to China or what Schmidt said in the planning meetings.",
+      "sources": [
+        "O15",
+        "O20"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S401",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "Congress created a federal AI commission in 2018.",
+      "sources": [
+        "P04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S402",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "Schmidt chaired it, with former Deputy Defense Secretary Robert Work as vice chair.",
+      "sources": [
+        "D23",
+        "N07"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S403",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "Raytheon had elected Work to its board in August 2017.",
+      "sources": [
+        "N07"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S404",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "The commission proposed $62 billion over five fiscal years for non-defense AI research alone.",
       "sources": [
         "P11",
         "P12"
       ],
-      "status": "Documented",
-      "note": "Appendix E, printed p. 733. Fiscal years 2022–2026: 2 + 4 + 8 + 16 + 32. One non-defense research line. All amounts are requests."
+      "note": "FY2022–26: $2B + $4B + $8B + $16B + $32B. Recommendation, not enacted spending."
     },
     {
-      "id": "H10",
-      "section": "Who pays?",
-      "text": "We argue that everyone living with an arms race has a stake in who gets to set its pace.",
+      "id": "S405",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "Schmidt predicted that new tech companies would align themselves with the “values of the military” as they developed AI.",
       "sources": [
-        "O18",
-        "K12"
+        "O18"
       ],
-      "status": "Inference",
-      "note": ""
+      "note": "Schmidt predicted new tech companies with closer ties to the military’s mission. Exact excerpt linked to his full prediction.",
+      "link": {
+        "source": "O18",
+        "fragment": "My guess is what will happen is that there will be tech",
+        "quote": "values of the military"
+      }
     },
     {
-      "id": "H11",
-      "section": "Rebellion Defense",
-      "text": "Rebellion’s founders named Schmidt as a backer and board member in 2019. The Space Force later picked the firm to help with operations reporting.",
+      "id": "S406",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "While chairing the commission, Schmidt sat on the board of Rebellion Defense.",
       "sources": [
         "P05",
+        "D23"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S407",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "In July 2021 the Space Force awarded Rebellion a software contract.",
+      "sources": [
         "D19"
       ],
-      "status": "Documented",
       "note": ""
     },
     {
-      "id": "H12",
-      "section": "Rebellion Defense",
-      "text": "Federal records list about $1.5 million committed under the contract, which began in July 2021.",
+      "id": "S408",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "When the commission ended, Schmidt funded a private successor, the Special Competitive Studies Project.",
       "sources": [
-        "D19"
+        "P14",
+        "N16"
       ],
-      "status": "Documented",
-      "note": "USAspending.gov reports $1,499,988 in total obligations on FA701421C0027. The archive record also links to the Treasury data underlying the display."
-    },
-    {
-      "id": "H13",
-      "section": "Rebellion Defense",
-      "text": "The award record leaves open who influenced the selection and what Schmidt earned.",
-      "sources": [
-        "D19",
-        "P05"
-      ],
-      "status": "Documented",
-      "note": "Limit of the cited award and board records."
-    },
-    {
-      "id": "H14",
-      "section": "Perennial Autonomy",
-      "text": "The Army announced a $5.2 million agreement for counter-drone systems. DefenseScoop identified Schmidt as a backer of the company.",
-      "sources": [
-        "R16",
-        "R18"
-      ],
-      "status": "Reported",
       "note": ""
     },
     {
-      "id": "H15",
-      "section": "Perennial Autonomy",
-      "text": "A separate three-year contract lets the Pentagon place orders up to a $500 million ceiling.",
+      "id": "S409",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "He modeled it on a 1956 Rockefeller project led by Henry Kissinger.",
       "sources": [
-        "D22"
+        "P14"
       ],
-      "status": "Documented",
       "note": ""
     },
     {
-      "id": "H16",
-      "section": "Perennial Autonomy",
-      "text": "Reaching that ceiling would take actual orders. The announcement gives no personal return for Schmidt.",
+      "id": "S410",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "Kissinger endorsed the new project.",
       "sources": [
-        "D22",
-        "R18"
+        "P14"
       ],
-      "status": "Documented",
-      "note": "The ceiling is an ordering limit."
-    },
-    {
-      "id": "H17",
-      "section": "SandboxAQ",
-      "text": "SandboxAQ named Schmidt as an investor and board chair in 2022. Commerce announced a $500 million award to the company in 2026 for research on materials used to make chips.",
-      "sources": [
-        "D18",
-        "R19"
-      ],
-      "status": "Documented",
       "note": ""
     },
     {
-      "id": "H18",
-      "section": "SandboxAQ",
-      "text": "The agreement gives the US government a minority stake in the company.",
-      "sources": [
-        "R19"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H19",
-      "section": "SandboxAQ",
-      "text": "The award announcement does not say how much Schmidt earned or how much money Commerce had paid out.",
-      "sources": [
-        "R19"
-      ],
-      "status": "Documented",
-      "note": "Award value, disbursements and shareholder returns are distinct."
-    },
-    {
-      "id": "H20",
-      "section": "Swift Beat",
-      "text": "Schmidt signed a drone-production agreement with Ukraine in July 2025 as Swift Beat’s chief executive. It covered both interceptor drones and strike drones.",
-      "sources": [
-        "D21"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H21",
-      "section": "Swift Beat",
-      "text": "Ukraine’s defense ministry said it would get the drones at production cost.",
-      "sources": [
-        "D21"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H22",
-      "section": "Swift Beat",
-      "text": "The agreement gives no total price, completed delivery count or profit figure.",
-      "sources": [
-        "D21"
-      ],
-      "status": "Documented",
-      "note": ""
-    },
-    {
-      "id": "H23",
-      "section": "The next Kissinger?",
-      "text": "Henry Kissinger and Schmidt co-wrote two books. Daniel Huttenlocher joined them on The Age of AI (2021). Craig Mundie joined them on Genesis, published in 2024 after Kissinger’s death.",
+      "id": "S411",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "The two men co-wrote The Age of AI and Genesis.",
       "sources": [
         "K13",
         "K14"
       ],
-      "status": "Documented",
-      "note": "Genesis was published after Kissinger died. The dates refer to publication."
-    },
-    {
-      "id": "H24",
-      "section": "The next Kissinger?",
-      "text": "When Schmidt launched his own policy group, he named a 1956 Rockefeller project led by Kissinger as its model. Kissinger publicly backed the new group.",
-      "sources": [
-        "P14"
-      ],
-      "status": "Documented",
       "note": ""
     },
     {
-      "id": "H25",
-      "section": "The next Kissinger?",
-      "text": "We argue that Schmidt took up a role Kissinger knew well. From outside elected office, he brought experts together to tell Washington how to compete with another great power.",
+      "id": "S412",
+      "section": "The machine",
+      "status": "ARGUMENT",
+      "text": "I call that an apprenticeship.",
       "sources": [
         "P14",
-        "D23",
-        "K13"
+        "K13",
+        "K14"
       ],
-      "status": "Inference",
-      "note": "An analogy about policy advice. It implies no succession in office or identity of views."
+      "note": ""
     },
     {
-      "id": "H26",
-      "section": "Left and right agree on a question",
-      "text": "Sen. Elizabeth Warren and the conservative Bull Moose Project both questioned what happens when the same people advise government and hold interests in the industry.",
+      "id": "S413",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "In 2022, Senator Elizabeth Warren asked the Pentagon about ethics waivers and recusals.",
       "sources": [
-        "P18",
-        "B04",
-        "B03"
+        "P18"
       ],
-      "status": "Documented",
-      "note": "Agreement is limited to these two critics and this question."
+      "note": ""
     },
     {
-      "id": "H27",
-      "section": "Elizabeth Warren",
-      "text": "In 2022 Warren asked the defense secretary what Schmidt had disclosed, whether he had received ethics waivers and when he had stepped aside from decisions.",
+      "id": "R401",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "2017–2021 · The board, the commission and the budget — Raytheon Company, Robert O. Work elected to Raytheon Board of Directors / US Congress, FY2019 NDAA, Section 1051: National Security Commission on Artificial Intelligence / National Security Commission on Artificial Intelligence, Initial report to Congress, July 2019 / National Security Commission on Artificial Intelligence, NSCAI Final Report: AI funding and weapons policy / National Security Commission on Artificial Intelligence, Final Report Appendix E, p. 733: requested non-defense AI R&D funding schedule",
+      "sources": [
+        "N07",
+        "P04",
+        "D23",
+        "P11",
+        "P12"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R402",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "2017–2021 · Prediction, board interview and award — Eric Schmidt, Eric Schmidt keynote at the CNAS Artificial Intelligence and Global Security Summit / Patrick Tucker, Pentagon’s Former Top Hacker Wants His Startup to Inject Some Silicon Valley into the Defense Industry / US Department of the Treasury, Contract FA701421C0027 to Rebellion Defense",
+      "sources": [
+        "O18",
+        "P05",
+        "D19"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R403",
+      "section": "The machine",
+      "status": "FACT",
+      "text": "2021–2024 · The private project and the two books — Special Competitive Studies Project, Dr. Eric Schmidt announces Special Competitive Studies Project / Amanda Miller, As National AI Panel Shuts Down, New Think Tank Emerges to Continue Its Work / Henry Kissinger et al., The Age of AI and Our Human Future / Henry Kissinger et al., Genesis: Artificial Intelligence, Hope, and the Human Spirit",
+      "sources": [
+        "P14",
+        "N16",
+        "K13",
+        "K14"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S414",
+      "section": "The machine",
+      "status": "GAP",
+      "text": "This archive has no public Pentagon answer detailing Schmidt’s waivers or recusals in response to Warren’s letter.",
       "sources": [
         "P18",
         "B01"
       ],
-      "status": "Documented",
-      "note": "A request for answers. Warren’s letter does not adjudicate a violation."
-    },
-    {
-      "id": "H28",
-      "section": "Bull Moose Project",
-      "text": "In 2023 the group mapped ties between Schmidt’s companies, private policy groups and government officials. It argued that this revolving door gave him too much influence. Fox News and TheBlaze covered the same report.",
-      "sources": [
-        "B04",
-        "B03",
-        "B02"
-      ],
-      "status": "Documented",
-      "note": "Documents what the group argued. The two stories do not independently prove its allegations."
-    },
-    {
-      "id": "H29",
-      "section": "His side, answered",
-      "text": "China set a goal of leading the world in AI by 2030. Schmidt cited that plan when he urged the US to act.",
-      "sources": [
-        "O17",
-        "O18"
-      ],
-      "status": "Documented",
       "note": ""
     },
     {
-      "id": "H30",
-      "section": "His side, answered",
-      "text": "The strongest defense is that he saw a real threat and sincerely believed the country needed his expertise.",
+      "id": "S501",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Commerce announced a $500 million chip-research award to SandboxAQ, which named Schmidt as its board chair and an investor.",
       "sources": [
-        "O17",
-        "O18",
-        "P14"
+        "D18",
+        "R19"
       ],
-      "status": "Inference",
-      "note": "A fair reading of his stated rationale. Private motive cannot be established."
+      "note": ""
     },
     {
-      "id": "H31",
-      "section": "His side, answered",
-      "text": "CNBC reported that it found no indication Schmidt had broken ethics rules or the law while he chaired the commission.",
+      "id": "S502",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Perennial Autonomy, a company he backed, received an Army agreement and a separate Pentagon contract with a $500 million ceiling.",
       "sources": [
-        "B01",
-        "B03"
+        "R16",
+        "R18",
+        "D22"
       ],
-      "status": "Documented",
-      "note": "A statement about the reporting and that commission role. It is not a legal ruling."
+      "note": ""
     },
     {
-      "id": "H32",
-      "section": "His side, answered",
-      "text": "The Tech Transparency Project traced a Schmidt foundation’s 2019 investment of nearly $17 million through a fund linked to China’s Hillhouse Capital. WIRED found no evidence that Schmidt used his commission role to advance his own business goals.",
+      "id": "S503",
+      "section": "The money",
+      "status": "FACT",
+      "text": "In July 2025 Schmidt signed an agreement with Ukraine to produce interceptor and strike drones.",
+      "sources": [
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S504",
+      "section": "The money",
+      "status": "FACT",
+      "text": "He signed as chief executive of Swift Beat.",
+      "sources": [
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S505",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Ukraine said the drones would be supplied at production cost.",
+      "sources": [
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "L501",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Rebellion Defense | Backer and board member | $1,499,988 obligated for Space Force software | July 2021",
+      "sources": [
+        "P05",
+        "D19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "L502",
+      "section": "The money",
+      "status": "FACT",
+      "text": "SandboxAQ | Investor and board chair at launch | $500 million Commerce research award, with a minority stake for the government | June 2026",
+      "sources": [
+        "D18",
+        "R19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "L503",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Perennial Autonomy | Financial backer, per DefenseScoop | $5.2 million Army agreement | January 2026",
+      "sources": [
+        "R16",
+        "R18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "L504",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Perennial Autonomy | Financial backer, per DefenseScoop | Up to $500 million in orders over three years | May 2026",
+      "sources": [
+        "R18",
+        "D22"
+      ],
+      "note": ""
+    },
+    {
+      "id": "L505",
+      "section": "The money",
+      "status": "FACT",
+      "text": "Swift Beat | CEO and signatory | Ukrainian production agreement at cost; total value undisclosed | July 2025",
+      "sources": [
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S506",
+      "section": "The money",
+      "status": "ARGUMENT",
+      "text": "If war with China started tomorrow, who would be better positioned than Eric Schmidt?",
+      "sources": [
+        "D19",
+        "D21",
+        "R18",
+        "R19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R501",
+      "section": "The money",
+      "status": "FACT",
+      "text": "2019–2026 · Federal award records and company roles — US Department of the Treasury, Contract FA701421C0027 to Rebellion Defense / Patrick Tucker, Pentagon’s Former Top Hacker Wants His Startup to Inject Some Silicon Valley into the Defense Industry / SandboxAQ, SandboxAQ launch announcement and board appointment / US Department of Commerce, Department of Commerce Announces Definitive Agreement with SandboxAQ for a $500 Million CHIPS R&D Award",
+      "sources": [
+        "D19",
+        "P05",
+        "D18",
+        "R19"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R502",
+      "section": "The money",
+      "status": "FACT",
+      "text": "January / May 2026 · The Army agreement and the Pentagon ceiling — Adam Scher, JIATF-401 acquires advanced kinetic counter-drone system to enhance warfighter lethality / Roger Wicker, Senate Armed Services chair describes Perennial contract ceiling / Drew F. Lawrence, Pentagon awards $500 million contract to Perennial Autonomy for counter-drone systems",
+      "sources": [
+        "R16",
+        "D22",
+        "R18"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R503",
+      "section": "The money",
+      "status": "FACT",
+      "text": "July 3, 2025 · The Ukrainian production memorandum — Ministry of Defence of Ukraine, Ukraine and Swift Beat sign memorandum on scaling up production",
+      "sources": [
+        "D21"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S507",
+      "section": "The money",
+      "status": "GAP",
+      "text": "These public records give no figure for Schmidt’s personal returns.",
+      "sources": [
+        "P05",
+        "D19",
+        "D21",
+        "R18",
+        "R19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S508",
+      "section": "The money",
+      "status": "GAP",
+      "text": "Ukraine’s published memorandum gives no completed delivery count or profit figure.",
+      "sources": [
+        "D21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S601",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "Kissinger helped open relations with China, then founded Kissinger Associates in 1982.",
+      "sources": [
+        "N12",
+        "N08"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S602",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "Isaac Stone Fish describes him opening doors for American companies there.",
+      "sources": [
+        "N08"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S603",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "At the 2017 summit in Washington, Schmidt said Chinese AI would serve military as well as commercial ends.",
+      "sources": [
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S604",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "Emails from 2019 show Schmidt’s staff asking commission staff for introductions to China’s AI industry for a personal trip.",
+      "sources": [
+        "P22"
+      ],
+      "note": "WIRED documented a request; the emails do not establish which meetings took place."
+    },
+    {
+      "id": "S605",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "The Tech Transparency Project traced nearly $17 million from a Schmidt foundation through a feeder fund linked to Hillhouse Capital.",
       "sources": [
         "P21",
         "P22"
       ],
-      "status": "Reported",
-      "note": "An indirect fund investment. This does not identify Schmidt as the buyer of a Chinese AI company."
+      "note": "Reported from the foundation’s 2019 filing. An indirect investment."
     },
     {
-      "id": "H33",
-      "section": "His side, answered",
-      "text": "Our argument is about the rules. A system that lets one person advise on public spending and sit on a supplier’s board asks the public to take too much on trust.",
-      "sources": [
-        "P18",
-        "P05",
-        "D23"
-      ],
-      "status": "Inference",
-      "note": ""
-    },
-    {
-      "id": "H34",
-      "section": "The race was built",
-      "text": "We argue that people made choices that turned AI into a race for national power.",
+      "id": "S606",
+      "section": "Both sides of the table",
+      "status": "ARGUMENT",
+      "text": "The rivalry is his product.",
       "sources": [
         "O18",
         "P14",
-        "G01"
+        "P21",
+        "P22"
       ],
-      "status": "Inference",
       "note": ""
     },
     {
-      "id": "H35",
-      "section": "The race was built",
-      "text": "My research on Japan’s Fifth Generation project traces how an invitation to share computer research became a reason for Americans to compete.",
+      "id": "R601",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "1982 / published 2018–2022 · Kissinger’s business and its client list — Isaac Stone Fish, How Kissinger became an asset of China / John C. Hulsman, To Dare More Boldly: The Audacious Story of Political Risk",
       "sources": [
-        "G01"
+        "N08",
+        "N09"
       ],
-      "status": "Documented",
-      "note": ""
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
     },
     {
-      "id": "H36",
-      "section": "The race was built",
-      "text": "At a summit in China, Schmidt urged Chinese firms to use Google’s AI software. Months later he pointed to the Chinese researchers who attended as a reason for Washington to act.",
+      "id": "R602",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "November 2017 · Schmidt’s public assessment — Eric Schmidt, Eric Schmidt keynote at the CNAS Artificial Intelligence and Global Security Summit",
       "sources": [
-        "K05",
-        "O15",
         "O18"
       ],
-      "status": "Documented",
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R603",
+      "section": "Both sides of the table",
+      "status": "FACT",
+      "text": "2019 records / April 2024 reporting · The email request and foundation investment — Will Knight, Eric Schmidt Warned Against China’s AI Industry. Emails Show He Also Sought Connections to It / Tech Transparency Project, Eric Schmidt Cozies Up to China’s AI Industry While Warning U.S. of its Dangers",
+      "sources": [
+        "P22",
+        "P21"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S607",
+      "section": "Both sides of the table",
+      "status": "GAP",
+      "text": "Kissinger Associates did not publish its full client list.",
+      "sources": [
+        "N09",
+        "N08"
+      ],
       "note": ""
+    },
+    {
+      "id": "S608",
+      "section": "Both sides of the table",
+      "status": "GAP",
+      "text": "The public records here give no complete account of Schmidt’s China-linked investments.",
+      "sources": [
+        "P19",
+        "P21",
+        "P22"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S701",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "In Ankara on March 10, 1975, Kissinger and Turkish Foreign Minister Melih Esenbel discussed arms supplies during a congressional embargo.",
+      "sources": [
+        "N10"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S702",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "The American ambassador said a proposed arrangement with European countries was illegal.",
+      "sources": [
+        "N10"
+      ],
+      "note": "The ambassador was assessing a proposal; the passage does not establish what was done."
+    },
+    {
+      "id": "S703",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "Before the Freedom of Information Act, I used to say at meetings, “The illegal we do immediately; the unconstitutional takes a little longer.”",
+      "sources": [
+        "N10"
+      ],
+      "note": "Secretary Kissinger, printed page 10; quotation marks are typographically normalized.",
+      "link": {
+        "source": "N10"
+      }
+    },
+    {
+      "id": "S704",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "But since the Freedom of Information Act, I’m afraid to say things like that.",
+      "sources": [
+        "N10"
+      ],
+      "note": "The transcript marks laughter before this follow-up.",
+      "link": {
+        "source": "N10"
+      }
+    },
+    {
+      "id": "S705",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "Warren asked the Pentagon to account for possible conflicts.",
+      "sources": [
+        "P18",
+        "B01"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S706",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "The conservative Bull Moose Project mapped the ties between Schmidt’s companies and his policy work.",
+      "sources": [
+        "B04",
+        "B02",
+        "B03"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S707",
+      "section": "Legality is beside the point",
+      "status": "ARGUMENT",
+      "text": "From opposite sides, both saw a revolving door with a billionaire inside.",
+      "sources": [
+        "P18",
+        "B04",
+        "B03"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S708",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "China’s 2017 plan was real, and Schmidt cited it.",
+      "sources": [
+        "O17",
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S709",
+      "section": "Legality is beside the point",
+      "status": "ARGUMENT",
+      "text": "The strongest case for appointing him is that he brought technical expertise the Pentagon needed and struggled to recruit.",
+      "sources": [
+        "P01",
+        "O18"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S710",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "CNBC found no indication Schmidt broke ethics rules or the law while chairing the commission, and WIRED found no evidence he used that role to advance his own business goals.",
+      "sources": [
+        "B01",
+        "P22"
+      ],
+      "note": "The findings are attributed to the two news organizations and limited to this role."
+    },
+    {
+      "id": "R701",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "March 10, 1975 · The declassified memorandum, page 10 — U.S. Department of State, Memorandum of conversation: Secretary Kissinger and Foreign Minister Esenbel, Ankara",
+      "sources": [
+        "N10"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R702",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "December 2022 / June 2023 · The Senate letter and the Bull Moose report — Elizabeth Warren, Elizabeth Warren letter to Defense Secretary Lloyd Austin on Schmidt’s advisory roles / Bull Moose Project, Eric Schmidt Inc. / Candace Hathaway, Ex-Google CEO used ‘vast network’ of political connections to influence AI industry, government policy for financial gain: Report / Aaron Kliegman, Ex-Google chief built ‘oligarch-style empire’ to influence AI, Biden White House and public policy: report",
+      "sources": [
+        "P18",
+        "B04",
+        "B02",
+        "B03"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R703",
+      "section": "Legality is beside the point",
+      "status": "FACT",
+      "text": "December 2022 / April 2024 · What the reporting found — Eamon Javers, Sen. Warren presses Defense Secretary about ex-Google CEO Schmidt’s potential conflicts when he advised Pentagon on AI / Will Knight, Eric Schmidt Warned Against China’s AI Industry. Emails Show He Also Sought Connections to It",
+      "sources": [
+        "B01",
+        "P22"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S711",
+      "section": "Legality is beside the point",
+      "status": "GAP",
+      "text": "The Ankara memorandum records the conversation. It gives no finding that the proposed transfer took place.",
+      "sources": [
+        "N10"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S801",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "The first Cold War lasted about forty-five years.",
+      "sources": [
+        "N11"
+      ],
+      "note": "The Energy Department uses 1945–1991 for its study."
+    },
+    {
+      "id": "S802",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "Kissinger advised presidents across half a century and died in November 2023 at the age of 100.",
+      "sources": [
+        "N12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S803",
+      "section": "The next forty years",
+      "status": "ARGUMENT",
+      "text": "Four administrations. One architect.",
+      "sources": [
+        "N14",
+        "P01",
+        "P04",
+        "D23",
+        "P11",
+        "P14",
+        "D21",
+        "R16",
+        "R19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S804",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "Obama · 2016 | Carter names Schmidt to chair the Pentagon’s Defense Innovation Board.",
+      "sources": [
+        "N14",
+        "P01"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S805",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "Trump · 2018–19 | Congress creates the AI commission; Schmidt chairs it.",
+      "sources": [
+        "N14",
+        "P04",
+        "D23"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S806",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "Biden · 2021 | The commission delivers its final report; Schmidt launches a private successor.",
+      "sources": [
+        "N14",
+        "P11",
+        "P14",
+        "N16"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S807",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "Trump · 2025–26 | Schmidt signs for Swift Beat in Ukraine; Perennial and SandboxAQ receive U.S. awards.",
+      "sources": [
+        "N14",
+        "D21",
+        "R16",
+        "R19"
+      ],
+      "note": "The administrations date events. Ukraine signed the drone memorandum, not the White House."
+    },
+    {
+      "id": "S808",
+      "section": "The next forty years",
+      "status": "ARGUMENT",
+      "text": "The faces in the White House change.",
+      "sources": [
+        "N14"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S809",
+      "section": "The next forty years",
+      "status": "ARGUMENT",
+      "text": "What an architect builds can stand long after he is gone.",
+      "sources": [
+        "P11",
+        "P14",
+        "N16"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S810",
+      "section": "The next forty years",
+      "status": "ARGUMENT",
+      "text": "You’ll pay for it in taxes, and your children will pay for it in risk.",
+      "sources": [
+        "P12",
+        "P14",
+        "K12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S811",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "My research on Japan’s Fifth Generation project traces an earlier moment when Americans turned a foreign research program into a reason to race.",
+      "sources": [
+        "G01",
+        "O03"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R801",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "1945–1991 / November 2023 · The Cold War and Kissinger’s lifetime — U.S. Department of Energy, Cold War History / David E. Sanger, Henry Kissinger Is Dead at 100; Shaped the Nation’s Cold War History",
+      "sources": [
+        "N11",
+        "N12"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R802",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "2016–2026 · Four administrations and their public records — Office of the Historian, U.S. House of Representatives, Presidents, Vice Presidents, and Coinciding Sessions of Congress / US Department of Defense, Pentagon to Establish Defense Innovation Advisory Board / National Security Commission on Artificial Intelligence, Initial report to Congress, July 2019 / National Security Commission on Artificial Intelligence, NSCAI Final Report: AI funding and weapons policy / Ministry of Defence of Ukraine, Ukraine and Swift Beat sign memorandum on scaling up production / US Department of Commerce, Department of Commerce Announces Definitive Agreement with SandboxAQ for a $500 Million CHIPS R&D Award / Adam Scher, JIATF-401 acquires advanced kinetic counter-drone system to enhance warfighter lethality",
+      "sources": [
+        "N14",
+        "P01",
+        "D23",
+        "P11",
+        "D21",
+        "R19",
+        "R16"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R803",
+      "section": "The next forty years",
+      "status": "FACT",
+      "text": "1980s / published 2002–2019 · The previous Cold War’s AI scare — Colin Garvey, Artificial Intelligence and Japan’s Fifth Generation: The Information Society, Neoliberalism, and Alternative Modernities / Alex Roland et al., Strategic Computing: DARPA and the Quest for Machine Intelligence, 1983–1993",
+      "sources": [
+        "G01",
+        "O03"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S812",
+      "section": "The next forty years",
+      "status": "GAP",
+      "text": "The public spending proposals set no end date for competition with China.",
+      "sources": [
+        "P11",
+        "P12",
+        "P14"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S901",
+      "section": "The view from below",
+      "status": "FACT",
+      "text": "In 2018 I sat across from someone who worked with the commission.",
+      "sources": [
+        "N15"
+      ],
+      "note": "Garvey’s personal recollection, dated by the author."
+    },
+    {
+      "id": "S902",
+      "section": "The view from below",
+      "status": "FACT",
+      "text": "I said ordinary people have no say over AI.",
+      "sources": [
+        "N15"
+      ],
+      "note": "Recollection of what the author said."
+    },
+    {
+      "id": "S903",
+      "section": "The view from below",
+      "status": "FACT",
+      "text": "The reply I remember was “But what about markets?”",
+      "sources": [
+        "N15"
+      ],
+      "note": "Quotation attributed to the author’s recollection. The other person remains anonymous.",
+      "link": {
+        "source": "N15",
+        "quote": "But what about markets?"
+      }
+    },
+    {
+      "id": "S904",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "That’s when I understood the gulf.",
+      "sources": [
+        "N15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S905",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Buying a product gives me a choice about what I buy.",
+      "sources": [
+        "N15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S906",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "It gives me no vote on whether to enter a Cold War.",
+      "sources": [
+        "N15",
+        "P04"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S907",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Kissinger died a hero in the seminar room.",
+      "sources": [
+        "N15",
+        "N12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S908",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Schmidt doesn’t have to.",
+      "sources": [
+        "N15",
+        "P14"
+      ],
+      "note": ""
+    },
+    {
+      "id": "R901",
+      "section": "The view from below",
+      "status": "FACT",
+      "text": "2018 / recalled December 2026 · The author’s recollection — Shunryu Garvey, The Next Kissinger: author’s recollections",
+      "sources": [
+        "N15"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "R902",
+      "section": "The view from below",
+      "status": "FACT",
+      "text": "November 2020 / undated civic guides · The withheld form and the routes to request records — National Security Commission on Artificial Intelligence, Eleventh production: index of redactions and withholdings / Office of Information Policy, How to Make a FOIA Request / USAGov, Find and contact elected officials / Shunryu Garvey, Zen at the Edge of the World",
+      "sources": [
+        "N04",
+        "N13",
+        "B06",
+        "B07"
+      ],
+      "note": "Bibliographic receipt. The displayed date dates the event or identifies the span of the grouped records."
+    },
+    {
+      "id": "S909",
+      "section": "The view from below",
+      "status": "GAP",
+      "text": "This archive contains no public transcript of that conversation.",
+      "sources": [
+        "N15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S910",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Ask your representatives to seek the release of Schmidt’s commission disclosure and require public financial disclosure from federal advisers.",
+      "sources": [
+        "N04",
+        "P18",
+        "B06"
+      ],
+      "note": ""
+    },
+    {
+      "id": "S813",
+      "section": "The next forty years",
+      "status": "ARGUMENT",
+      "text": "Here that means a new Cold War, with AI wired into weapons and two nuclear powers each taught that the other will never stop.",
+      "sources": [
+        "K12",
+        "P11",
+        "D21"
+      ],
+      "note": "Garvey’s interpretation."
+    },
+    {
+      "id": "S911",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "To the person across the table, the market could speak for the public.",
+      "sources": [
+        "N15"
+      ],
+      "note": "Garvey’s interpretation."
+    },
+    {
+      "id": "S912",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Learn his name.",
+      "sources": [
+        "N15",
+        "P14"
+      ],
+      "note": "Garvey’s interpretation."
+    },
+    {
+      "id": "S913",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Learn his moves.",
+      "sources": [
+        "N15",
+        "O18",
+        "P14"
+      ],
+      "note": "Garvey’s interpretation."
+    },
+    {
+      "id": "S914",
+      "section": "The view from below",
+      "status": "ARGUMENT",
+      "text": "Once we can see the whole board, we can pull the red carpet out from under the race itself.",
+      "sources": [
+        "N15",
+        "O18",
+        "P14"
+      ],
+      "note": "Garvey’s interpretation."
+    },
+    {
+      "id": "S700",
+      "section": "Legality is beside the point",
+      "text": "Legality is beside the point",
+      "status": "ARGUMENT",
+      "sources": [
+        "N10",
+        "P18",
+        "B01",
+        "P22"
+      ],
+      "note": "Garvey’s argument about the rules governing advice and financial interests."
     }
-  ]
+  ],
+  "prior_homepage_editions": [
+    {
+      "title": "Architect of Annihilation — company and advisory roles",
+      "claims": [
+        {
+          "id": "H01",
+          "section": "Opening",
+          "text": "Eric Schmidt chaired the federal AI commission. He also sat on a defense contractor’s board.",
+          "sources": [
+            "D23",
+            "P05",
+            "D19"
+          ],
+          "status": "Documented",
+          "note": "The two roles overlapped in 2019. The federal award identifies Rebellion Defense as the contractor in 2021."
+        },
+        {
+          "id": "H02",
+          "section": "Opening",
+          "text": "The billionaire who once ran Google urged Washington to invest in artificial intelligence to compete with China. He later chaired the commission that proposed how much to spend.",
+          "sources": [
+            "B03",
+            "O18",
+            "D23",
+            "P11"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H03",
+          "section": "Opening",
+          "text": "This is the moment where the government collectively with private industry needs to say these technologies are important.",
+          "sources": [
+            "O18"
+          ],
+          "status": "Documented",
+          "note": "One complete sentence from Schmidt’s November 1, 2017 CNAS remarks, immediately after his Sputnik example. The link opens the transcript."
+        },
+        {
+          "id": "H04",
+          "section": "Opening",
+          "text": "After invoking Sputnik, Schmidt said fear or a desire to lead could move the country to invest.",
+          "sources": [
+            "O18"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H05",
+          "section": "Opening",
+          "text": "In 2019 Schmidt chaired the federal AI commission and sat on the board of Rebellion Defense. In 2021 the Space Force awarded Rebellion a contract.",
+          "sources": [
+            "D23",
+            "P05",
+            "D19"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H06",
+          "section": "Photograph",
+          "text": "Eric Schmidt, left, with Defense Secretary Ash Carter at the Pentagon on March 14, 2016.",
+          "sources": [
+            "B05"
+          ],
+          "status": "Documented",
+          "note": "US Department of Defense photograph by Senior Master Sgt. Adrian Cadiz, via DVIDS. Public domain. Publisher’s unaltered 1000-pixel JPEG."
+        },
+        {
+          "id": "H07",
+          "section": "Who decided?",
+          "text": "Schmidt chaired the Pentagon’s Defense Innovation Board and the National Security Commission on Artificial Intelligence. Then he started a private policy group, the Special Competitive Studies Project. Nobody voted him into any of those roles.",
+          "sources": [
+            "P01",
+            "D23",
+            "P04",
+            "P14"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H08",
+          "section": "Who profited?",
+          "text": "Schmidt sat on the boards of Rebellion Defense and SandboxAQ. He backed Perennial Autonomy and signed for Swift Beat as CEO. What did he earn? These records tell us who got the public business. His personal return is unknown.",
+          "sources": [
+            "P05",
+            "D18",
+            "R18",
+            "D21",
+            "R19",
+            "D19",
+            "D22"
+          ],
+          "status": "Reported",
+          "note": "Documented roles and the limits of these records. The Perennial backing is identified in DefenseScoop’s reporting. The heading asks a question."
+        },
+        {
+          "id": "H09",
+          "section": "Who pays?",
+          "text": "The commission proposed $2 billion for non-defense AI research in fiscal 2022, rising to $32 billion in fiscal 2026. That adds up to $62 billion in tax dollars over five years. Congress would have to approve the spending.",
+          "sources": [
+            "P11",
+            "P12"
+          ],
+          "status": "Documented",
+          "note": "Appendix E, printed p. 733. Fiscal years 2022–2026: 2 + 4 + 8 + 16 + 32. One non-defense research line. All amounts are requests."
+        },
+        {
+          "id": "H10",
+          "section": "Who pays?",
+          "text": "We argue that everyone living with an arms race has a stake in who gets to set its pace.",
+          "sources": [
+            "O18",
+            "K12"
+          ],
+          "status": "Inference",
+          "note": ""
+        },
+        {
+          "id": "H11",
+          "section": "Rebellion Defense",
+          "text": "Rebellion’s founders named Schmidt as a backer and board member in 2019. The Space Force later picked the firm to help with operations reporting.",
+          "sources": [
+            "P05",
+            "D19"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H12",
+          "section": "Rebellion Defense",
+          "text": "Federal records list about $1.5 million committed under the contract, which began in July 2021.",
+          "sources": [
+            "D19"
+          ],
+          "status": "Documented",
+          "note": "USAspending.gov reports $1,499,988 in total obligations on FA701421C0027. The archive record also links to the Treasury data underlying the display."
+        },
+        {
+          "id": "H13",
+          "section": "Rebellion Defense",
+          "text": "The award record leaves open who influenced the selection and what Schmidt earned.",
+          "sources": [
+            "D19",
+            "P05"
+          ],
+          "status": "Documented",
+          "note": "Limit of the cited award and board records."
+        },
+        {
+          "id": "H14",
+          "section": "Perennial Autonomy",
+          "text": "The Army announced a $5.2 million agreement for counter-drone systems. DefenseScoop identified Schmidt as a backer of the company.",
+          "sources": [
+            "R16",
+            "R18"
+          ],
+          "status": "Reported",
+          "note": ""
+        },
+        {
+          "id": "H15",
+          "section": "Perennial Autonomy",
+          "text": "A separate three-year contract lets the Pentagon place orders up to a $500 million ceiling.",
+          "sources": [
+            "D22"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H16",
+          "section": "Perennial Autonomy",
+          "text": "Reaching that ceiling would take actual orders. The announcement gives no personal return for Schmidt.",
+          "sources": [
+            "D22",
+            "R18"
+          ],
+          "status": "Documented",
+          "note": "The ceiling is an ordering limit."
+        },
+        {
+          "id": "H17",
+          "section": "SandboxAQ",
+          "text": "SandboxAQ named Schmidt as an investor and board chair in 2022. Commerce announced a $500 million award to the company in 2026 for research on materials used to make chips.",
+          "sources": [
+            "D18",
+            "R19"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H18",
+          "section": "SandboxAQ",
+          "text": "The agreement gives the US government a minority stake in the company.",
+          "sources": [
+            "R19"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H19",
+          "section": "SandboxAQ",
+          "text": "The award announcement does not say how much Schmidt earned or how much money Commerce had paid out.",
+          "sources": [
+            "R19"
+          ],
+          "status": "Documented",
+          "note": "Award value, disbursements and shareholder returns are distinct."
+        },
+        {
+          "id": "H20",
+          "section": "Swift Beat",
+          "text": "Schmidt signed a drone-production agreement with Ukraine in July 2025 as Swift Beat’s chief executive. It covered both interceptor drones and strike drones.",
+          "sources": [
+            "D21"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H21",
+          "section": "Swift Beat",
+          "text": "Ukraine’s defense ministry said it would get the drones at production cost.",
+          "sources": [
+            "D21"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H22",
+          "section": "Swift Beat",
+          "text": "The agreement gives no total price, completed delivery count or profit figure.",
+          "sources": [
+            "D21"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H23",
+          "section": "The next Kissinger?",
+          "text": "Henry Kissinger and Schmidt co-wrote two books. Daniel Huttenlocher joined them on The Age of AI (2021). Craig Mundie joined them on Genesis, published in 2024 after Kissinger’s death.",
+          "sources": [
+            "K13",
+            "K14"
+          ],
+          "status": "Documented",
+          "note": "Genesis was published after Kissinger died. The dates refer to publication."
+        },
+        {
+          "id": "H24",
+          "section": "The next Kissinger?",
+          "text": "When Schmidt launched his own policy group, he named a 1956 Rockefeller project led by Kissinger as its model. Kissinger publicly backed the new group.",
+          "sources": [
+            "P14"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H25",
+          "section": "The next Kissinger?",
+          "text": "We argue that Schmidt took up a role Kissinger knew well. From outside elected office, he brought experts together to tell Washington how to compete with another great power.",
+          "sources": [
+            "P14",
+            "D23",
+            "K13"
+          ],
+          "status": "Inference",
+          "note": "An analogy about policy advice. It implies no succession in office or identity of views."
+        },
+        {
+          "id": "H26",
+          "section": "Left and right agree on a question",
+          "text": "Sen. Elizabeth Warren and the conservative Bull Moose Project both questioned what happens when the same people advise government and hold interests in the industry.",
+          "sources": [
+            "P18",
+            "B04",
+            "B03"
+          ],
+          "status": "Documented",
+          "note": "Agreement is limited to these two critics and this question."
+        },
+        {
+          "id": "H27",
+          "section": "Elizabeth Warren",
+          "text": "In 2022 Warren asked the defense secretary what Schmidt had disclosed, whether he had received ethics waivers and when he had stepped aside from decisions.",
+          "sources": [
+            "P18",
+            "B01"
+          ],
+          "status": "Documented",
+          "note": "A request for answers. Warren’s letter does not adjudicate a violation."
+        },
+        {
+          "id": "H28",
+          "section": "Bull Moose Project",
+          "text": "In 2023 the group mapped ties between Schmidt’s companies, private policy groups and government officials. It argued that this revolving door gave him too much influence. Fox News and TheBlaze covered the same report.",
+          "sources": [
+            "B04",
+            "B03",
+            "B02"
+          ],
+          "status": "Documented",
+          "note": "Documents what the group argued. The two stories do not independently prove its allegations."
+        },
+        {
+          "id": "H29",
+          "section": "His side, answered",
+          "text": "China set a goal of leading the world in AI by 2030. Schmidt cited that plan when he urged the US to act.",
+          "sources": [
+            "O17",
+            "O18"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H30",
+          "section": "His side, answered",
+          "text": "The strongest defense is that he saw a real threat and sincerely believed the country needed his expertise.",
+          "sources": [
+            "O17",
+            "O18",
+            "P14"
+          ],
+          "status": "Inference",
+          "note": "A fair reading of his stated rationale. Private motive cannot be established."
+        },
+        {
+          "id": "H31",
+          "section": "His side, answered",
+          "text": "CNBC reported that it found no indication Schmidt had broken ethics rules or the law while he chaired the commission.",
+          "sources": [
+            "B01",
+            "B03"
+          ],
+          "status": "Documented",
+          "note": "A statement about the reporting and that commission role. It is not a legal ruling."
+        },
+        {
+          "id": "H32",
+          "section": "His side, answered",
+          "text": "The Tech Transparency Project traced a Schmidt foundation’s 2019 investment of nearly $17 million through a fund linked to China’s Hillhouse Capital. WIRED found no evidence that Schmidt used his commission role to advance his own business goals.",
+          "sources": [
+            "P21",
+            "P22"
+          ],
+          "status": "Reported",
+          "note": "An indirect fund investment. This does not identify Schmidt as the buyer of a Chinese AI company."
+        },
+        {
+          "id": "H33",
+          "section": "His side, answered",
+          "text": "Our argument is about the rules. A system that lets one person advise on public spending and sit on a supplier’s board asks the public to take too much on trust.",
+          "sources": [
+            "P18",
+            "P05",
+            "D23"
+          ],
+          "status": "Inference",
+          "note": ""
+        },
+        {
+          "id": "H34",
+          "section": "The race was built",
+          "text": "We argue that people made choices that turned AI into a race for national power.",
+          "sources": [
+            "O18",
+            "P14",
+            "G01"
+          ],
+          "status": "Inference",
+          "note": ""
+        },
+        {
+          "id": "H35",
+          "section": "The race was built",
+          "text": "My research on Japan’s Fifth Generation project traces how an invitation to share computer research became a reason for Americans to compete.",
+          "sources": [
+            "G01"
+          ],
+          "status": "Documented",
+          "note": ""
+        },
+        {
+          "id": "H36",
+          "section": "The race was built",
+          "text": "At a summit in China, Schmidt urged Chinese firms to use Google’s AI software. Months later he pointed to the Chinese researchers who attended as a reason for Washington to act.",
+          "sources": [
+            "K05",
+            "O15",
+            "O18"
+          ],
+          "status": "Documented",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "reader_edition": {
+    "title": "The Next Kissinger",
+    "author": "Shunryu Garvey",
+    "beats": [
+      {
+        "number": 1,
+        "title": "Two Kissingers",
+        "slug": "two-kissingers",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S101",
+              "S102",
+              "S103"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S104",
+              "S105",
+              "S106"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S107"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S108",
+              "S109",
+              "S110"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R101",
+            "date": "March 1969 – August 1973",
+            "label": "The order and its aftermath",
+            "sources": [
+              "N01",
+              "N02"
+            ]
+          },
+          {
+            "id": "R102",
+            "date": "2019 / 2026",
+            "label": "The commission and the author’s recollection",
+            "sources": [
+              "D23",
+              "N15"
+            ]
+          }
+        ],
+        "gaps": []
+      },
+      {
+        "number": 2,
+        "title": "What they let you see",
+        "slug": "what-they-let-you-see",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S201",
+              "S202"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "redaction",
+            "lines": [
+              "S203",
+              "S204"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S205",
+              "S206"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S207"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R201",
+            "date": "November 30, 2020 / April 1, 2022",
+            "label": "The withholding index and the requester’s account",
+            "sources": [
+              "N04",
+              "N03"
+            ]
+          },
+          {
+            "id": "R202",
+            "date": "2008",
+            "label": "The study of ignorance",
+            "sources": [
+              "N05"
+            ]
+          }
+        ],
+        "gaps": [
+          "S208"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "The loop",
+        "slug": "the-loop",
+        "blocks": [
+          {
+            "kind": "scene",
+            "lines": [
+              "S301",
+              "S302",
+              "S303"
+            ],
+            "label": "March 2016 · Seoul and the Pentagon"
+          },
+          {
+            "kind": "scene",
+            "lines": [
+              "S304",
+              "S305",
+              "S306",
+              "S307",
+              "S308"
+            ],
+            "label": "May 2017 · Wuzhen"
+          },
+          {
+            "kind": "scene",
+            "lines": [
+              "S309",
+              "S310",
+              "S318"
+            ],
+            "label": "November 2017 · Washington"
+          },
+          {
+            "kind": "quote",
+            "lines": [
+              "S311"
+            ],
+            "label": "Eric Schmidt on mobilizing through fear or leadership"
+          },
+          {
+            "kind": "exchange",
+            "lines": [
+              "S312",
+              "S313"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S314",
+              "S315",
+              "S316"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R301",
+            "date": "March 2016",
+            "label": "The Seoul match and the Pentagon appointment",
+            "sources": [
+              "O12",
+              "P01",
+              "B05"
+            ]
+          },
+          {
+            "id": "R302",
+            "date": "May 2017 / later accounts",
+            "label": "The summit and the software pitch",
+            "sources": [
+              "O15",
+              "O16",
+              "K05",
+              "O20",
+              "N06"
+            ]
+          },
+          {
+            "id": "R303",
+            "date": "July / November 2017",
+            "label": "Beijing’s plan and Schmidt’s Washington speech",
+            "sources": [
+              "O17",
+              "O18"
+            ]
+          }
+        ],
+        "gaps": [
+          "S317"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "The machine",
+        "slug": "the-machine",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S401",
+              "S402",
+              "S403",
+              "S404"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prediction",
+            "lines": [
+              "S405",
+              "S406",
+              "S407"
+            ],
+            "label": "A prediction and a board seat"
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S408",
+              "S409",
+              "S410",
+              "S411"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S412"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S413"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R401",
+            "date": "2017–2021",
+            "label": "The board, the commission and the budget",
+            "sources": [
+              "N07",
+              "P04",
+              "D23",
+              "P11",
+              "P12"
+            ]
+          },
+          {
+            "id": "R402",
+            "date": "2017–2021",
+            "label": "Prediction, board interview and award",
+            "sources": [
+              "O18",
+              "P05",
+              "D19"
+            ]
+          },
+          {
+            "id": "R403",
+            "date": "2021–2024",
+            "label": "The private project and the two books",
+            "sources": [
+              "P14",
+              "N16",
+              "K13",
+              "K14"
+            ]
+          }
+        ],
+        "gaps": [
+          "S414"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "The money",
+        "slug": "the-money",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S501",
+              "S502"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S503",
+              "S504",
+              "S505"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "ledger",
+            "lines": [
+              "L501",
+              "L502",
+              "L503",
+              "L504",
+              "L505"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S506"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R501",
+            "date": "2019–2026",
+            "label": "Federal award records and company roles",
+            "sources": [
+              "D19",
+              "P05",
+              "D18",
+              "R19"
+            ]
+          },
+          {
+            "id": "R502",
+            "date": "January / May 2026",
+            "label": "The Army agreement and the Pentagon ceiling",
+            "sources": [
+              "R16",
+              "D22",
+              "R18"
+            ]
+          },
+          {
+            "id": "R503",
+            "date": "July 3, 2025",
+            "label": "The Ukrainian production memorandum",
+            "sources": [
+              "D21"
+            ]
+          }
+        ],
+        "gaps": [
+          "S507",
+          "S508"
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Both sides of the table",
+        "slug": "both-sides",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S601",
+              "S602"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "split",
+            "lines": [
+              "S603",
+              "S604",
+              "S605"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S606"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R601",
+            "date": "1982 / published 2018–2022",
+            "label": "Kissinger’s business and its client list",
+            "sources": [
+              "N08",
+              "N09"
+            ]
+          },
+          {
+            "id": "R602",
+            "date": "November 2017",
+            "label": "Schmidt’s public assessment",
+            "sources": [
+              "O18"
+            ]
+          },
+          {
+            "id": "R603",
+            "date": "2019 records / April 2024 reporting",
+            "label": "The email request and foundation investment",
+            "sources": [
+              "P22",
+              "P21"
+            ]
+          }
+        ],
+        "gaps": [
+          "S607",
+          "S608"
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Legality is beside the point",
+        "slug": "legality",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S701",
+              "S702"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "memcon",
+            "lines": [
+              "S703",
+              "S704"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S705",
+              "S706"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S707"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "defense",
+            "lines": [
+              "S708",
+              "S709",
+              "S710"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R701",
+            "date": "March 10, 1975",
+            "label": "The declassified memorandum, page 10",
+            "sources": [
+              "N10"
+            ]
+          },
+          {
+            "id": "R702",
+            "date": "December 2022 / June 2023",
+            "label": "The Senate letter and the Bull Moose report",
+            "sources": [
+              "P18",
+              "B04",
+              "B02",
+              "B03"
+            ]
+          },
+          {
+            "id": "R703",
+            "date": "December 2022 / April 2024",
+            "label": "What the reporting found",
+            "sources": [
+              "B01",
+              "P22"
+            ]
+          }
+        ],
+        "gaps": [
+          "S711"
+        ]
+      },
+      {
+        "number": 8,
+        "title": "The next forty years",
+        "slug": "next-forty-years",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S801",
+              "S802"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "terms",
+            "lines": [
+              "S803",
+              "S804",
+              "S805",
+              "S806",
+              "S807"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S808",
+              "S809",
+              "S813"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S810"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "history",
+            "lines": [
+              "S811"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R801",
+            "date": "1945–1991 / November 2023",
+            "label": "The Cold War and Kissinger’s lifetime",
+            "sources": [
+              "N11",
+              "N12"
+            ]
+          },
+          {
+            "id": "R802",
+            "date": "2016–2026",
+            "label": "Four administrations and their public records",
+            "sources": [
+              "N14",
+              "P01",
+              "D23",
+              "P11",
+              "D21",
+              "R19",
+              "R16"
+            ]
+          },
+          {
+            "id": "R803",
+            "date": "1980s / published 2002–2019",
+            "label": "The previous Cold War’s AI scare",
+            "sources": [
+              "G01",
+              "O03"
+            ]
+          }
+        ],
+        "gaps": [
+          "S812"
+        ]
+      },
+      {
+        "number": 9,
+        "title": "The view from below",
+        "slug": "view-from-below",
+        "blocks": [
+          {
+            "kind": "prose",
+            "lines": [
+              "S901",
+              "S902",
+              "S903"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "prose",
+            "lines": [
+              "S904",
+              "S905",
+              "S906",
+              "S911"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "pull",
+            "lines": [
+              "S907",
+              "S908"
+            ],
+            "label": ""
+          },
+          {
+            "kind": "action",
+            "lines": [
+              "S910",
+              "S912",
+              "S913",
+              "S914"
+            ],
+            "label": ""
+          }
+        ],
+        "receipts": [
+          {
+            "id": "R901",
+            "date": "2018 / recalled December 2026",
+            "label": "The author’s recollection",
+            "sources": [
+              "N15"
+            ]
+          },
+          {
+            "id": "R902",
+            "date": "November 2020 / undated civic guides",
+            "label": "The withheld form and the routes to request records",
+            "sources": [
+              "N04",
+              "N13",
+              "B06",
+              "B07"
+            ]
+          }
+        ],
+        "gaps": [
+          "S909"
+        ]
+      }
+    ],
+    "verified_date": "2026-12-03"
+  }
 }

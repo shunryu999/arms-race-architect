@@ -27,3 +27,5 @@
 .pivot-event { scroll-margin-top: 75px; border-top: 3px solid var(--accent); }
 .pivot-event .event-date { color: var(--accent); }
 .event-reading { font-size: 14px; }
+
+.archive-citations{font-size:13px;color:var(--muted);margin:8px 0}.archive-citations summary{width:fit-content}.archive-citations .cites{display:grid;gap:6px}.archive-citations .cite{text-align:left;white-space:normal;max-width:100%;overflow-wrap:anywhere}.archive-citations cite{font-style:normal}#claims,#japan{scroll-margin-top:85px}.reading-sources a, .small a{overflow-wrap:anywhere}

@@ -30,7 +30,8 @@ window.ARCHIVE = {
         "public-funding"
       ],
       "evidence_group": "O01",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Information Processing Society of Japan"
     },
     {
       "id": "O02",
@@ -62,7 +63,8 @@ window.ARCHIVE = {
       ],
       "citation_locations": "Creative Computing 10(8), August 1984, p.103; archived text paragraphs beginning 'In October 1981' and 'We have resisted'.",
       "evidence_group": "O02",
-      "locator": "Creative Computing 10(8), August 1984, p.103; archived text paragraphs beginning 'In October 1981' and 'We have resisted'."
+      "locator": "Creative Computing 10(8), August 1984, p.103; archived text paragraphs beginning 'In October 1981' and 'We have resisted'.",
+      "lead_author": "Edward Feigenbaum et al."
     },
     {
       "id": "O03",
@@ -99,7 +101,8 @@ window.ARCHIVE = {
         "https://gwern.net/doc/cs/hardware/2002-roland-strategiccomputing-darpaandthequestformachineintelligence19831993.pdf"
       ],
       "evidence_group": "O03",
-      "locator": "Printed p.93 (PDF index 121) for Cooper quotation; printed pp.196–209 for company contracts; publisher description for total program spending."
+      "locator": "Printed p.93 (PDF index 121) for Cooper quotation; printed pp.196–209 for company contracts; publisher description for total program spending.",
+      "lead_author": "Alex Roland et al."
     },
     {
       "id": "O04",
@@ -126,7 +129,8 @@ window.ARCHIVE = {
         "chronology"
       ],
       "evidence_group": "O04",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Google"
     },
     {
       "id": "O05",
@@ -155,7 +159,8 @@ window.ARCHIVE = {
         "counterevidence"
       ],
       "evidence_group": "O05",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Andrew McLaughlin"
     },
     {
       "id": "O06",
@@ -183,7 +188,8 @@ window.ARCHIVE = {
         "alternative-explanation"
       ],
       "evidence_group": "O06",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "David Drummond"
     },
     {
       "id": "O07",
@@ -212,7 +218,8 @@ window.ARCHIVE = {
         "correction"
       ],
       "evidence_group": "O07",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "O08",
@@ -239,7 +246,8 @@ window.ARCHIVE = {
       ],
       "source_word_limit": 25,
       "evidence_group": "O08",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Dominic Rushe"
     },
     {
       "id": "O09",
@@ -266,7 +274,8 @@ window.ARCHIVE = {
       ],
       "source_word_limit": 25,
       "evidence_group": "O09",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "TechCrunch"
     },
     {
       "id": "O10",
@@ -299,7 +308,8 @@ window.ARCHIVE = {
         "https://digichina.stanford.edu/work/state-council-guiding-opinions-concerning-vigorously-moving-forward-the-internet-plus-plan/"
       ],
       "evidence_group": "O10",
-      "locator": "Section (十一), Internet Plus Artificial Intelligence."
+      "locator": "Section (十一), Internet Plus Artificial Intelligence.",
+      "lead_author": "State Council of China"
     },
     {
       "id": "O11",
@@ -331,7 +341,8 @@ window.ARCHIVE = {
       ],
       "citation_locations": "Nature 529, 484–489; Contributions section; DOI 10.1038/nature16961.",
       "evidence_group": "O11",
-      "locator": "Nature 529, 484–489; Contributions section; DOI 10.1038/nature16961."
+      "locator": "Nature 529, 484–489; Contributions section; DOI 10.1038/nature16961.",
+      "lead_author": "David Silver et al."
     },
     {
       "id": "O12",
@@ -360,7 +371,8 @@ window.ARCHIVE = {
         "Seoul"
       ],
       "evidence_group": "O12",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Demis Hassabis"
     },
     {
       "id": "O13",
@@ -388,7 +400,8 @@ window.ARCHIVE = {
         "public-promotion"
       ],
       "evidence_group": "O13",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "DongA Science"
     },
     {
       "id": "O14",
@@ -422,7 +435,8 @@ window.ARCHIVE = {
         "https://theory.people.com.cn/n1/2016/0815/c40531-28636710.html"
       ],
       "evidence_group": "O14",
-      "locator": "Paragraph beginning 紧贴联合作战指挥需要; originally Qiushi 2016 issue 16, August 15."
+      "locator": "Paragraph beginning 紧贴联合作战指挥需要; originally Qiushi 2016 issue 16, August 15.",
+      "lead_author": "Central Military Commission Joint Staff Department"
     },
     {
       "id": "O15",
@@ -453,7 +467,8 @@ window.ARCHIVE = {
         "political-deployment"
       ],
       "evidence_group": "O15",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Demis Hassabis"
     },
     {
       "id": "O16",
@@ -482,7 +497,8 @@ window.ARCHIVE = {
         "stated-purpose"
       ],
       "evidence_group": "O16",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Demis Hassabis et al."
     },
     {
       "id": "O17",
@@ -514,7 +530,8 @@ window.ARCHIVE = {
         "https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm"
       ],
       "evidence_group": "O17",
-      "locator": "State Council document 国发〔2017〕35号; issue date July 8, publication July 20."
+      "locator": "State Council document 国发〔2017〕35号; issue date July 8, publication July 20.",
+      "lead_author": "State Council of China"
     },
     {
       "id": "O18",
@@ -551,7 +568,8 @@ window.ARCHIVE = {
         "https://s3.us-east-1.amazonaws.com/files.cnas.org/hero/documents/CNAS-Eric-Schmidt-remarks-at-AI-Summit-11.1.17.pdf"
       ],
       "evidence_group": "CNAS-2017-11-01",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "O19",
@@ -584,7 +602,8 @@ window.ARCHIVE = {
         "https://www.gfmreview.com/technology/ex-google-boss-defends-multiple-controversies"
       ],
       "evidence_group": "O19",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Emily Maitlis"
     },
     {
       "id": "O20",
@@ -618,7 +637,8 @@ window.ARCHIVE = {
         "overlapping-purposes"
       ],
       "evidence_group": "O20",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Cade Metz"
     },
     {
       "id": "O21",
@@ -653,7 +673,8 @@ window.ARCHIVE = {
         "https://www.cambridge.org/core/journals/cambridge-forum-on-technology-and-global-affairs/article/artificial-intelligences-hybrid-publicprivate-sensemakers-the-geopolitical-race-case/7E2A9E7E51FDEF9208EEA81BB3405DDA"
       ],
       "evidence_group": "O21",
-      "locator": "Sections 1, 3.1, 3.3, 3.4; Cambridge Forum on Technology and Global Affairs 1 (2026), e1."
+      "locator": "Sections 1, 3.1, 3.3, 3.4; Cambridge Forum on Technology and Global Affairs 1 (2026), e1.",
+      "lead_author": "Elisabeth Siegel"
     },
     {
       "id": "O22",
@@ -684,7 +705,8 @@ window.ARCHIVE = {
       ],
       "citation_locations": "CHM X3897.2007; printed pp.77–81, including Japan discussion and DARPA submarine example.",
       "evidence_group": "O22",
-      "locator": "CHM X3897.2007; printed pp.77–81, including Japan discussion and DARPA submarine example."
+      "locator": "CHM X3897.2007; printed pp.77–81, including Japan discussion and DARPA submarine example.",
+      "lead_author": "Edward Feigenbaum, interviewed by Donald Knuth"
     },
     {
       "id": "O23",
@@ -718,7 +740,8 @@ window.ARCHIVE = {
       ],
       "citation_locations": "Transcript passage following caption describing Schmidt as the key AI-forum speaker.",
       "evidence_group": "O23",
-      "locator": "Transcript passage following caption describing Schmidt as the key AI-forum speaker."
+      "locator": "Transcript passage following caption describing Schmidt as the key AI-forum speaker.",
+      "lead_author": "Bill Birtles"
     },
     {
       "id": "P01",
@@ -745,7 +768,11 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P01",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "US Department of Defense",
+      "alternate_urls": [
+        "https://www.dodmantech.mil/News/News-Display/Article/684366/pentagon-to-establish-defense-innovation-advisory-board/"
+      ]
     },
     {
       "id": "P02",
@@ -777,7 +804,8 @@ window.ARCHIVE = {
       "publication_page_url": "https://www.cnas.org/publications/transcript/eric-schmidt-keynote-address-at-the-center-for-a-new-american-security-artificial-intelligence-and-global-security-summit",
       "date_note": "Summit remarks occurred November 1, 2017; CNAS published the transcript page November 13, 2017.",
       "evidence_group": "CNAS-2017-11-01",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "P03",
@@ -803,7 +831,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P03",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Innovation Endeavors"
     },
     {
       "id": "P04",
@@ -830,7 +859,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P04",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "US Congress"
     },
     {
       "id": "P05",
@@ -861,7 +891,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P05",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Patrick Tucker"
     },
     {
       "id": "P06",
@@ -890,7 +921,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P06",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "National Security Commission on Artificial Intelligence"
     },
     {
       "id": "P07",
@@ -916,7 +948,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P07",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "US District Court for the District of Columbia"
     },
     {
       "id": "P08",
@@ -945,7 +978,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P08",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt et al."
     },
     {
       "id": "P09",
@@ -972,7 +1006,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P09",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "U.S. Department of Defense"
     },
     {
       "id": "P10",
@@ -999,7 +1034,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P10",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "The American Prospect"
     },
     {
       "id": "P11",
@@ -1029,7 +1065,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "locator": "Local report: printed pp. 7–13 (PDF 9–15), 68 (PDF 70), 97–98 (PDF 99–100), 162 (PDF 164), 733 (PDF 735). Relevant sections inspected; funding table visually checked.",
-      "evidence_group": "NSCAI-FINAL-2021"
+      "evidence_group": "NSCAI-FINAL-2021",
+      "lead_author": "National Security Commission on Artificial Intelligence"
     },
     {
       "id": "P12",
@@ -1058,7 +1095,11 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "NSCAI-FINAL-2021",
-      "locator": "See source and branch research notes"
+      "locator": "Appendix E, printed p. 733, PDF page 735, chapter 11 row 1. The archived report gives the five yearly non-defense research requests.",
+      "lead_author": "National Security Commission on Artificial Intelligence",
+      "alternate_urls": [
+        "https://gwern.net/doc/ai/2021-nationalsecuritycommissiononai-finalreport.pdf#page=735"
+      ]
     },
     {
       "id": "P13",
@@ -1089,7 +1130,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P13",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Billy Mitchell"
     },
     {
       "id": "P14",
@@ -1120,7 +1162,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P14",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Special Competitive Studies Project"
     },
     {
       "id": "P15",
@@ -1150,7 +1193,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P15",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "POLITICO"
     },
     {
       "id": "P16",
@@ -1177,7 +1221,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P16",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Senate Armed Services Committee"
     },
     {
       "id": "P17",
@@ -1203,7 +1248,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P17",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eamon Javers"
     },
     {
       "id": "P18",
@@ -1232,7 +1278,11 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "WARREN-2022-12-13",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Elizabeth Warren",
+      "alternate_urls": [
+        "https://www.warren.senate.gov/imo/media/doc/2022.12.13%20Letter%20to%20Austin%20on%20Eric%20Schmidt%27s%20defense%20advisory%20board%20conflicts%20of%20interest.pdf"
+      ]
     },
     {
       "id": "P19",
@@ -1262,7 +1312,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P19",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "P20",
@@ -1289,7 +1340,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P20",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "David Jeans et al."
     },
     {
       "id": "P21",
@@ -1318,7 +1370,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P21",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Tech Transparency Project"
     },
     {
       "id": "P22",
@@ -1345,7 +1398,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "P22",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Will Knight"
     },
     {
       "id": "R01",
@@ -1371,7 +1425,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R01",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Special Competitive Studies Project"
     },
     {
       "id": "R02",
@@ -1400,7 +1455,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "WARREN-2022-12-13",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Elizabeth Warren"
     },
     {
       "id": "R03",
@@ -1428,7 +1484,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R03",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "R04",
@@ -1456,7 +1513,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R04",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "SandboxAQ"
     },
     {
       "id": "R05",
@@ -1483,7 +1541,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R05",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Istari Digital / Airframer"
     },
     {
       "id": "R06",
@@ -1509,7 +1568,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R06",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "AIN.Capital"
     },
     {
       "id": "R07",
@@ -1537,7 +1597,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R07",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Sarah Emerson et al."
     },
     {
       "id": "R09",
@@ -1563,7 +1624,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R09",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt et al."
     },
     {
       "id": "R10",
@@ -1590,7 +1652,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R10",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Dan Hendrycks et al."
     },
     {
       "id": "R11",
@@ -1615,7 +1678,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R11",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Relativity Space"
     },
     {
       "id": "R12",
@@ -1641,7 +1705,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R12",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Ars Technica"
     },
     {
       "id": "R13",
@@ -1669,7 +1734,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "SWIFT-MEMO-2025",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Office of the President of Ukraine"
     },
     {
       "id": "R14",
@@ -1695,7 +1761,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R14",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt et al."
     },
     {
       "id": "R15",
@@ -1721,7 +1788,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R15",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "R16",
@@ -1748,7 +1816,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R16",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Adam Scher"
     },
     {
       "id": "R17",
@@ -1777,7 +1846,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "PERENNIAL-IDIQ-2026",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Joint Interagency Task Force 401 Public Affairs"
     },
     {
       "id": "R18",
@@ -1805,7 +1875,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R18",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Drew F. Lawrence"
     },
     {
       "id": "R19",
@@ -1833,7 +1904,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "SANDBOX-AWARD-2026",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "US Department of Commerce"
     },
     {
       "id": "R20",
@@ -1863,7 +1935,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "SANDBOX-AWARD-2026",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "SandboxAQ"
     },
     {
       "id": "R21",
@@ -1894,7 +1967,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R21",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Eric Schmidt"
     },
     {
       "id": "R22",
@@ -1923,7 +1997,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R22",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "US House Committee on Energy and Commerce"
     },
     {
       "id": "R23",
@@ -1952,7 +2027,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R23",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Nathan Gardels, interviewing Eric Schmidt"
     },
     {
       "id": "R24",
@@ -1979,7 +2055,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R24",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Jonathan Haidt et al."
     },
     {
       "id": "R25",
@@ -2008,7 +2085,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R25",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Blackstone"
     },
     {
       "id": "R26",
@@ -2036,7 +2114,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R26",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "We Must Act Now signatories"
     },
     {
       "id": "R27",
@@ -2062,7 +2141,8 @@ window.ARCHIVE = {
       ],
       "accessed_date": "2026-10-06",
       "evidence_group": "R27",
-      "locator": "See source and branch research notes"
+      "locator": "See source and branch research notes",
+      "lead_author": "Stanford Digital Economy Lab"
     },
     {
       "id": "X01",
@@ -2087,7 +2167,8 @@ window.ARCHIVE = {
         "counterevidence",
         "China"
       ],
-      "evidence_group": "X01"
+      "evidence_group": "X01",
+      "lead_author": "Georgetown CSET"
     },
     {
       "id": "X02",
@@ -2109,7 +2190,8 @@ window.ARCHIVE = {
       "tags": [
         "design"
       ],
-      "evidence_group": "X02"
+      "evidence_group": "X02",
+      "lead_author": "Edward Tufte"
     },
     {
       "id": "X03",
@@ -2131,7 +2213,8 @@ window.ARCHIVE = {
       "tags": [
         "design"
       ],
-      "evidence_group": "X03"
+      "evidence_group": "X03",
+      "lead_author": "Edward Tufte"
     },
     {
       "id": "X04",
@@ -2155,7 +2238,8 @@ window.ARCHIVE = {
         "corporate-role",
         "disclosure"
       ],
-      "evidence_group": "X04"
+      "evidence_group": "X04",
+      "lead_author": "Alphabet Inc."
     },
     {
       "id": "G01",
@@ -2194,7 +2278,8 @@ window.ARCHIVE = {
         "comparative-history",
         "user-supplied-scholarship"
       ],
-      "evidence_group": "G01"
+      "evidence_group": "G01",
+      "lead_author": "Colin Garvey"
     },
     {
       "id": "C01",
@@ -2231,7 +2316,8 @@ window.ARCHIVE = {
         "https://www.defense.gov/News/News-Stories/Article/Article/965196/defense-innovation-board-makes-interim-recommendations/"
       ],
       "date_note": "Initial public proposal: October 5, 2016, documented in the linked DoD announcement. The preserved recommendation PDF is a later expanded text with no visible publication date.",
-      "evidence_group": "C01"
+      "evidence_group": "C01",
+      "lead_author": "Defense Innovation Board"
     },
     {
       "id": "C02",
@@ -2262,7 +2348,8 @@ window.ARCHIVE = {
         "competition",
         "public-private-network"
       ],
-      "evidence_group": "C02"
+      "evidence_group": "C02",
+      "lead_author": "Jake Sullivan"
     },
     {
       "id": "C03",
@@ -2292,7 +2379,8 @@ window.ARCHIVE = {
         "semiconductors",
         "2022"
       ],
-      "evidence_group": "C03"
+      "evidence_group": "C03",
+      "lead_author": "Bureau of Industry and Security"
     },
     {
       "id": "C04",
@@ -2322,7 +2410,8 @@ window.ARCHIVE = {
         "2025",
         "AI-action-plan"
       ],
-      "evidence_group": "C04"
+      "evidence_group": "C04",
+      "lead_author": "Special Competitive Studies Project"
     },
     {
       "id": "D01",
@@ -2341,7 +2430,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D01"
+      "evidence_group": "D01",
+      "lead_author": "Robin Li"
     },
     {
       "id": "D02",
@@ -2360,7 +2450,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D02"
+      "evidence_group": "D02",
+      "lead_author": "Ministry of Science and Technology of China"
     },
     {
       "id": "D03",
@@ -2379,7 +2470,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D03"
+      "evidence_group": "D03",
+      "lead_author": "Wu Fei"
     },
     {
       "id": "D04",
@@ -2398,7 +2490,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D04"
+      "evidence_group": "D04",
+      "lead_author": "Pan Yunhe"
     },
     {
       "id": "D05",
@@ -2417,7 +2510,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D05"
+      "evidence_group": "D05",
+      "lead_author": "AI Business"
     },
     {
       "id": "D06",
@@ -2436,7 +2530,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D06"
+      "evidence_group": "D06",
+      "lead_author": "Xinhua via China News Service"
     },
     {
       "id": "D07",
@@ -2455,7 +2550,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D07"
+      "evidence_group": "D07",
+      "lead_author": "China Ministry of Science and Technology"
     },
     {
       "id": "D08",
@@ -2474,7 +2570,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D08"
+      "evidence_group": "D08",
+      "lead_author": "Ministry of Science, ICT and Future Planning of South Korea"
     },
     {
       "id": "D09",
@@ -2493,7 +2590,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D09"
+      "evidence_group": "D09",
+      "lead_author": "Republic of Korea Policy Briefing"
     },
     {
       "id": "D10",
@@ -2512,7 +2610,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D10"
+      "evidence_group": "D10",
+      "lead_author": "Kim, KwangTae"
     },
     {
       "id": "D11",
@@ -2531,7 +2630,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D11"
+      "evidence_group": "D11",
+      "lead_author": "김지선"
     },
     {
       "id": "D12",
@@ -2550,7 +2650,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D12"
+      "evidence_group": "D12",
+      "lead_author": "Dwango"
     },
     {
       "id": "D13",
@@ -2569,7 +2670,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D13"
+      "evidence_group": "D13",
+      "lead_author": "Shigeru Nagasawa"
     },
     {
       "id": "D14",
@@ -2588,7 +2690,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D14"
+      "evidence_group": "D14",
+      "lead_author": "US Senate Armed Services Committee"
     },
     {
       "id": "D15",
@@ -2607,7 +2710,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D15"
+      "evidence_group": "D15",
+      "lead_author": "Robert Work"
     },
     {
       "id": "D16",
@@ -2626,7 +2730,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D16"
+      "evidence_group": "D16",
+      "lead_author": "Ash Carter"
     },
     {
       "id": "D17",
@@ -2645,7 +2750,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D17"
+      "evidence_group": "D17",
+      "lead_author": "Sina Sports"
     },
     {
       "id": "D18",
@@ -2664,7 +2770,8 @@ window.ARCHIVE = {
       "tags": [
         "Company interests"
       ],
-      "evidence_group": "D18"
+      "evidence_group": "D18",
+      "lead_author": "SandboxAQ"
     },
     {
       "id": "D19",
@@ -2683,7 +2790,11 @@ window.ARCHIVE = {
       "tags": [
         "Company interests"
       ],
-      "evidence_group": "FA701421C0027"
+      "evidence_group": "FA701421C0027",
+      "lead_author": "US Department of the Treasury",
+      "alternate_urls": [
+        "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA701421C0027_9700_-NONE-_-NONE-/"
+      ]
     },
     {
       "id": "D20",
@@ -2702,7 +2813,8 @@ window.ARCHIVE = {
       "tags": [
         "Company interests"
       ],
-      "evidence_group": "FA701421C0027"
+      "evidence_group": "FA701421C0027",
+      "lead_author": "GovTribe"
     },
     {
       "id": "D21",
@@ -2721,7 +2833,8 @@ window.ARCHIVE = {
       "tags": [
         "Company interests"
       ],
-      "evidence_group": "SWIFT-MEMO-2025"
+      "evidence_group": "SWIFT-MEMO-2025",
+      "lead_author": "Ministry of Defence of Ukraine"
     },
     {
       "id": "D22",
@@ -2740,7 +2853,8 @@ window.ARCHIVE = {
       "tags": [
         "Company interests"
       ],
-      "evidence_group": "PERENNIAL-IDIQ-2026"
+      "evidence_group": "PERENNIAL-IDIQ-2026",
+      "lead_author": "Roger Wicker"
     },
     {
       "id": "D23",
@@ -2759,7 +2873,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D23"
+      "evidence_group": "D23",
+      "lead_author": "National Security Commission on Artificial Intelligence"
     },
     {
       "id": "D24",
@@ -2778,7 +2893,8 @@ window.ARCHIVE = {
       "tags": [
         "AlphaGo decisions"
       ],
-      "evidence_group": "D24"
+      "evidence_group": "D24",
+      "lead_author": "Chinese Academy of Engineering"
     },
     {
       "id": "K01",
@@ -2797,7 +2913,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K01"
+      "evidence_group": "K01",
+      "lead_author": "Robert Work et al."
     },
     {
       "id": "K02",
@@ -2816,7 +2933,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K02"
+      "evidence_group": "K02",
+      "lead_author": "Gian Gentile et al."
     },
     {
       "id": "K03",
@@ -2835,7 +2953,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K03"
+      "evidence_group": "K03",
+      "lead_author": "Ash Carter"
     },
     {
       "id": "K04",
@@ -2854,7 +2973,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K04"
+      "evidence_group": "K04",
+      "lead_author": "Robert Work"
     },
     {
       "id": "K05",
@@ -2873,7 +2993,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K05"
+      "evidence_group": "K05",
+      "lead_author": "Cade Metz"
     },
     {
       "id": "K06",
@@ -2892,7 +3013,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K06"
+      "evidence_group": "K06",
+      "lead_author": "Google China"
     },
     {
       "id": "K07",
@@ -2911,7 +3033,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K07"
+      "evidence_group": "K07",
+      "lead_author": "David Silver et al."
     },
     {
       "id": "K08",
@@ -2930,7 +3053,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K08"
+      "evidence_group": "K08",
+      "lead_author": "Henry Kissinger"
     },
     {
       "id": "K09",
@@ -2949,7 +3073,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K09"
+      "evidence_group": "K09",
+      "lead_author": "Belinda Luscombe"
     },
     {
       "id": "K10",
@@ -2968,7 +3093,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K10"
+      "evidence_group": "K10",
+      "lead_author": "Mark Sullivan"
     },
     {
       "id": "K11",
@@ -2987,7 +3113,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K11"
+      "evidence_group": "K11",
+      "lead_author": "Henry Kissinger et al."
     },
     {
       "id": "K12",
@@ -3006,7 +3133,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K12"
+      "evidence_group": "K12",
+      "lead_author": "Henry Kissinger et al."
     },
     {
       "id": "K13",
@@ -3025,7 +3153,8 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K13"
+      "evidence_group": "K13",
+      "lead_author": "Henry Kissinger et al."
     },
     {
       "id": "K14",
@@ -3044,7 +3173,158 @@ window.ARCHIVE = {
         "US policy",
         "AlphaGo and escalation"
       ],
-      "evidence_group": "K14"
+      "evidence_group": "K14",
+      "lead_author": "Henry Kissinger et al."
+    },
+    {
+      "id": "B01",
+      "title": "Sen. Warren presses Defense Secretary about ex-Google CEO Schmidt’s potential conflicts when he advised Pentagon on AI",
+      "lead_author": "Eamon Javers",
+      "publisher": "CNBC",
+      "published_date": "2022-12-13",
+      "event_date": null,
+      "url": "https://www.cnbc.com/2022/12/13/sen-warren-presses-defense-secretary-about-ex-google-ceo-schmidts-potential-conflicts-when-he-advised-pentagon-on-ai.html",
+      "type": "reporting",
+      "verification": "excerpt",
+      "accessed_date": "2026-12-03",
+      "summary": "Javers describes Warren’s questions and reports that there was no indication of unlawful conduct or a breach of ethics rules while Schmidt chaired the commission.",
+      "supports": "Contemporaneous coverage of the letter and a limit on conclusions about wrongdoing.",
+      "limits": "The absence of evidence of a violation is distinct from a formal ethics ruling. The publisher blocked direct access. The bylined text was checked in a contemporaneous reproduction.",
+      "locator": "December 13 story, paragraphs on the letter and Walter Shaub.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "WARREN-2022-12-13",
+      "alternate_urls": [
+        "https://plawiuk.blogspot.com/2022_12_13_archive.html"
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Ex-Google CEO used ‘vast network’ of political connections to influence AI industry, government policy for financial gain: Report",
+      "lead_author": "Candace Hathaway",
+      "publisher": "Blaze Media",
+      "published_date": "2023-06-16",
+      "event_date": null,
+      "url": "https://www.theblaze.com/news/ex-google-ceo-used-vast-network-of-political-connections-to-influence-ai-industry-government-policy-for-financial-gain-report",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Hathaway reports on the Bull Moose Project’s investigation and interviews its policy director about the movement between industry and government.",
+      "supports": "How the group explained its criticism.",
+      "limits": "The article attributes its allegations to the advocacy group. It covers the same investigation as B03 and B04.",
+      "locator": "Opening and interview with Ziven Havens.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "BULL-MOOSE-2023"
+    },
+    {
+      "id": "B03",
+      "title": "Ex-Google chief built ‘oligarch-style empire’ to influence AI, Biden White House and public policy: report",
+      "lead_author": "Aaron Kliegman",
+      "publisher": "Fox News",
+      "published_date": "2023-06-15",
+      "event_date": null,
+      "url": "https://www.foxnews.com/politics/ex-google-chief-built-oligarch-style-empire-influence-ai-biden-white-house-public-policy-report",
+      "type": "reporting",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Kliegman describes the conservative group’s report and flags the absence of evidence of an ethics violation by Schmidt while he chaired NSCAI.",
+      "supports": "The group’s political orientation, its criticism, and the scope of the reporting on compliance.",
+      "limits": "The report, the interview and coverage in Blaze concern one investigation.",
+      "locator": "Account of the investigation and paragraph on ethics rules.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "BULL-MOOSE-2023"
+    },
+    {
+      "id": "B04",
+      "title": "Eric Schmidt Inc.",
+      "lead_author": "Bull Moose Project",
+      "publisher": "Bull Moose Project",
+      "published_date": "2023-06",
+      "event_date": null,
+      "url": "https://static1.squarespace.com/static/62a0e720703c0124c51f3a7f/t/6480aba854939424a1f914c9/1686154152617/Eric%2BSchmidt%2C%2BInc.pdf",
+      "type": "primary",
+      "verification": "excerpt",
+      "accessed_date": "2026-12-03",
+      "summary": "The advocacy group maps connections among businesses, federal advisers and private policy groups and argues that a revolving door gives insiders influence.",
+      "supports": "The group’s own criticism of overlapping public and private roles.",
+      "limits": "Its interpretation belongs to the group. The report is not a government inquiry or a finding about an individual award. No individual author is credited.",
+      "locator": "Overview and section G, The revolving door, printed PDF pages 11–12.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "BULL-MOOSE-2023"
+    },
+    {
+      "id": "B05",
+      "title": "SD meets with Eric Schmidt",
+      "lead_author": "Adrian Cadiz",
+      "publisher": "US Department of Defense / DVIDS",
+      "published_date": "2016-03-16",
+      "event_date": "2016-03-14",
+      "url": "https://www.dvidshub.net/image/2466016/sd-meets-with-eric-schmidt",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "Official photograph of Eric Schmidt and Defense Secretary Ash Carter at the Pentagon, March 14, 2016.",
+      "supports": "The identity, place and date in the photograph’s caption and its public-domain designation.",
+      "limits": "The photograph records a meeting. It cannot identify what the two men discussed.",
+      "locator": "VIRIN 160314-D-DT527-009, image 2466016. Caption, image information and public-domain notice.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "B05"
+    },
+    {
+      "id": "B06",
+      "title": "Find and contact elected officials",
+      "lead_author": "USAGov",
+      "publisher": "US General Services Administration",
+      "published_date": null,
+      "event_date": null,
+      "url": "https://www.usa.gov/elected-officials",
+      "type": "primary",
+      "verification": "excerpt",
+      "accessed_date": "2026-12-03",
+      "summary": "Directory for finding federal elected representatives and their public contact information.",
+      "supports": "The public contact route in the civic action section.",
+      "limits": "A directory for readers, with no position on this project.",
+      "locator": "Federal elected officials.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "B06"
+    },
+    {
+      "id": "B07",
+      "title": "Zen at the Edge of the World",
+      "lead_author": "Shunryu Garvey",
+      "publisher": "Substack",
+      "published_date": null,
+      "event_date": null,
+      "url": "https://zenattheedge.substack.com",
+      "type": "primary",
+      "verification": "full_text",
+      "accessed_date": "2026-12-03",
+      "summary": "The author’s publication and mailing-list destination.",
+      "supports": "The subscription destination selected by the author.",
+      "limits": "Readers subscribe directly through the publication.",
+      "locator": "Publication title, author and Subscribe control on the supplied homepage.",
+      "tags": [
+        "public roles",
+        "homepage"
+      ],
+      "evidence_group": "B07"
     }
   ],
   "claims": [
@@ -4644,7 +4924,7 @@ window.ARCHIVE = {
       ]
     }
   ],
-  "editorial_revision": "2026-12-03-wuzhen-cnas-work-carter-kissinger",
+  "editorial_revision": "2026-12-03-general-reader-branch",
   "framing": {
     "thesis": "Schmidt helped organize AI into a contest for national power through public demonstrations, political persuasion, advisory institutions, funding agendas and enduring coalitions.",
     "primary_question": "How was this particular competition made, funded and sustained, and what did Schmidt contribute at each step?",
@@ -5254,6 +5534,410 @@ window.ARCHIVE = {
       "status": "captured",
       "bytes": 89718,
       "sha256": "dea0dd87f4ae399545397134ac0d330fb571d80afc58c0313f217b82ea9caa98"
+    }
+  ],
+  "homepage_claims": [
+    {
+      "id": "H01",
+      "section": "Opening",
+      "text": "Eric Schmidt chaired the federal AI commission. He also sat on a defense contractor’s board.",
+      "sources": [
+        "D23",
+        "P05",
+        "D19"
+      ],
+      "status": "Documented",
+      "note": "The two roles overlapped in 2019. The federal award identifies Rebellion Defense as the contractor in 2021."
+    },
+    {
+      "id": "H02",
+      "section": "Opening",
+      "text": "The billionaire who once ran Google urged Washington to invest in artificial intelligence to compete with China. He later chaired the commission that proposed how much to spend.",
+      "sources": [
+        "B03",
+        "O18",
+        "D23",
+        "P11"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H03",
+      "section": "Opening",
+      "text": "This is the moment where the government collectively with private industry needs to say these technologies are important.",
+      "sources": [
+        "O18"
+      ],
+      "status": "Documented",
+      "note": "One complete sentence from Schmidt’s November 1, 2017 CNAS remarks, immediately after his Sputnik example. The link opens the transcript."
+    },
+    {
+      "id": "H04",
+      "section": "Opening",
+      "text": "After invoking Sputnik, Schmidt said fear or a desire to lead could move the country to invest.",
+      "sources": [
+        "O18"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H05",
+      "section": "Opening",
+      "text": "In 2019 Schmidt chaired the federal AI commission and sat on the board of Rebellion Defense. In 2021 the Space Force awarded Rebellion a contract.",
+      "sources": [
+        "D23",
+        "P05",
+        "D19"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H06",
+      "section": "Photograph",
+      "text": "Eric Schmidt, left, with Defense Secretary Ash Carter at the Pentagon on March 14, 2016.",
+      "sources": [
+        "B05"
+      ],
+      "status": "Documented",
+      "note": "US Department of Defense photograph by Senior Master Sgt. Adrian Cadiz, via DVIDS. Public domain. Publisher’s unaltered 1000-pixel JPEG."
+    },
+    {
+      "id": "H07",
+      "section": "Who decided?",
+      "text": "Schmidt chaired the Pentagon’s Defense Innovation Board and the National Security Commission on Artificial Intelligence. Then he started a private policy group, the Special Competitive Studies Project. Nobody voted him into any of those roles.",
+      "sources": [
+        "P01",
+        "D23",
+        "P04",
+        "P14"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H08",
+      "section": "Who profited?",
+      "text": "Schmidt sat on the boards of Rebellion Defense and SandboxAQ. He backed Perennial Autonomy and signed for Swift Beat as CEO. What did he earn? These records tell us who got the public business. His personal return is unknown.",
+      "sources": [
+        "P05",
+        "D18",
+        "R18",
+        "D21",
+        "R19",
+        "D19",
+        "D22"
+      ],
+      "status": "Reported",
+      "note": "Documented roles and the limits of these records. The Perennial backing is identified in DefenseScoop’s reporting. The heading asks a question."
+    },
+    {
+      "id": "H09",
+      "section": "Who pays?",
+      "text": "The commission proposed $2 billion for non-defense AI research in fiscal 2022, rising to $32 billion in fiscal 2026. That adds up to $62 billion in tax dollars over five years. Congress would have to approve the spending.",
+      "sources": [
+        "P11",
+        "P12"
+      ],
+      "status": "Documented",
+      "note": "Appendix E, printed p. 733. Fiscal years 2022–2026: 2 + 4 + 8 + 16 + 32. One non-defense research line. All amounts are requests."
+    },
+    {
+      "id": "H10",
+      "section": "Who pays?",
+      "text": "We argue that everyone living with an arms race has a stake in who gets to set its pace.",
+      "sources": [
+        "O18",
+        "K12"
+      ],
+      "status": "Inference",
+      "note": ""
+    },
+    {
+      "id": "H11",
+      "section": "Rebellion Defense",
+      "text": "Rebellion’s founders named Schmidt as a backer and board member in 2019. The Space Force later picked the firm to help with operations reporting.",
+      "sources": [
+        "P05",
+        "D19"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H12",
+      "section": "Rebellion Defense",
+      "text": "Federal records list about $1.5 million committed under the contract, which began in July 2021.",
+      "sources": [
+        "D19"
+      ],
+      "status": "Documented",
+      "note": "USAspending.gov reports $1,499,988 in total obligations on FA701421C0027. The archive record also links to the Treasury data underlying the display."
+    },
+    {
+      "id": "H13",
+      "section": "Rebellion Defense",
+      "text": "The award record leaves open who influenced the selection and what Schmidt earned.",
+      "sources": [
+        "D19",
+        "P05"
+      ],
+      "status": "Documented",
+      "note": "Limit of the cited award and board records."
+    },
+    {
+      "id": "H14",
+      "section": "Perennial Autonomy",
+      "text": "The Army announced a $5.2 million agreement for counter-drone systems. DefenseScoop identified Schmidt as a backer of the company.",
+      "sources": [
+        "R16",
+        "R18"
+      ],
+      "status": "Reported",
+      "note": ""
+    },
+    {
+      "id": "H15",
+      "section": "Perennial Autonomy",
+      "text": "A separate three-year contract lets the Pentagon place orders up to a $500 million ceiling.",
+      "sources": [
+        "D22"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H16",
+      "section": "Perennial Autonomy",
+      "text": "Reaching that ceiling would take actual orders. The announcement gives no personal return for Schmidt.",
+      "sources": [
+        "D22",
+        "R18"
+      ],
+      "status": "Documented",
+      "note": "The ceiling is an ordering limit."
+    },
+    {
+      "id": "H17",
+      "section": "SandboxAQ",
+      "text": "SandboxAQ named Schmidt as an investor and board chair in 2022. Commerce announced a $500 million award to the company in 2026 for research on materials used to make chips.",
+      "sources": [
+        "D18",
+        "R19"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H18",
+      "section": "SandboxAQ",
+      "text": "The agreement gives the US government a minority stake in the company.",
+      "sources": [
+        "R19"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H19",
+      "section": "SandboxAQ",
+      "text": "The award announcement does not say how much Schmidt earned or how much money Commerce had paid out.",
+      "sources": [
+        "R19"
+      ],
+      "status": "Documented",
+      "note": "Award value, disbursements and shareholder returns are distinct."
+    },
+    {
+      "id": "H20",
+      "section": "Swift Beat",
+      "text": "Schmidt signed a drone-production agreement with Ukraine in July 2025 as Swift Beat’s chief executive. It covered both interceptor drones and strike drones.",
+      "sources": [
+        "D21"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H21",
+      "section": "Swift Beat",
+      "text": "Ukraine’s defense ministry said it would get the drones at production cost.",
+      "sources": [
+        "D21"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H22",
+      "section": "Swift Beat",
+      "text": "The agreement gives no total price, completed delivery count or profit figure.",
+      "sources": [
+        "D21"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H23",
+      "section": "The next Kissinger?",
+      "text": "Henry Kissinger and Schmidt co-wrote two books. Daniel Huttenlocher joined them on The Age of AI (2021). Craig Mundie joined them on Genesis, published in 2024 after Kissinger’s death.",
+      "sources": [
+        "K13",
+        "K14"
+      ],
+      "status": "Documented",
+      "note": "Genesis was published after Kissinger died. The dates refer to publication."
+    },
+    {
+      "id": "H24",
+      "section": "The next Kissinger?",
+      "text": "When Schmidt launched his own policy group, he named a 1956 Rockefeller project led by Kissinger as its model. Kissinger publicly backed the new group.",
+      "sources": [
+        "P14"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H25",
+      "section": "The next Kissinger?",
+      "text": "We argue that Schmidt took up a role Kissinger knew well. From outside elected office, he brought experts together to tell Washington how to compete with another great power.",
+      "sources": [
+        "P14",
+        "D23",
+        "K13"
+      ],
+      "status": "Inference",
+      "note": "An analogy about policy advice. It implies no succession in office or identity of views."
+    },
+    {
+      "id": "H26",
+      "section": "Left and right agree on a question",
+      "text": "Sen. Elizabeth Warren and the conservative Bull Moose Project both questioned what happens when the same people advise government and hold interests in the industry.",
+      "sources": [
+        "P18",
+        "B04",
+        "B03"
+      ],
+      "status": "Documented",
+      "note": "Agreement is limited to these two critics and this question."
+    },
+    {
+      "id": "H27",
+      "section": "Elizabeth Warren",
+      "text": "In 2022 Warren asked the defense secretary what Schmidt had disclosed, whether he had received ethics waivers and when he had stepped aside from decisions.",
+      "sources": [
+        "P18",
+        "B01"
+      ],
+      "status": "Documented",
+      "note": "A request for answers. Warren’s letter does not adjudicate a violation."
+    },
+    {
+      "id": "H28",
+      "section": "Bull Moose Project",
+      "text": "In 2023 the group mapped ties between Schmidt’s companies, private policy groups and government officials. It argued that this revolving door gave him too much influence. Fox News and TheBlaze covered the same report.",
+      "sources": [
+        "B04",
+        "B03",
+        "B02"
+      ],
+      "status": "Documented",
+      "note": "Documents what the group argued. The two stories do not independently prove its allegations."
+    },
+    {
+      "id": "H29",
+      "section": "His side, answered",
+      "text": "China set a goal of leading the world in AI by 2030. Schmidt cited that plan when he urged the US to act.",
+      "sources": [
+        "O17",
+        "O18"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H30",
+      "section": "His side, answered",
+      "text": "The strongest defense is that he saw a real threat and sincerely believed the country needed his expertise.",
+      "sources": [
+        "O17",
+        "O18",
+        "P14"
+      ],
+      "status": "Inference",
+      "note": "A fair reading of his stated rationale. Private motive cannot be established."
+    },
+    {
+      "id": "H31",
+      "section": "His side, answered",
+      "text": "CNBC reported that it found no indication Schmidt had broken ethics rules or the law while he chaired the commission.",
+      "sources": [
+        "B01",
+        "B03"
+      ],
+      "status": "Documented",
+      "note": "A statement about the reporting and that commission role. It is not a legal ruling."
+    },
+    {
+      "id": "H32",
+      "section": "His side, answered",
+      "text": "The Tech Transparency Project traced a Schmidt foundation’s 2019 investment of nearly $17 million through a fund linked to China’s Hillhouse Capital. WIRED found no evidence that Schmidt used his commission role to advance his own business goals.",
+      "sources": [
+        "P21",
+        "P22"
+      ],
+      "status": "Reported",
+      "note": "An indirect fund investment. This does not identify Schmidt as the buyer of a Chinese AI company."
+    },
+    {
+      "id": "H33",
+      "section": "His side, answered",
+      "text": "Our argument is about the rules. A system that lets one person advise on public spending and sit on a supplier’s board asks the public to take too much on trust.",
+      "sources": [
+        "P18",
+        "P05",
+        "D23"
+      ],
+      "status": "Inference",
+      "note": ""
+    },
+    {
+      "id": "H34",
+      "section": "The race was built",
+      "text": "We argue that people made choices that turned AI into a race for national power.",
+      "sources": [
+        "O18",
+        "P14",
+        "G01"
+      ],
+      "status": "Inference",
+      "note": ""
+    },
+    {
+      "id": "H35",
+      "section": "The race was built",
+      "text": "My research on Japan’s Fifth Generation project traces how an invitation to share computer research became a reason for Americans to compete.",
+      "sources": [
+        "G01"
+      ],
+      "status": "Documented",
+      "note": ""
+    },
+    {
+      "id": "H36",
+      "section": "The race was built",
+      "text": "At a summit in China, Schmidt urged Chinese firms to use Google’s AI software. Months later he pointed to the Chinese researchers who attended as a reason for Washington to act.",
+      "sources": [
+        "K05",
+        "O15",
+        "O18"
+      ],
+      "status": "Documented",
+      "note": ""
     }
   ]
 };
